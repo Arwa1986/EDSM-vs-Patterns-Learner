@@ -33,13 +33,13 @@ def sink_state_pattern(graph:Graph):
 def identify_state_by_incoming_label_pattern(graph:Graph):
     identifiable_states = []
 
-    all_transitions = graph.get_all_transitons()
+    all_transitions = graph.get_all_transitions()
     transitions_dic = {}
     for transition in all_transitions:
-        if transition.label not in transitions_dic:
-            transitions_dic[transition.label] = [transition.to_state]
+        if transition.input not in transitions_dic:
+            transitions_dic[transition.input] = [transition.to_state]
         else:
-            transitions_dic[transition.label].append(transition.to_state)
+            transitions_dic[transition.input].append(transition.to_state)
 
     for tran_label, target_states in transitions_dic.items():
         # remove any doublicate in the list of states
@@ -61,8 +61,8 @@ def violate_identify_state_by_incoming_label_pattern(partial_graph, identifiable
     for red in red_states:
         incoming_transitions = partial_graph.pta.G.get_incoming_transitions(red)
         for t in incoming_transitions:
-            if t.label in label_dict:
-                label_dict[t.label].append(t.to_state)
+            if t.input in label_dict:
+                label_dict[t.input].append(t.to_state)
 
     for label, target_states in label_dict.items():
         target_states = set(target_states)
@@ -81,7 +81,7 @@ def response_pattern(graph:Graph, event_p, event_s):
 
         all_outgoing_transitions = graph.get_outgoing_transitions_for_state(current_state)
         for transition in all_outgoing_transitions:
-            if transition.label == event_s:
+            if transition.input == event_s:
                 found_event_p = True
 
 # def depth_first_search(visited, state, graph:Graph, event_p, state_with_event_p):
@@ -122,7 +122,7 @@ def dfs_find_states(graph, start_state, target_label):
         for next_state, transitions in graph.graph.get(current_state, {}).items():
             # Check each transition for the target label
             for transition in transitions:
-                if transition.label == target_label:
+                if transition.input == target_label:
                     result_states = current_state
                     found = True
                     break  # Stop checking other transitions if one is found

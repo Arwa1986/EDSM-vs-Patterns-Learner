@@ -92,7 +92,7 @@ class PTA:
                 new_transition = self.G.add_transition(current_state, to_state, trace[i])
                 input_alphabet_set.add(new_transition.input)
                 output_alphabet_set.add(new_transition.output)
-                alphabet_set.add(new_transition.label)
+                alphabet_set.add(new_transition.input)
                 # the distination now become the source for the next transaction
                 current_state = to_state
                 currentStateRefDFA = RefDFA_to_state
@@ -120,7 +120,7 @@ class PTA:
                     new_transition = self.G.add_transition(current_state, to_state, trace[j])
                     input_alphabet_set.add(new_transition.input)
                     output_alphabet_set.add(new_transition.output)
-                    alphabet_set.add(new_transition.label)
+                    alphabet_set.add(new_transition.input)
                     # the distination now become the source for the next transaction
                     current_state = to_state
                     currentStateRefDFA = RefDFA_to_state
@@ -144,6 +144,9 @@ class PTA:
                 all_output.add(o)
             for a in alphabet:
                 alphabet_set.add(a)
+        self.G.set_alphabet(list(alphabet_set))
+        self.G.set_input_alphabet(list(all_input))
+        self.G.set_output_alphabet(list(all_output))
         return list(all_input), list(all_output), list(alphabet_set)
 
 if __name__ == "__main__":

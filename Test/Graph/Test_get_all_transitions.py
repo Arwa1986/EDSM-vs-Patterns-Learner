@@ -35,7 +35,7 @@ class MyTestCase(unittest.TestCase):
             self.state6: {}
         }
     def test_something(self):
-        actual_result = self.G.get_all_transitons()
+        actual_result = self.G.get_all_transitions()
         expected_result = [self.transition1, self.transition2,
                            self.transition4, self.transition5,
                            self.transition3, self.transition7,

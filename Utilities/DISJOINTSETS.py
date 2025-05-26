@@ -3,7 +3,8 @@ class DisjointSet:
         self.parent = {}  # Dictionary to store the parent of each element
         self.s1 = -1
         self.s2= -1
-        self.merging_scour = 0
+        self.merging_score = 0
+        self.biased_merging_score = 0
 
     # disjointset1 == disjointset2
     # if both ave the same representative

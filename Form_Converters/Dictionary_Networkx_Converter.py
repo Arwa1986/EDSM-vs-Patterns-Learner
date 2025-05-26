@@ -27,7 +27,7 @@ def dictionary_to_networkx2(graph_dict):
     for src, targets in graph_dict.items():
         for tgt, transitions in targets.items():
             for transition in transitions:
-                G.add_edge(src.label, tgt.label, label=transition.label)
+                G.add_edge(src.input, tgt.input, label=transition.input)
 
     return G
 

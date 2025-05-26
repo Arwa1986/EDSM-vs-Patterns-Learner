@@ -1,0 +1,36 @@
+digraph g {
+        node [style=filled, shape=circle];
+    	s0 [label="s0", shape=doublecircle];
+    	s1 [label="s1", fillcolor="yellow"];
+    	s2 [label="s2"];
+    	s3 [label="s3"];
+    	s4 [label="s4"];
+    	s5 [label="s5"];
+
+
+    	s0 -> s4 [label="WATER / ok"];
+    	s0 -> s2 [label="POD / ok"];
+    	s0 -> s1 [label="BUTTON / error"];
+    	s0 -> s0 [label="CLEAN / ok"];
+    	s1 -> s1 [label="WATER / error"];
+    	s1 -> s1 [label="POD / error"];
+    	s1 -> s1 [label="BUTTON / error"];
+    	s1 -> s1 [label="CLEAN / error"];
+    	s2 -> s3 [label="WATER / ok"];
+    	s2 -> s2 [label="POD / ok"];
+    	s2 -> s1 [label="BUTTON / error"];
+    	s2 -> s0 [label="CLEAN / ok"];
+    	s3 -> s3 [label="WATER / ok"];
+    	s3 -> s3 [label="POD / ok"];
+    	s3 -> s5 [label="BUTTON / coffee"];
+    	s3 -> s0 [label="CLEAN / ok"];
+    	s4 -> s4 [label="WATER / ok"];
+    	s4 -> s3 [label="POD / ok"];
+    	s4 -> s1 [label="BUTTON / error"];
+    	s4 -> s0 [label="CLEAN / ok"];
+    	s5 -> s1 [label="WATER / error"];
+    	s5 -> s1 [label="POD / error"];
+    	s5 -> s1 [label="BUTTON / error"];
+    	s5 -> s0 [label="CLEAN / ok"];
+
+    }

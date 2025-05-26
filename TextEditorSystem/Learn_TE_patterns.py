@@ -125,7 +125,7 @@ TE_edsmPattens = Learner(TE_pta_copy)
 TE_edsmPattens.setup()
 
 TE_edsmPattens.run_EDSM_with_pattern_learner(negative_patterns_list)
-print(f'number of merges: {TE_edsmPattens.counter}')
+print(f'number of merges: {TE_edsmPattens.correct_merge_counter}')
 # close_nusmv()
 
 print('~~~~~~~~~ EDSM+PATTERNS ~~~~~~~~~')

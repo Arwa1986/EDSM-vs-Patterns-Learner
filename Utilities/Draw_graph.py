@@ -6,7 +6,7 @@ from matplotlib.patches import Arc
 
 def draw_multiDigraph(multiDiGraph, saving_file_path):
     # Extract edge labels for visualization
-    edge_labels = {(u, v): data['label'].label for u, v, data in multiDiGraph.edges(data=True)}
+    edge_labels = {(u, v): data['label'].input for u, v, data in multiDiGraph.edges(data=True)}
 
     # Position nodes using pygraphviz layout
     pos = nx.nx_agraph.graphviz_layout(multiDiGraph, prog='dot')

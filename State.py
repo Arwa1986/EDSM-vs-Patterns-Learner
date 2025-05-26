@@ -2,7 +2,7 @@ class State:
 
     def __init__(self, label, type="unlabeled", isInitial=False):
             self.label = label
-            self.type = type
+            self.type = type # accpeted, rejected, or unlabeled
             self.isInitial = isInitial
             self.color = "white"
             # color code:

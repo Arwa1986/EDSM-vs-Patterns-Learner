@@ -19,6 +19,7 @@ def dot_to_Graph(dot_file_path):
     # Initialize sets for input and output alphabets
     input_alphabet = set()
     output_alphabet = set()
+    alphabet = set()
 
     # Create State objects for each node
     # for node in graph.get_nodes():
@@ -56,6 +57,7 @@ def dot_to_Graph(dot_file_path):
         from_state = get_state_by_label(graph_dictionary, edge.get_source())
         to_state = get_state_by_label(graph_dictionary, edge.get_destination())
         label = edge.get_label().strip('"')
+        alphabet.add(label)
         # input_symbol, output_symbol = label.split(' / ')
         #split the label into input and output symbols when "/" is present (e.g., "a / b" => "a", "b")(e.g., "a/b" => "a", "b")
         input_symbol, output_symbol = re.split(r'\s*/\s*', label, maxsplit=1)
@@ -74,7 +76,7 @@ def dot_to_Graph(dot_file_path):
     # Set the input and output alphabets in the Graph object
     graph_obj.set_input_alphabet(list(input_alphabet))
     graph_obj.set_output_alphabet(list(output_alphabet))
-
+    graph_obj.set_alphabet(list(alphabet))
     # Set the initial state (assuming the first node is the initial state)
     # initial_state_label = list(graph.get_nodes())[0].get_name()
     # for state in graph_dictionary.keys():
@@ -119,6 +121,10 @@ def graph_to_dot(graph: Graph, filename="output.dot"):
             attrs.append('fillcolor=blue')
         elif state.color == 'yellow':
             attrs.append('fillcolor=yellow')
+        if state.type == 'accepted':
+            attrs.append('shape=doublecircle')
+        elif state.type == 'rejected':
+            attrs.append('shape=square')
 
         lines.append(f'  "{state.label}" [{", ".join(attrs)}];')
 

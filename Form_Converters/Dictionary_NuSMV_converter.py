@@ -27,12 +27,12 @@ def dictionary_to_NuSMV(graph_obj):
     contents += f'}};\n'
 
     contents += f'ASSIGN\ninit(state):={graph_obj.initial_state};\nnext(state):=case\n'
-    for t in graph_obj.get_all_transitons():
+    for t in graph_obj.get_all_transitions():
         contents += f'state = {t.from_state} & input = {t.input} : {t.to_state};\n'
     contents += f'esac;\n'
 
     contents += f'next(output):=case\n'
-    for t in graph_obj.get_all_transitons():
+    for t in graph_obj.get_all_transitions():
         contents += f'state = {t.from_state} & input = {t.input} : {t.output};\n'
     contents += f'esac;\n'
 

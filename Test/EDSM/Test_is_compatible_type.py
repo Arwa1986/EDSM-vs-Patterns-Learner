@@ -12,9 +12,9 @@ class MyTestCase(unittest.TestCase):
         self.pta.build_pta(positive_traces)
 
         for state in self.pta.G.get_all_states():
-            if state.label == 0 or state.label == 1:
+            if state.input == 0 or state.input == 1:
                 state.type = "accepted"
-            elif state.label == 2 or state.label == 3:
+            elif state.input == 2 or state.input == 3:
                 state.type = "rejected"
 
     def test_all_states_are_rejected(self):

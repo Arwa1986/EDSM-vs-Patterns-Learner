@@ -32,12 +32,12 @@ def init_state_identifier(partial_automata):
     # Start by collecting all inputs/outputs/labels that go to the initial state
     inputs_to_initial = {t.input for t in transitions_to_initial}
     outputs_to_initial = {t.output for t in transitions_to_initial}
-    labels_to_initial = {t.label for t in transitions_to_initial}
+    labels_to_initial = {t.input for t in transitions_to_initial}
 
     # Collect all inputs/outputs/labels that go to other states
     inputs_to_others = {t.input for t in all_other_transitions}
     outputs_to_others = {t.output for t in all_other_transitions}
-    labels_to_others = {t.label for t in all_other_transitions}
+    labels_to_others = {t.input for t in all_other_transitions}
 
     # Determine uniqueness: in initial state only, not used elsewhere
     unique_inputs = inputs_to_initial - inputs_to_others
