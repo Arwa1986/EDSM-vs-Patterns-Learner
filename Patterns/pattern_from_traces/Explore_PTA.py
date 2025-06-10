@@ -3,6 +3,7 @@ from Utilities.write_clear_file import write_to_file_in_new_line, clear_file
 
 
 def explor_whatis_whatisnot_next(pta, alphabet):
+    alphabet = pta.G.get_alphabet()
     # transition_map = {'e1': [t1, t4], 'e2': [t3, t6, t7], 'e3': [t2, t5]}
     # transition_map : for alphabet character (transition label), list all traditions with that label
     transition_map_temp = {}
@@ -24,29 +25,28 @@ def explor_whatis_whatisnot_next(pta, alphabet):
     transition_map_final = {}
     for a in alphabet:
         transition_map_temp[a] = []
-        transition_map_final[a] = {'followed_by': {}, 'not_followed_by': []}
+        transition_map_final[a] = {'followed_by': {}, 'not_followed_by': [], 'percentage_of_appearance': 0}
+
+    # transition_map_temp: for alphabet character (transition label), list all transitions with that label
     for t in pta.G.get_all_transitions():
-        # if t.label not in transition_map_temp.keys():
-        #     transition_map_temp[t.label] = []
-        # else:
-            transition_map_temp[t.input].append(t)
+        transition_map_temp[t.label].append(t)
 
     for a in transition_map_temp.keys():
         for t in transition_map_temp[a]:
-            out_trans = pta.G.get_outgoing_transitions_for_state(t.to_state)
-            for ot in out_trans:
+            trans_follow_a = pta.G.get_outgoing_transitions_for_state(t.to_state)
+            for ot in trans_follow_a:
                 if ot.to_state.type == "accepted":
-                    if ot.input not in transition_map_final[a]['followed_by']:
-                        transition_map_final[a]['followed_by'][ot.input] = 1
+                    if ot.label not in transition_map_final[a]['followed_by']:
+                        transition_map_final[a]['followed_by'][ot.label] = 1
                     else:
-                        transition_map_final[a]['followed_by'][ot.input] +=1
+                        transition_map_final[a]['followed_by'][ot.label] +=1
         appearance_number_of_a = len(transition_map_temp[a])
         for k in alphabet:
             if k not in transition_map_final[a]['followed_by'].keys():
                 transition_map_final[a]['not_followed_by'].append(k)
 
-        for k in transition_map_final[a]['followed_by'].keys():
-            transition_map_final[a]['followed_by'][k] = round((transition_map_final[a]['followed_by'][k]/appearance_number_of_a)*100)
+        for x in transition_map_final[a]['followed_by'].keys():
+            transition_map_final[a]['followed_by'][x] = round((transition_map_final[a]['followed_by'][x]/appearance_number_of_a)*100)
 
 
         transition_map_final[a]['percentage_of_appearance'] = round((appearance_number_of_a / len(pta.G.get_all_transitions())) * 100)
@@ -67,6 +67,7 @@ def print_Exploration_map(exp_map):
         for non_follower in data.get('not_followed_by', []):
             print(f"    {non_follower}")
 
+        print(f"Percentage_of_appearance: {exp_map[event]['percentage_of_appearance']}%")
         print("-" * 30)
 
 def save_Exploration_map_to_file(exp_map, file_path):
@@ -84,4 +85,5 @@ def save_Exploration_map_to_file(exp_map, file_path):
         for non_follower in data.get('not_followed_by', []):
             write_to_file_in_new_line(file_path,f"    {non_follower}")
 
+        write_to_file_in_new_line(file_path, f"Percentage_of_appearance: {exp_map[event]['percentage_of_appearance']}%")
         write_to_file_in_new_line(file_path,"-" * 30)

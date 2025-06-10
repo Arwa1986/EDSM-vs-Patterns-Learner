@@ -36,20 +36,14 @@ class Learner:
         return True
 
     def run_EDSM_learner(self):
-        current_number_of_states = len(self.pta.G.graph.keys())
-        if self.is_all_states_red(): #or current_number_of_states <= (self.sizeof_actual_system/3):
-            # print("number of states in the PTA is less than half of the original number of states")
-            # print("states in the PTA: ", self.sizeof_actual_system)
-            # print("states in the partial automata: ", current_number_of_states)
+        if self.is_all_states_red():
             return
 
         self.found_blue = False
         self.blue_states = []
         self.visited = []
-        # self.pick_next_blue(self.pta.G.initial_state)
         self.update_blue_states()
         write_to_file_in_new_line(self.edsm_file_name, f'BLUE_STATES: {self.blue_states}')
-        # self.draw()
         # mergable_states is  a list contains all pairs of state that are valid to be merged with their merging scour
         mergable_states=[]
         blue=None
@@ -57,7 +51,7 @@ class Learner:
         for blue in self.blue_states:
             write_to_file_in_new_line(self.edsm_file_name, f'RED_STATES: {self.red_states}')
             for red in self.red_states:
-                write_to_file_in_new_line(self.edsm_file_name, f'RED: {red} >< BLUE: {blue} ')
+                # write_to_file_in_new_line(self.edsm_file_name, f'RED: {red} >< BLUE: {blue} ')
                 # Create a new disjoint set data structure
                 ds = DisjointSet()
                 ds.s1 = red
@@ -65,15 +59,14 @@ class Learner:
                 self.make_set_for_every_state_rooted_at(ds, red)
                 self.make_set_for_every_state_rooted_at(ds, blue)
 
-                # shared_labels = self.pta.G.have_shared_outgoing_transition(red, blue)
                 work_to_do = {}
 
                 add_new_state = ds.union(red, blue)
                 work_to_do[ds.find(red)] = ds.get_set(red)
                 if add_new_state:
                     self.compute_classes2(ds, work_to_do)
-                # ds.print()
-                write_to_file_in_new_line(self.edsm_file_name, ds.to_string())
+
+                # write_to_file_in_new_line(self.edsm_file_name, ds.to_string())
                 if self.is_valid_merge(ds):
                     merging_scour = self.compute_scour(ds)
                     ds.merging_score = merging_scour
@@ -90,55 +83,46 @@ class Learner:
                 self.make_children_blue(blue)
                 break
         if valid_for_at_least_one_red:
-            # print(f'number of states before merge: {len(self.pta.G.graph.keys())} - threshold: {len(self.pta.G.graph.keys())/4}')
             ds_with_highest_score = self.pick_high_scour_pair(mergable_states)
             write_to_file_in_new_line(self.edsm_file_name, '***********************************************************')
             write_to_file_in_new_line(self.edsm_file_name, f'{ds_with_highest_score.s1} & {ds_with_highest_score.s2} has the highest score : {ds_with_highest_score.merging_score}')
             write_to_file_in_new_line(self.edsm_file_name, '***********************************************************')
-            # print(
-            #     f'{self.correct_merge_counter}- {ds_with_highest_score.s1} & {ds_with_highest_score.s2} has the highest score : {ds_with_highest_score.merging_score}')
-            # self.merge_sets(ds_with_highest_score)
 
-            # write_to_file('EDSM_Learner_tracker.txt' ,self.pta.G.to_string())
-            # print(f'merge counter: {self.counter}')
             if ds_with_highest_score.s1.get_reference_state() != ds_with_highest_score.s2.get_reference_state():
                 self.incorrect_merge_counter+=1
                 write_to_file_in_new_line(self.edsm_file_name,f'Incorrect merge: {ds_with_highest_score.s1} & {ds_with_highest_score.s2}')
-                print(f'Incorrect merge: {ds_with_highest_score.s1} & {ds_with_highest_score.s2}')
             else:
                 self.correct_merge_counter += 1
-            # self.pta.G.print_graph()
+
             self.merge_sets(ds_with_highest_score)
-            # self.draw()
+
         write_to_file_in_new_line(self.edsm_file_name, '='* 30)
         write_to_file_in_new_line(self.edsm_file_name, '='* 30)
         self.update_red_states()
         self.run_EDSM_learner()
+
     def extract_patterns_from_partial_DFA(self):
         patterns = get_all_input_sequences_with_one_output(self.pta.G, 2)
         return patterns
 
     def run_EDSM_with_pattern_learner(self, pattern_list):
-        if self.is_all_states_red():
+        current_number_of_states = len(self.pta.G.graph.keys())
+        if self.is_all_states_red() or current_number_of_states <= (self.sizeof_actual_system/3):
             return
 
         self.found_blue = False
         self.blue_states = []
         self.visited = []
-        # self.pick_next_blue(self.pta.G.initial_state)
         self.update_blue_states()
-        # print(f'BLUE_STATES: {self.blue_states}')
         write_to_file_in_new_line(self.with_pattern_file_name, f'BLUE_STATES: {self.blue_states}')
-        # self.draw()
+
         # mergable_states is  a list contains all pairs of state that are valid to be merged with their merging scour
         mergable_states=[]
         blue=None
         valid_for_at_least_one_red = False
         for blue in self.blue_states:
-            # print(f'RED_STATES: {self.red_states}')
             write_to_file_in_new_line(self.with_pattern_file_name, f'RED_STATES: {self.red_states}')
             for red in self.red_states:
-                # print(f'BLUE: {blue} - RED: {red}')
                 # Create a new disjoint set data structure
                 ds = DisjointSet()
                 ds.s1 = red
@@ -146,22 +130,20 @@ class Learner:
                 self.make_set_for_every_state_rooted_at(ds, red)
                 self.make_set_for_every_state_rooted_at(ds, blue)
 
-                # shared_labels = self.pta.G.have_shared_outgoing_transition(red, blue)
                 work_to_do = {}
 
                 add_new_state = ds.union(red, blue)
                 work_to_do[ds.find(red)] = ds.get_set(red)
                 if add_new_state:
                     self.compute_classes2(ds, work_to_do)
-                # ds.print()
+
                 if self.is_valid_merge(ds):
                     merging_score = self.compute_scour(ds)
                     # make a copy of the learner to check if the merge is valid with the patterns
                     # the actual merge will be done on the copy and the original will remain unchanged
                     # this way we don't have to unmerge. we just discard the copy
-                    temp_learner = copy.deepcopy(self)
-                    temp_learner.merge_sets(ds)
-
+                    # temp_learner = copy.deepcopy(self)
+                    # temp_learner.merge_sets(ds)
                     # graph_violate_pattern, violated_patterns = violate_any_pattern2(pattern_list, temp_learner.pta.G)
                     # if graph_violate_pattern:
                     #     print(f'Violate a Pattern: {ds.s1} & {ds.s2} => score: {merging_score}')
@@ -173,24 +155,20 @@ class Learner:
                     #         write_to_file_in_new_line(self.with_pattern_file_name, f'{vp}')
                     #     # decrease the merging scour by 2 to avoid this merge
                     #     merging_score -= 2
-
+                    self.merge_sets(ds)
                     ds.merging_score = merging_score
                     write_to_file_in_new_line(self.with_pattern_file_name,f'Merging {ds.s1} & {ds.s2} => score: {ds.merging_score}' )
                     # print(f'Merging {ds.s1} & {ds.s2} => score: {ds.merging_score}')
-                    bias_merging_score(ds, self.exploration_map, temp_learner.pta.G)
+                    bias_merging_score(ds, self.exploration_map, self.pta.G)
                     ds.merging_score += ds.biased_merging_score
                     write_to_file_in_new_line(self.with_pattern_file_name, f'= > bisaed_score: {ds.merging_score}')
 
-                    # print(f'Merging score baised_EDSM: {ds.merging_score+ds.baised_merging_score}')
                     mergable_states.append(ds)
                     if ds.merging_score >= 0:
-                        # ds.print()
                         valid_for_at_least_one_red = True
                 else:
                     ds.merging_score = -1
-                    # ds.print()
 
-                # print(f'BLUE: {blue} - RED: {red}=> {ds.merging_score}')
                 write_to_file_in_new_line(self.with_pattern_file_name, f'BLUE: {blue} - RED: {red}=> {ds.merging_score}')
 
             if not valid_for_at_least_one_red:
@@ -201,10 +179,8 @@ class Learner:
 
         if valid_for_at_least_one_red:
             ds_with_highest_scour = self.pick_high_scour_pair(mergable_states)
-            print(f'{ds_with_highest_scour.s1} & {ds_with_highest_scour.s2} has the highest scour : {ds_with_highest_scour.merging_score}')
             write_to_file_in_new_line(self.with_pattern_file_name, f'{ds_with_highest_scour.s1} & {ds_with_highest_scour.s2} has the highest scour : {ds_with_highest_scour.merging_score}')
             if ds_with_highest_scour.s1.get_reference_state() != ds_with_highest_scour.s2.get_reference_state():
-                print(f'Incorrect merge: {ds_with_highest_scour.s1} & {ds_with_highest_scour.s2}')
                 write_to_file_in_new_line(self.with_pattern_file_name, f'Incorrect merge: {ds_with_highest_scour.s1} & {ds_with_highest_scour.s2}')
                 self.incorrect_merge_counter += 1
             else:
@@ -365,7 +341,7 @@ class Learner:
             target_out_edges = self.pta.G.get_outgoing_transitions_for_state(target)
             if self.is_in_target_out_edges(e, target_out_edges):
                 continue
-            temp_lbl = e.input
+            temp_lbl = e.label
 
             # if the edge is a self loop in the source state move it to the target state
             if e.is_self_loop():
@@ -379,7 +355,7 @@ class Learner:
     def is_in_target_out_edges(self, edge_tuple, edges_list):
         for e in edges_list:
             # if both edges have the same label
-            if e.input == edge_tuple.input:
+            if e.label == edge_tuple.label:
                 return True
         return False
 
@@ -388,7 +364,7 @@ class Learner:
         source_incoming_transitions = self.pta.G.get_incoming_transitions(source)
 
         for e in source_incoming_transitions:
-            temp_lbl = e.input
+            temp_lbl = e.label
             if not self.pta.G.has_incoming_transition_label(target, e):
                 self.pta.G.add_transition(e.from_state, target, temp_lbl)
             self.pta.G.delete_Transition(e)
@@ -476,11 +452,11 @@ class Learner:
                 current_state_out_transitions = self.pta.G.get_outgoing_transitions_for_state(s1)
                 other_state_out_transitions = self.pta.G.get_outgoing_transitions_for_list_of_states(s1, set_to_merge)
                 for s1_trans in current_state_out_transitions:
-                    label = s1_trans.input
+                    label = s1_trans.label
                     if label not in checked_lables:
                         checked_lables.append(label)
                         for other_state_out_trans in other_state_out_transitions:
-                            if label == other_state_out_trans.input:
+                            if label == other_state_out_trans.label:
                                 s1_target_state = s1_trans.to_state
                                 s2_target_state = other_state_out_trans.to_state
                                 add_something_new = ds.union(s1_target_state, s2_target_state)

@@ -2,7 +2,7 @@ import unittest
 
 from State import State
 from Transition import Transition
-from Utilities.EDSM import EDSM
+from Utilities.Learner import Learner
 from Utilities.PTA import PTA
 
 
@@ -13,7 +13,8 @@ class MyTestCase(unittest.TestCase):
         self.pta.build_pta(positive_traces)
 
     def test_something(self):
-        edsm = EDSM(self.pta)
+        edsm = Learner(self.pta)
+        edsm.setup('', '')
         source_state = self.pta.G.get_state_for_label(5)
         target_state = self.pta.G.get_state_for_label(1)
 
@@ -44,9 +45,12 @@ class MyTestCase(unittest.TestCase):
         }
         new_pta = PTA()
         new_pta.G.graph = expeted_graph
-        new_pta.G.initial_state = state0
-
-        # result = (== )
+        new_pta.G.set_initial_state(state0)
+        new_pta.G.set_alphabet(['a/1', 'a/2', 'b/1'])
+        new_pta.G.set_input_alphabet(['a', 'b'])
+        new_pta.G.set_output_alphabet(['1', '2'])
+        result = (new_pta.G == self.pta.G)
+        print(f'Result of comparison: {result}')
         self.assertEqual(new_pta.G , self.pta.G)  # add assertion here
 
 

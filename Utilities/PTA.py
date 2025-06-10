@@ -12,6 +12,7 @@ class PTA:
     def add_trace(self, trace):
         input_alphabet_set = set()
         output_alphabet_set = set()
+        alphabet_set = set()
         # if the graph is empty add the first trace
         if self.G.is_empty() :
             current_state = State(self.current_state_id)
@@ -26,6 +27,7 @@ class PTA:
                 new_transition = self.G.add_transition(current_state, to_state, trace[i])
                 input_alphabet_set.add(new_transition.input)
                 output_alphabet_set.add(new_transition.output)
+                alphabet_set.add(new_transition.label)
                 # the distination now become the source for the next transaction
                 current_state = to_state
         else:
@@ -48,6 +50,7 @@ class PTA:
                     new_transition = self.G.add_transition(current_state, to_state, trace[j])
                     input_alphabet_set.add(new_transition.input)
                     output_alphabet_set.add(new_transition.output)
+                    alphabet_set.add(new_transition.label)
                     # the distination now become the source for the next transaction
                     current_state = to_state
         # # add a special self-loop transition at the end of each trace.
@@ -56,18 +59,22 @@ class PTA:
         # new_transition = self.G.add_transition(current_state, current_state, 'to_be_continued / add_transition')
         # input_alphabet_set.add(new_transition.input)
         # output_alphabet_set.add(new_transition.output)
-        return input_alphabet_set, output_alphabet_set
+        return input_alphabet_set, output_alphabet_set, alphabet_set
 
     def build_pta(self, positive_traces):
         all_input = set()
         all_output = set()
+        alphabet_set = set()
         for t in positive_traces:
             input_set, output_set = self.add_trace(t)
             for i in input_set:
                 all_input.add(i)
             for o in output_set:
                 all_output.add(o)
-        return list(all_input), list(all_output)
+        self.G.set_alphabet(list(alphabet_set))
+        self.G.set_input_alphabet(list(all_input))
+        self.G.set_output_alphabet(list(all_output))
+        return list(all_input), list(all_output), list(alphabet_set)
 
     def add_trace_for_labeled_pta(self,RefDFA_G, trace):
         input_alphabet_set = set()

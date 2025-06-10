@@ -1,8 +1,8 @@
 digraph g {
-    	s0 [shape="circle" label="s0"];
-    	s1 [shape="circle" label="s1"];
-    	s2 [shape="circle" label="s2"];
-    	s3 [shape="circle" label="s3"];
+    	s0 [shape=doublecircle, label="s0"];
+    	s1 [shape=circle, label="s1"];
+    	s2 [shape=circle, label="s2"];
+    	s3 [shape=square, label="s3", fillcolor="yellow"];
 
     	s0 -> s1 [label="open / 1"];
     	s0 -> s0 [label="load / 1"];

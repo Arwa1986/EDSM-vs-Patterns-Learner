@@ -3,7 +3,7 @@ import unittest
 from Graph import Graph
 from State import State
 from Transition import Transition
-from Utilities.EDSM import EDSM
+from Utilities.Learner import Learner
 from Utilities.PTA import PTA
 
 
@@ -38,11 +38,12 @@ class MyTestCase(unittest.TestCase):
             self.state6: {}
         }
 
-        G.initial_state
+        G.initial_state = self.state0
 
         pta = PTA()
         pta.G = G
-        self.edsm = EDSM(pta)
+        self.edsm = Learner(pta)
+        self.edsm.setup('','')
 
     def test_states_with_same_input_different_output(self):
         compatible = self.edsm.is_input_compatible([self.state2, self.state5])

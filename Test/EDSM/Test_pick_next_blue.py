@@ -2,7 +2,7 @@ import unittest
 
 from State import State
 from Transition import Transition
-from Utilities.EDSM import EDSM
+from Utilities.Learner import Learner
 from Utilities.PTA import PTA
 
 
@@ -17,7 +17,8 @@ class MyTestCase(unittest.TestCase):
         self.pta = PTA()
         self.pta.build_pta(positive_traces)
     def test_blue_is_a_child_of_the_root(self):
-        edsm = EDSM(self.pta)
+        edsm = Learner(self.pta)
+        edsm.setup('', '')
         edsm.pick_next_blue(self.state0)
 
         expected_result = [self.state1]
@@ -25,7 +26,8 @@ class MyTestCase(unittest.TestCase):
         self.assertEqual(expected_result, edsm.blue_states)  # add assertion here
 
     def test_blue_is_not_a_child_of_the_root(self):
-        edsm = EDSM(self.pta)
+        edsm = Learner(self.pta)
+        edsm.setup('', '')
         edsm.red_states.append(self.state1)
         edsm.pick_next_blue(self.state0)
 

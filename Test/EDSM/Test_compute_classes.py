@@ -3,7 +3,7 @@ import unittest
 from State import State
 from Transition import Transition
 from Utilities.DISJOINTSETS import DisjointSet
-from Utilities.EDSM import EDSM
+from Utilities.Learner import Learner
 from Utilities.PTA import PTA
 
 
@@ -33,7 +33,8 @@ class MyTestCase(unittest.TestCase):
         self.pta.G.graph = graph
 
     def test_something(self):
-        edsm = EDSM(self.pta)
+        edsm = Learner(self.pta)
+        edsm.setup('','')
         edsm.red_states = [self.state1, self.state3, self.state6, self.state8]
         ds = DisjointSet()
         ds.s1 = self.state1

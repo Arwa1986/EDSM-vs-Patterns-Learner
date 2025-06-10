@@ -1,6 +1,6 @@
 import unittest
 
-from Utilities.EDSM import EDSM
+from Utilities.Learner import Learner
 from Utilities.PTA import PTA
 
 
@@ -13,7 +13,7 @@ class MyTestCase(unittest.TestCase):
         pta = PTA()
         pta.build_pta(positive_traces)
         pta.G.print_graph()
-        self.edsm = EDSM(pta)
+        self.edsm = Learner(pta)
 
     def test_learner(self):
         self.edsm.run_EDSM_learner()

@@ -3,7 +3,7 @@ import unittest
 from Graph import Graph
 from State import State
 from Transition import Transition
-from Utilities.EDSM import EDSM
+from Utilities.Learner import Learner
 from Utilities.PTA import PTA
 
 
@@ -38,11 +38,11 @@ class MyTestCase(unittest.TestCase):
             self.state6: {}
         }
 
-        G.initial_state
-
         pta = PTA()
         pta.G = G
-        self.edsm = EDSM(pta)
+        pta.G.set_initial_state(self.state0)
+        self.edsm = Learner(pta)
+        self.edsm.setup('','')
 
     def test_some_states_are_red(self):
         # self.edsm.pta.G.get_state_for_label(0).color = 'red'
@@ -53,7 +53,7 @@ class MyTestCase(unittest.TestCase):
         expected_result = [self.state0, self.state1, self.state4]
         self.assertEqual(actual_result, expected_result)
 
-    def test_some_states_are_red(self):
+    def test_some_states_are_red2(self):
         self.edsm.pta.G.get_state_for_label(2).color = 'red'
         self.edsm.update_red_states()
         actual_result = self.edsm.red_states

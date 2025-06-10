@@ -1,3 +1,5 @@
+import re
+
 from Graph import Graph
 from State import State
 
@@ -27,7 +29,7 @@ class APTA:
                 new_transition = self.G.add_transition(current_state, to_state, trace[i])
                 input_alphabet_set.add(new_transition.input)
                 output_alphabet_set.add(new_transition.output)
-                alphabet.add(new_transition.input)
+                alphabet.add(new_transition.label)
                 # the distination now become the source for the next transaction
                 current_state = to_state
         else:
@@ -50,7 +52,7 @@ class APTA:
                     new_transition = self.G.add_transition(current_state, to_state, trace[j])
                     input_alphabet_set.add(new_transition.input)
                     output_alphabet_set.add(new_transition.output)
-                    alphabet.add(new_transition.input)
+                    alphabet.add(new_transition.label)
                     # the distination now become the source for the next transaction
                     current_state = to_state
         return input_alphabet_set, output_alphabet_set, alphabet
@@ -77,7 +79,7 @@ class APTA:
                 new_transition = self.G.add_transition(current_state, to_state, trace[i])
                 input_alphabet_set.add(new_transition.input)
                 output_alphabet_set.add(new_transition.output)
-                alphabet.add(new_transition.input)
+                alphabet.add(new_transition.label)
                 # the distination now become the source for the next transaction
                 current_state = to_state
         else:
@@ -103,7 +105,7 @@ class APTA:
                     new_transition = self.G.add_transition(current_state, to_state, trace[j])
                     input_alphabet_set.add(new_transition.input)
                     output_alphabet_set.add(new_transition.output)
-                    alphabet.add(new_transition.input)
+                    alphabet.add(new_transition.label)
                     # the distination now become the source for the next transaction
                     current_state = to_state
         return input_alphabet_set, output_alphabet_set, alphabet
@@ -113,14 +115,6 @@ class APTA:
         all_output = set()
         alphabet_set = set()
         for t in positive_traces:
-            input_set, output_set, alphabet = self.add_neg_trace(t)
-            for i in input_set:
-                all_input.add(i)
-            for o in output_set:
-                all_output.add(o)
-            for a in alphabet:
-                alphabet_set.add(a)
-        for t in negative_traces:
             input_set, output_set, alphabet = self.add_pos_trace(t)
             for i in input_set:
                 all_input.add(i)
@@ -128,7 +122,18 @@ class APTA:
                 all_output.add(o)
             for a in alphabet:
                 alphabet_set.add(a)
-        return list(all_input), list(all_output)
+        for t in negative_traces:
+            input_set, output_set, alphabet = self.add_neg_trace(t)
+            for i in input_set:
+                all_input.add(i)
+            for o in output_set:
+                all_output.add(o)
+            for a in alphabet:
+                alphabet_set.add(a)
+        self.G.set_alphabet(list(alphabet_set))
+        self.G.set_input_alphabet(list(all_input))
+        self.G.set_output_alphabet(list(all_output))
+        return list(all_input), list(all_output), list(alphabet_set)
 
     def add_pos_trace_for_labeled_pta(self, RefDFA_G, trace):
         input_alphabet_set = set()
@@ -153,7 +158,7 @@ class APTA:
                 new_transition = self.G.add_transition(current_state, to_state, trace[i])
                 input_alphabet_set.add(new_transition.input)
                 output_alphabet_set.add(new_transition.output)
-                alphabet_set.add(new_transition.input)
+                alphabet_set.add(new_transition.label)
                 # the distination now become the source for the next transaction
                 current_state = to_state
                 currentStateRefDFA = RefDFA_to_state
@@ -181,7 +186,7 @@ class APTA:
                     new_transition = self.G.add_transition(current_state, to_state, trace[j])
                     input_alphabet_set.add(new_transition.input)
                     output_alphabet_set.add(new_transition.output)
-                    alphabet_set.add(new_transition.input)
+                    alphabet_set.add(new_transition.label)
                     # the distination now become the source for the next transaction
                     current_state = to_state
                     currentStateRefDFA = RefDFA_to_state
@@ -214,7 +219,7 @@ class APTA:
                 new_transition = self.G.add_transition(current_state, to_state, trace[i])
                 input_alphabet_set.add(new_transition.input)
                 output_alphabet_set.add(new_transition.output)
-                alphabet_set.add(new_transition.input)
+                alphabet_set.add(new_transition.label)
                 # the distination now become the source for the next transaction
                 current_state = to_state
                 currentStateRefDFA = RefDFA_to_state
@@ -223,9 +228,15 @@ class APTA:
             current_index = 0
             i=0
             while i  < len(trace):
-                if self.G.has_outgoing_transition_for_label(current_state, trace[i]):
-                    current_state = self.G.get_target_state_for_label(current_state, trace[i])
-                    currentStateRefDFA = RefDFA_G.get_target_state_for_label(currentStateRefDFA, trace[i])
+                _input, _output = self.split_input_output(trace[i])
+                out_transition = self.G.get_outgoing_transitions_for_state_with_input(current_state, _input)
+                # if self.G.has_outgoing_transition_for_label(current_state, trace[i]):
+                if out_transition:
+                    if out_transition.output == _output:
+                        current_state = self.G.get_target_state_for_label(current_state, trace[i])
+                        currentStateRefDFA = RefDFA_G.get_target_state_for_label(currentStateRefDFA, trace[i])
+                    else:
+                        return input_alphabet_set, output_alphabet_set, alphabet_set
                 else:
                     current_index = i
                     break
@@ -245,7 +256,7 @@ class APTA:
                     new_transition = self.G.add_transition(current_state, to_state, trace[j])
                     input_alphabet_set.add(new_transition.input)
                     output_alphabet_set.add(new_transition.output)
-                    alphabet_set.add(new_transition.input)
+                    alphabet_set.add(new_transition.label)
                     # the distination now become the source for the next transaction
                     current_state = to_state
                     currentStateRefDFA = RefDFA_to_state
@@ -276,6 +287,18 @@ class APTA:
         self.G.set_input_alphabet(list(all_input))
         self.G.set_output_alphabet(list(all_output))
         return list(all_input), list(all_output), list(alphabet_set)
+
+    def split_input_output(self, label):
+        match = re.search(r'\s*/\s*', label)
+        _input = None
+        _output = None
+        if match:
+            input_end = match.start()
+            output_start = match.end()
+            _input = label[:input_end]
+            _output = label[output_start:]
+        return _input, _output
+
 
 if __name__ == "__main__":
     pta = APTA()

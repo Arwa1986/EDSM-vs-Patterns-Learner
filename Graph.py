@@ -112,8 +112,9 @@ class Graph:
 
     def get_state_for_label(self, label):
         for state in self.get_all_states():
-            if state.input == label:
+            if state.label == label:
                 return state
+        return None
 
     def get_outgoing_transitions_for_state_with_input(self, state:State, input):
         if state in self.graph:
@@ -121,6 +122,7 @@ class Graph:
                 for tran in transitions:
                     if tran.input == input:
                         return tran
+        return None
 
     def get_outgoing_transitions_for_state(self, state:State):
         list_of_outgoing_transitions = []
@@ -216,7 +218,7 @@ class Graph:
         found = False
         for states, transitions in self.graph[state].items():
             for tran in transitions:
-                if tran.input == transition_label:
+                if tran.label == transition_label:
                     found =True
         return found
 
@@ -225,7 +227,7 @@ class Graph:
         target_state = None
         for to_state, transitions in self.graph[current_state].items():
             for tran in transitions:
-                if tran.input == trnsitionLabel:
+                if tran.label == trnsitionLabel:
                     target_state = to_state
 
         return target_state
@@ -270,7 +272,7 @@ class Graph:
         state2_outgoing_transitions = self.get_outgoing_transitions_for_state(state2)
         state2_labels = set()
         for transition in state2_outgoing_transitions:
-            state2_labels.add(transition.input)
+            state2_labels.add(transition.label)
 
         # Check if there is any common label
         common_labels = state1_labels.intersection(state2_labels)
@@ -313,7 +315,7 @@ class Graph:
         contents = 'MODULE main\nVAR\nstate:{'
 
         for s in range(len(states)):
-            contents += f'{states[s].input}'
+            contents += f'{states[s].label}'
             if s < len(states) - 1:
                 contents += ', '
         contents += f'}};\n'
@@ -339,7 +341,7 @@ class Graph:
                     f'init(state):={self.initial_state.label};\n'\
                     'next(state):=case\n'
         for t in transitions:
-            contents += f'state = {t.from_state.input} & input = {t.input} : {t.to_state.input};\n'
+            contents += f'state = {t.from_state.label} & input = {t.input} : {t.to_state.label};\n'
             # if t.to_state not in states_input_map:
             #     states_input_map[t.to_state] = [t]
             # else:
@@ -353,7 +355,7 @@ class Graph:
             contents += f'TRANS\n'
             for state, not_enabled_input in states_input_map.items():
                 for input in not_enabled_input:
-                    contents += f'!(state = {state.input} & input = {input}) &\n'
+                    contents += f'!(state = {state.label} & input = {input}) &\n'
             # replace the last & with ;
             contents = contents.rsplit('&', 1)
             contents = ';'.join(contents)
@@ -361,7 +363,7 @@ class Graph:
         # Defining the output for each state/input
         contents += f'TRANS\n'
         for i in range(len(transitions)):
-            contents += (f'(state = {transitions[i].from_state.input} & input = {transitions[i].input} '
+            contents += (f'(state = {transitions[i].from_state.label} & input = {transitions[i].input} '
                          f'-> output = {transitions[i].output})')
             if i < len(transitions) - 1:
                 contents += f' &\n'
@@ -406,6 +408,6 @@ class Graph:
                     missing_transitions.append((s, i_t))
             outgoing_transitions = graph_before_merge.get_outgoing_transitions_for_state(s)
             for o_t in outgoing_transitions:
-                if not self.has_outgoing_transition_for_label(target_state, o_t.input):
+                if not self.has_outgoing_transition_for_label(target_state, o_t.label):
                     missing_transitions.append((s, o_t))
         return missing_transitions

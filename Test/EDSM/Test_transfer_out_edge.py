@@ -2,7 +2,7 @@ import unittest
 
 from State import State
 from Transition import Transition
-from Utilities.EDSM import EDSM
+from Utilities.Learner import Learner
 from Utilities.PTA import PTA
 
 
@@ -13,7 +13,8 @@ class MyTestCase(unittest.TestCase):
         self.pta.build_pta(positive_traces)
 
     def test_something(self):
-        edsm = EDSM(self.pta)
+        edsm = Learner(self.pta)
+        edsm.setup('','')
         source_state = self.pta.G.get_state_for_label(5)
         target_state = self.pta.G.get_state_for_label(1)
 

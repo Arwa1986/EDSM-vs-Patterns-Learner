@@ -62,12 +62,12 @@ class MyTestCase(unittest.TestCase):
         expected_pta.initial_state = State(0)
         check_reference_states = True
         for state, transitions in pta.G.graph.items():
-            if state.input in [0, 4, 6, 9] and state.get_reference_state() == State(0):
-                print(f'{state.input}: true')
-            elif state.input in [1, 5, 8] and state.get_reference_state() == State(1):
-                print(f'{state.input}: true')
-            elif state.input in [2, 7] and state.get_reference_state() == State(2):
-                print(f'{state.input}: true')
+            if state.label in [0, 4, 6, 9] and state.get_reference_state() == State(0):
+                print(f'{state.label}: true')
+            elif state.label in [1, 5, 8] and state.get_reference_state() == State(1):
+                print(f'{state.label}: true')
+            elif state.label in [2, 7] and state.get_reference_state() == State(2):
+                print(f'{state.label}: true')
 
         self.assertEqual(expected_pta, pta.G)  # add assertion here
 

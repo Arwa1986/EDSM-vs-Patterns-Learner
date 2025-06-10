@@ -24,23 +24,23 @@ class Z:
         return f'Z({self.color_id})'
 
 class Y:
-    def __init__(self, input, output, parent_color_id, child_color_id):
+    def __init__(self, input, parent_color_id, child_color_id):
         self.input = input
-        self.output = output
+        # self.output = output
         self.parent_color_id = parent_color_id
         self.child_color_id = child_color_id
     def __eq__(self, other):
         if isinstance(other, Y):
-            return self.input == other.input and self.output == other.output and self.parent_color_id == other.parent_color_id and self.child_color_id == other.child_color_id
+            return self.input == other.input and self.parent_color_id == other.parent_color_id and self.child_color_id == other.child_color_id
         return False
     def __hash__(self):
-        return hash((self.input, self.output, self.parent_color_id, self.child_color_id))
+        return hash((self.input, self.parent_color_id, self.child_color_id))
     def __repr__(self):
-        return f'Y({self.input}, {self.output},{self.parent_color_id}, {self.child_color_id})'
+        return f'Y({self.input}, {self.parent_color_id}, {self.child_color_id})'
 
 class W:
-    def __init__(self, color_id, input, output):
-        self.color_id = color_id
+    def __init__(self, input, parent_color_id, output):
+        self.color_id = parent_color_id
         self.input = input
         self.output = output
     def __eq__(self, other):
@@ -50,4 +50,4 @@ class W:
     def __hash__(self):
         return hash((self.color_id, self.input, self.output))
     def __repr__(self):
-        return f'W({self.color_id}, {self.input}, {self.output})'
+        return f'W( {self.input}, {self.color_id}, {self.output})'

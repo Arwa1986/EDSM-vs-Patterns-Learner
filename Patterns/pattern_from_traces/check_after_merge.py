@@ -8,12 +8,12 @@ def bias_merging_score (ds, exp_map, graph_after_merge):
             out_trans = graph_after_merge.get_outgoing_transitions_for_state(target)
 
             for it in in_trans:
-                if it.input in exp_map.keys():
+                if it.label in exp_map.keys():
                     for ot in out_trans:
-                        if ot.input in exp_map[it.input]['followed_by'].keys():
-                            increase_score(ds, exp_map[it.input]['followed_by'][ot.input])
-                        if ot.input in exp_map[it.input]['not_followed_by']:
-                            decrease_score(ds, exp_map[it.input]['percentage_of_appearance'])
+                        if ot.label in exp_map[it.label]['followed_by'].keys():
+                            increase_score(ds, exp_map[it.label]['followed_by'][ot.label])
+                        if ot.label in exp_map[it.label]['not_followed_by']:
+                            decrease_score(ds, exp_map[it.label]['percentage_of_appearance'])
 
 def increase_score(ds, percentage):
     INCREASE_BY = ds.merging_score *(percentage/100)
