@@ -1,0 +1,18 @@
+digraph G {
+  rankdir=LR;
+  node [shape=circle, style=filled, fillcolor=white];
+  "0" [fillcolor=lightblue, shape=square];
+  "1" [shape=square];
+  "2" [shape=square];
+  "3" [shape=square];
+  "4" [shape=square];
+  "5" [shape=square];
+  "6" [shape=square];
+  "0" -> "6" [label="feature_rsp/ATT_Exchange_MTU_Request|ATT_Hdr|BTLE|BTLE_CTRL|BTLE_DATA|L2CAP_CmdHdr|L2CAP_Connection_Parameter_Update_Request|L2CAP_Hdr|LL_LENGTH_REQ\nlength_req/BTLE|BTLE_CTRL|BTLE_DATA|LL_LENGTH_RSP\nmtu_req/BTLE|BTLE_DATA\nlength_rsp/BTLE|BTLE_CTRL|BTLE_DATA|LL_REJECT_IND\npairing_req/BTLE|BTLE_DATA\nversion_req/BTLE|BTLE_CTRL|BTLE_DATA|LL_VERSION_IND\nfeature_req/BTLE|BTLE_CTRL|BTLE_DATA|LL_FEATURE_RSP"];
+  "1" -> "6" [label="feature_rsp/BTLE|BTLE_DATA\nlength_req/BTLE|BTLE_CTRL|BTLE_DATA|LL_LENGTH_RSP\nmtu_req/ATT_Exchange_MTU_Response|ATT_Hdr|BTLE|BTLE_DATA|L2CAP_Hdr\nlength_rsp/BTLE|BTLE_DATA\npairing_req/BTLE|BTLE_DATA|L2CAP_Hdr|SM_Hdr|SM_Pairing_Response\nversion_req/BTLE|BTLE_CTRL|BTLE_DATA|LL_VERSION_IND\nfeature_req/BTLE|BTLE_CTRL|BTLE_DATA|LL_FEATURE_RSP"];
+  "2" -> "6" [label="feature_rsp/ATT_Exchange_MTU_Request|ATT_Hdr|BTLE|BTLE_CTRL|BTLE_DATA|L2CAP_CmdHdr|L2CAP_Connection_Parameter_Update_Request|L2CAP_Hdr|LL_LENGTH_REQ\nlength_req/BTLE|BTLE_CTRL|BTLE_DATA|LL_LENGTH_RSP\nmtu_req/ATT_Exchange_MTU_Response|ATT_Hdr|BTLE|BTLE_DATA|L2CAP_Hdr\nlength_rsp/BTLE|BTLE_CTRL|BTLE_DATA|LL_REJECT_IND\npairing_req/BTLE|BTLE_DATA\nversion_req/BTLE|BTLE_CTRL|BTLE_DATA|LL_VERSION_IND\nfeature_req/BTLE|BTLE_CTRL|BTLE_DATA|LL_REJECT_IND"];
+  "3" -> "6" [label="feature_rsp/ATT_Exchange_MTU_Request|ATT_Exchange_MTU_Response|ATT_Hdr|BTLE|BTLE_CTRL|BTLE_DATA|L2CAP_CmdHdr|L2CAP_Connection_Parameter_Update_Request|L2CAP_Hdr|LL_LENGTH_REQ\nlength_req/BTLE|BTLE_CTRL|BTLE_DATA|LL_LENGTH_RSP\nmtu_req/ATT_Exchange_MTU_Request|ATT_Exchange_MTU_Response|ATT_Hdr|BTLE|BTLE_CTRL|BTLE_DATA|L2CAP_CmdHdr|L2CAP_Connection_Parameter_Update_Request|L2CAP_Hdr|LL_LENGTH_REQ|SM_Hdr|SM_Pairing_Response\nlength_rsp/BTLE|BTLE_CTRL|BTLE_DATA|LL_REJECT_IND\npairing_req/BTLE|BTLE_DATA\nversion_req/BTLE|BTLE_CTRL|BTLE_DATA|LL_VERSION_IND\nfeature_req/BTLE|BTLE_CTRL|BTLE_DATA|LL_FEATURE_RSP"];
+  "4" -> "6" [label="feature_rsp/ATT_Exchange_MTU_Response|ATT_Hdr|BTLE|BTLE_DATA|L2CAP_Hdr\nlength_req/BTLE|BTLE_CTRL|BTLE_DATA|LL_LENGTH_RSP\nmtu_req/BTLE|BTLE_DATA\nlength_rsp/BTLE|BTLE_CTRL|BTLE_DATA|LL_REJECT_IND\npairing_req/ATT_Exchange_MTU_Response|ATT_Hdr|BTLE|BTLE_DATA|L2CAP_Hdr\nversion_req/BTLE|BTLE_CTRL|BTLE_DATA|LL_REJECT_IND\nfeature_req/BTLE|BTLE_CTRL|BTLE_DATA|LL_FEATURE_RSP"];
+  "5" -> "6" [label="feature_rsp/ATT_Exchange_MTU_Request|ATT_Hdr|BTLE|BTLE_CTRL|BTLE_DATA|L2CAP_CmdHdr|L2CAP_Connection_Parameter_Update_Request|L2CAP_Hdr|LL_LENGTH_REQ|SM_Hdr|SM_Pairing_Response\nlength_req/BTLE|BTLE_CTRL|BTLE_DATA|LL_LENGTH_RSP\nmtu_req/BTLE|BTLE_DATA\nlength_rsp/BTLE|BTLE_CTRL|BTLE_DATA|LL_REJECT_IND\npairing_req/BTLE|BTLE_DATA\nversion_req/BTLE|BTLE_CTRL|BTLE_DATA|LL_VERSION_IND\nfeature_req/BTLE|BTLE_CTRL|BTLE_DATA|LL_FEATURE_RSP"];
+  "6" -> "6" [label="feature_rsp/ATT_Exchange_MTU_Request|ATT_Hdr|BTLE|BTLE_CTRL|BTLE_DATA|L2CAP_CmdHdr|L2CAP_Connection_Parameter_Update_Request|L2CAP_Hdr|LL_LENGTH_REQ\nlength_req/BTLE|BTLE_CTRL|BTLE_DATA|LL_LENGTH_RSP\nmtu_req/BTLE|BTLE_DATA\nlength_rsp/BTLE|BTLE_CTRL|BTLE_DATA|LL_REJECT_IND\npairing_req/BTLE|BTLE_DATA\nversion_req/BTLE|BTLE_DATA\nfeature_req/BTLE|BTLE_CTRL|BTLE_DATA|LL_FEATURE_RSP"];
+}

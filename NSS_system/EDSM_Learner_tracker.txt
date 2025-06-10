@@ -1,0 +1,110 @@
+BLUE_STATES: [State(1)]
+RED_STATES: [State(0)]
+RED: State(0) >< BLUE: State(1) 
+State(0): [State(0), State(1)]
+State(2): [State(2)]
+State(3): [State(3)]
+State(4): [State(4)]
+State(5): [State(5)]
+
+merging score for State(0) & State(1): 0
+BLUE_STATES: [State(2)]
+RED_STATES: [State(0), State(1)]
+RED: State(0) >< BLUE: State(2) 
+State(0): [State(0), State(2)]
+State(1): [State(1)]
+State(3): [State(3)]
+State(4): [State(4)]
+State(5): [State(5)]
+
+merging score for State(0) & State(2): 0
+RED: State(1) >< BLUE: State(2) 
+State(1): [State(1), State(2)]
+State(3): [State(3)]
+State(4): [State(4)]
+State(5): [State(5)]
+
+merging score for State(1) & State(2): 0
+BLUE_STATES: [State(3)]
+RED_STATES: [State(0), State(1), State(2)]
+RED: State(0) >< BLUE: State(3) 
+State(0): [State(0), State(3)]
+State(1): [State(1)]
+State(2): [State(2)]
+State(4): [State(4)]
+State(5): [State(5)]
+
+merging score for State(0) & State(3): 0
+RED: State(1) >< BLUE: State(3) 
+State(1): [State(1), State(3)]
+State(2): [State(2)]
+State(4): [State(4)]
+State(5): [State(5)]
+
+merging score for State(1) & State(3): 0
+RED: State(2) >< BLUE: State(3) 
+State(2): [State(2), State(3)]
+State(4): [State(4)]
+State(5): [State(5)]
+
+merging score for State(2) & State(3): 0
+BLUE_STATES: [State(4)]
+RED_STATES: [State(0), State(1), State(2), State(3)]
+RED: State(0) >< BLUE: State(4) 
+State(0): [State(0), State(4)]
+State(1): [State(1)]
+State(2): [State(2)]
+State(3): [State(3)]
+State(5): [State(5)]
+
+merging score for State(0) & State(4): 0
+RED: State(1) >< BLUE: State(4) 
+State(1): [State(1), State(4)]
+State(2): [State(2)]
+State(3): [State(3)]
+State(5): [State(5)]
+
+merging score for State(1) & State(4): 0
+RED: State(2) >< BLUE: State(4) 
+State(2): [State(2), State(4)]
+State(3): [State(3)]
+State(5): [State(5)]
+
+merging score for State(2) & State(4): 0
+RED: State(3) >< BLUE: State(4) 
+State(3): [State(3), State(4)]
+State(5): [State(5)]
+
+merging score for State(3) & State(4): 0
+BLUE_STATES: [State(5)]
+RED_STATES: [State(0), State(1), State(2), State(3), State(4)]
+RED: State(0) >< BLUE: State(5) 
+State(0): [State(0), State(5)]
+State(1): [State(1)]
+State(2): [State(2)]
+State(3): [State(3)]
+State(4): [State(4)]
+
+merging score for State(0) & State(5): 0
+RED: State(1) >< BLUE: State(5) 
+State(1): [State(1), State(5)]
+State(2): [State(2)]
+State(3): [State(3)]
+State(4): [State(4)]
+
+merging score for State(1) & State(5): 0
+RED: State(2) >< BLUE: State(5) 
+State(2): [State(2), State(5)]
+State(3): [State(3)]
+State(4): [State(4)]
+
+merging score for State(2) & State(5): 0
+RED: State(3) >< BLUE: State(5) 
+State(3): [State(3), State(5)]
+State(4): [State(4)]
+
+merging score for State(3) & State(5): 0
+RED: State(4) >< BLUE: State(5) 
+State(4): [State(4), State(5)]
+
+merging score for State(4) & State(5): 0

@@ -1,0 +1,302 @@
+Exploration Map
+==============================
+Event: ClientKeyExchange/ConnectionClosed
+  Followed by:
+  Not followed by:
+    ClientKeyExchange/ConnectionClosed
+    EmptyCertificate/Alert Fatal (Unexpected message) & ConnectionClosed
+    ApplicationDataEmpty/ConnectionClosed
+    ClientHelloRSA/Alert Fatal (Unexpected message) & ConnectionClosed
+    ClientHelloRSA/ServerHello & Certificate & ServerHelloDone
+    Finished/Alert Fatal (Unexpected message) & ConnectionClosed
+    ClientKeyExchange/Alert Fatal (Unexpected message) & ConnectionClosed
+    EmptyCertificate/ConnectionClosed
+    ClientKeyExchange/Empty
+    ApplicationData/ConnectionClosed
+    ChangeCipherSpec/Alert Fatal (Unexpected message) & ConnectionClosed
+    Finished/ChangeCipherSpec & Finished
+    ApplicationDataEmpty/Empty
+    ChangeCipherSpec/Empty
+    ApplicationData/Alert Fatal (Unexpected message) & ConnectionClosed
+Percentage_of_appearance: 1%
+------------------------------
+Event: EmptyCertificate/Alert Fatal (Unexpected message) & ConnectionClosed
+  Followed by:
+  Not followed by:
+    ClientKeyExchange/ConnectionClosed
+    EmptyCertificate/Alert Fatal (Unexpected message) & ConnectionClosed
+    ApplicationDataEmpty/ConnectionClosed
+    ClientHelloRSA/Alert Fatal (Unexpected message) & ConnectionClosed
+    ClientHelloRSA/ServerHello & Certificate & ServerHelloDone
+    Finished/Alert Fatal (Unexpected message) & ConnectionClosed
+    ClientKeyExchange/Alert Fatal (Unexpected message) & ConnectionClosed
+    EmptyCertificate/ConnectionClosed
+    ClientKeyExchange/Empty
+    ApplicationData/ConnectionClosed
+    ChangeCipherSpec/Alert Fatal (Unexpected message) & ConnectionClosed
+    Finished/ChangeCipherSpec & Finished
+    ApplicationDataEmpty/Empty
+    ChangeCipherSpec/Empty
+    ApplicationData/Alert Fatal (Unexpected message) & ConnectionClosed
+Percentage_of_appearance: 5%
+------------------------------
+Event: ApplicationDataEmpty/ConnectionClosed
+  Followed by:
+  Not followed by:
+    ClientKeyExchange/ConnectionClosed
+    EmptyCertificate/Alert Fatal (Unexpected message) & ConnectionClosed
+    ApplicationDataEmpty/ConnectionClosed
+    ClientHelloRSA/Alert Fatal (Unexpected message) & ConnectionClosed
+    ClientHelloRSA/ServerHello & Certificate & ServerHelloDone
+    Finished/Alert Fatal (Unexpected message) & ConnectionClosed
+    ClientKeyExchange/Alert Fatal (Unexpected message) & ConnectionClosed
+    EmptyCertificate/ConnectionClosed
+    ClientKeyExchange/Empty
+    ApplicationData/ConnectionClosed
+    ChangeCipherSpec/Alert Fatal (Unexpected message) & ConnectionClosed
+    Finished/ChangeCipherSpec & Finished
+    ApplicationDataEmpty/Empty
+    ChangeCipherSpec/Empty
+    ApplicationData/Alert Fatal (Unexpected message) & ConnectionClosed
+Percentage_of_appearance: 1%
+------------------------------
+Event: ClientHelloRSA/Alert Fatal (Unexpected message) & ConnectionClosed
+  Followed by:
+  Not followed by:
+    ClientKeyExchange/ConnectionClosed
+    EmptyCertificate/Alert Fatal (Unexpected message) & ConnectionClosed
+    ApplicationDataEmpty/ConnectionClosed
+    ClientHelloRSA/Alert Fatal (Unexpected message) & ConnectionClosed
+    ClientHelloRSA/ServerHello & Certificate & ServerHelloDone
+    Finished/Alert Fatal (Unexpected message) & ConnectionClosed
+    ClientKeyExchange/Alert Fatal (Unexpected message) & ConnectionClosed
+    EmptyCertificate/ConnectionClosed
+    ClientKeyExchange/Empty
+    ApplicationData/ConnectionClosed
+    ChangeCipherSpec/Alert Fatal (Unexpected message) & ConnectionClosed
+    Finished/ChangeCipherSpec & Finished
+    ApplicationDataEmpty/Empty
+    ChangeCipherSpec/Empty
+    ApplicationData/Alert Fatal (Unexpected message) & ConnectionClosed
+Percentage_of_appearance: 3%
+------------------------------
+Event: ClientHelloRSA/ServerHello & Certificate & ServerHelloDone
+  Followed by:
+    ClientKeyExchange/Empty: 100%
+    ApplicationDataEmpty/Empty: 100%
+  Not followed by:
+    ClientKeyExchange/ConnectionClosed
+    EmptyCertificate/Alert Fatal (Unexpected message) & ConnectionClosed
+    ApplicationDataEmpty/ConnectionClosed
+    ClientHelloRSA/Alert Fatal (Unexpected message) & ConnectionClosed
+    ClientHelloRSA/ServerHello & Certificate & ServerHelloDone
+    Finished/Alert Fatal (Unexpected message) & ConnectionClosed
+    ClientKeyExchange/Alert Fatal (Unexpected message) & ConnectionClosed
+    EmptyCertificate/ConnectionClosed
+    ApplicationData/ConnectionClosed
+    ChangeCipherSpec/Alert Fatal (Unexpected message) & ConnectionClosed
+    Finished/ChangeCipherSpec & Finished
+    ChangeCipherSpec/Empty
+    ApplicationData/Alert Fatal (Unexpected message) & ConnectionClosed
+Percentage_of_appearance: 1%
+------------------------------
+Event: Finished/Alert Fatal (Unexpected message) & ConnectionClosed
+  Followed by:
+  Not followed by:
+    ClientKeyExchange/ConnectionClosed
+    EmptyCertificate/Alert Fatal (Unexpected message) & ConnectionClosed
+    ApplicationDataEmpty/ConnectionClosed
+    ClientHelloRSA/Alert Fatal (Unexpected message) & ConnectionClosed
+    ClientHelloRSA/ServerHello & Certificate & ServerHelloDone
+    Finished/Alert Fatal (Unexpected message) & ConnectionClosed
+    ClientKeyExchange/Alert Fatal (Unexpected message) & ConnectionClosed
+    EmptyCertificate/ConnectionClosed
+    ClientKeyExchange/Empty
+    ApplicationData/ConnectionClosed
+    ChangeCipherSpec/Alert Fatal (Unexpected message) & ConnectionClosed
+    Finished/ChangeCipherSpec & Finished
+    ApplicationDataEmpty/Empty
+    ChangeCipherSpec/Empty
+    ApplicationData/Alert Fatal (Unexpected message) & ConnectionClosed
+Percentage_of_appearance: 1%
+------------------------------
+Event: ClientKeyExchange/Alert Fatal (Unexpected message) & ConnectionClosed
+  Followed by:
+  Not followed by:
+    ClientKeyExchange/ConnectionClosed
+    EmptyCertificate/Alert Fatal (Unexpected message) & ConnectionClosed
+    ApplicationDataEmpty/ConnectionClosed
+    ClientHelloRSA/Alert Fatal (Unexpected message) & ConnectionClosed
+    ClientHelloRSA/ServerHello & Certificate & ServerHelloDone
+    Finished/Alert Fatal (Unexpected message) & ConnectionClosed
+    ClientKeyExchange/Alert Fatal (Unexpected message) & ConnectionClosed
+    EmptyCertificate/ConnectionClosed
+    ClientKeyExchange/Empty
+    ApplicationData/ConnectionClosed
+    ChangeCipherSpec/Alert Fatal (Unexpected message) & ConnectionClosed
+    Finished/ChangeCipherSpec & Finished
+    ApplicationDataEmpty/Empty
+    ChangeCipherSpec/Empty
+    ApplicationData/Alert Fatal (Unexpected message) & ConnectionClosed
+Percentage_of_appearance: 1%
+------------------------------
+Event: EmptyCertificate/ConnectionClosed
+  Followed by:
+  Not followed by:
+    ClientKeyExchange/ConnectionClosed
+    EmptyCertificate/Alert Fatal (Unexpected message) & ConnectionClosed
+    ApplicationDataEmpty/ConnectionClosed
+    ClientHelloRSA/Alert Fatal (Unexpected message) & ConnectionClosed
+    ClientHelloRSA/ServerHello & Certificate & ServerHelloDone
+    Finished/Alert Fatal (Unexpected message) & ConnectionClosed
+    ClientKeyExchange/Alert Fatal (Unexpected message) & ConnectionClosed
+    EmptyCertificate/ConnectionClosed
+    ClientKeyExchange/Empty
+    ApplicationData/ConnectionClosed
+    ChangeCipherSpec/Alert Fatal (Unexpected message) & ConnectionClosed
+    Finished/ChangeCipherSpec & Finished
+    ApplicationDataEmpty/Empty
+    ChangeCipherSpec/Empty
+    ApplicationData/Alert Fatal (Unexpected message) & ConnectionClosed
+Percentage_of_appearance: 1%
+------------------------------
+Event: ClientKeyExchange/Empty
+  Followed by:
+    ApplicationDataEmpty/Empty: 83%
+    ChangeCipherSpec/Empty: 100%
+  Not followed by:
+    ClientKeyExchange/ConnectionClosed
+    EmptyCertificate/Alert Fatal (Unexpected message) & ConnectionClosed
+    ApplicationDataEmpty/ConnectionClosed
+    ClientHelloRSA/Alert Fatal (Unexpected message) & ConnectionClosed
+    ClientHelloRSA/ServerHello & Certificate & ServerHelloDone
+    Finished/Alert Fatal (Unexpected message) & ConnectionClosed
+    ClientKeyExchange/Alert Fatal (Unexpected message) & ConnectionClosed
+    EmptyCertificate/ConnectionClosed
+    ClientKeyExchange/Empty
+    ApplicationData/ConnectionClosed
+    ChangeCipherSpec/Alert Fatal (Unexpected message) & ConnectionClosed
+    Finished/ChangeCipherSpec & Finished
+    ApplicationData/Alert Fatal (Unexpected message) & ConnectionClosed
+Percentage_of_appearance: 4%
+------------------------------
+Event: ApplicationData/ConnectionClosed
+  Followed by:
+  Not followed by:
+    ClientKeyExchange/ConnectionClosed
+    EmptyCertificate/Alert Fatal (Unexpected message) & ConnectionClosed
+    ApplicationDataEmpty/ConnectionClosed
+    ClientHelloRSA/Alert Fatal (Unexpected message) & ConnectionClosed
+    ClientHelloRSA/ServerHello & Certificate & ServerHelloDone
+    Finished/Alert Fatal (Unexpected message) & ConnectionClosed
+    ClientKeyExchange/Alert Fatal (Unexpected message) & ConnectionClosed
+    EmptyCertificate/ConnectionClosed
+    ClientKeyExchange/Empty
+    ApplicationData/ConnectionClosed
+    ChangeCipherSpec/Alert Fatal (Unexpected message) & ConnectionClosed
+    Finished/ChangeCipherSpec & Finished
+    ApplicationDataEmpty/Empty
+    ChangeCipherSpec/Empty
+    ApplicationData/Alert Fatal (Unexpected message) & ConnectionClosed
+Percentage_of_appearance: 1%
+------------------------------
+Event: ChangeCipherSpec/Alert Fatal (Unexpected message) & ConnectionClosed
+  Followed by:
+  Not followed by:
+    ClientKeyExchange/ConnectionClosed
+    EmptyCertificate/Alert Fatal (Unexpected message) & ConnectionClosed
+    ApplicationDataEmpty/ConnectionClosed
+    ClientHelloRSA/Alert Fatal (Unexpected message) & ConnectionClosed
+    ClientHelloRSA/ServerHello & Certificate & ServerHelloDone
+    Finished/Alert Fatal (Unexpected message) & ConnectionClosed
+    ClientKeyExchange/Alert Fatal (Unexpected message) & ConnectionClosed
+    EmptyCertificate/ConnectionClosed
+    ClientKeyExchange/Empty
+    ApplicationData/ConnectionClosed
+    ChangeCipherSpec/Alert Fatal (Unexpected message) & ConnectionClosed
+    Finished/ChangeCipherSpec & Finished
+    ApplicationDataEmpty/Empty
+    ChangeCipherSpec/Empty
+    ApplicationData/Alert Fatal (Unexpected message) & ConnectionClosed
+Percentage_of_appearance: 3%
+------------------------------
+Event: Finished/ChangeCipherSpec & Finished
+  Followed by:
+    ApplicationDataEmpty/Empty: 70%
+  Not followed by:
+    ClientKeyExchange/ConnectionClosed
+    EmptyCertificate/Alert Fatal (Unexpected message) & ConnectionClosed
+    ApplicationDataEmpty/ConnectionClosed
+    ClientHelloRSA/Alert Fatal (Unexpected message) & ConnectionClosed
+    ClientHelloRSA/ServerHello & Certificate & ServerHelloDone
+    Finished/Alert Fatal (Unexpected message) & ConnectionClosed
+    ClientKeyExchange/Alert Fatal (Unexpected message) & ConnectionClosed
+    EmptyCertificate/ConnectionClosed
+    ClientKeyExchange/Empty
+    ApplicationData/ConnectionClosed
+    ChangeCipherSpec/Alert Fatal (Unexpected message) & ConnectionClosed
+    Finished/ChangeCipherSpec & Finished
+    ChangeCipherSpec/Empty
+    ApplicationData/Alert Fatal (Unexpected message) & ConnectionClosed
+Percentage_of_appearance: 14%
+------------------------------
+Event: ApplicationDataEmpty/Empty
+  Followed by:
+    ApplicationDataEmpty/Empty: 63%
+    ClientKeyExchange/Empty: 7%
+    ChangeCipherSpec/Empty: 11%
+    Finished/ChangeCipherSpec & Finished: 15%
+  Not followed by:
+    ClientKeyExchange/ConnectionClosed
+    EmptyCertificate/Alert Fatal (Unexpected message) & ConnectionClosed
+    ApplicationDataEmpty/ConnectionClosed
+    ClientHelloRSA/Alert Fatal (Unexpected message) & ConnectionClosed
+    ClientHelloRSA/ServerHello & Certificate & ServerHelloDone
+    Finished/Alert Fatal (Unexpected message) & ConnectionClosed
+    ClientKeyExchange/Alert Fatal (Unexpected message) & ConnectionClosed
+    EmptyCertificate/ConnectionClosed
+    ApplicationData/ConnectionClosed
+    ChangeCipherSpec/Alert Fatal (Unexpected message) & ConnectionClosed
+    ApplicationData/Alert Fatal (Unexpected message) & ConnectionClosed
+Percentage_of_appearance: 51%
+------------------------------
+Event: ChangeCipherSpec/Empty
+  Followed by:
+    Finished/ChangeCipherSpec & Finished: 60%
+    ApplicationDataEmpty/Empty: 47%
+  Not followed by:
+    ClientKeyExchange/ConnectionClosed
+    EmptyCertificate/Alert Fatal (Unexpected message) & ConnectionClosed
+    ApplicationDataEmpty/ConnectionClosed
+    ClientHelloRSA/Alert Fatal (Unexpected message) & ConnectionClosed
+    ClientHelloRSA/ServerHello & Certificate & ServerHelloDone
+    Finished/Alert Fatal (Unexpected message) & ConnectionClosed
+    ClientKeyExchange/Alert Fatal (Unexpected message) & ConnectionClosed
+    EmptyCertificate/ConnectionClosed
+    ClientKeyExchange/Empty
+    ApplicationData/ConnectionClosed
+    ChangeCipherSpec/Alert Fatal (Unexpected message) & ConnectionClosed
+    ChangeCipherSpec/Empty
+    ApplicationData/Alert Fatal (Unexpected message) & ConnectionClosed
+Percentage_of_appearance: 10%
+------------------------------
+Event: ApplicationData/Alert Fatal (Unexpected message) & ConnectionClosed
+  Followed by:
+  Not followed by:
+    ClientKeyExchange/ConnectionClosed
+    EmptyCertificate/Alert Fatal (Unexpected message) & ConnectionClosed
+    ApplicationDataEmpty/ConnectionClosed
+    ClientHelloRSA/Alert Fatal (Unexpected message) & ConnectionClosed
+    ClientHelloRSA/ServerHello & Certificate & ServerHelloDone
+    Finished/Alert Fatal (Unexpected message) & ConnectionClosed
+    ClientKeyExchange/Alert Fatal (Unexpected message) & ConnectionClosed
+    EmptyCertificate/ConnectionClosed
+    ClientKeyExchange/Empty
+    ApplicationData/ConnectionClosed
+    ChangeCipherSpec/Alert Fatal (Unexpected message) & ConnectionClosed
+    Finished/ChangeCipherSpec & Finished
+    ApplicationDataEmpty/Empty
+    ChangeCipherSpec/Empty
+    ApplicationData/Alert Fatal (Unexpected message) & ConnectionClosed
+Percentage_of_appearance: 4%
+------------------------------

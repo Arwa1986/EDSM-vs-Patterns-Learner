@@ -1,0 +1,152 @@
+__________Learning_Positive Traces_________
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ClientKeyExchange/Empty
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ClientKeyExchange/Empty
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ClientKeyExchange/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ClientKeyExchange/Empty
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ClientKeyExchange/Empty, ChangeCipherSpec/Empty
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ClientKeyExchange/Empty, ApplicationDataEmpty/Empty
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ApplicationDataEmpty/Empty, ClientKeyExchange/Empty
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ApplicationDataEmpty/Empty, ClientKeyExchange/Empty, ChangeCipherSpec/Empty, ApplicationDataEmpty/Empty
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ApplicationDataEmpty/Empty, ClientKeyExchange/Empty, ApplicationDataEmpty/Empty, ChangeCipherSpec/Empty, Finished/ChangeCipherSpec & Finished, ApplicationDataEmpty/Empty
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ApplicationDataEmpty/Empty, ClientKeyExchange/Empty, ChangeCipherSpec/Empty
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ClientKeyExchange/Empty, ChangeCipherSpec/Empty, Finished/ChangeCipherSpec & Finished, ApplicationDataEmpty/Empty
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ClientKeyExchange/Empty, ApplicationDataEmpty/Empty, ChangeCipherSpec/Empty, Finished/ChangeCipherSpec & Finished
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ClientKeyExchange/Empty, ApplicationDataEmpty/Empty
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ClientKeyExchange/Empty, ChangeCipherSpec/Empty, Finished/ChangeCipherSpec & Finished
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ClientKeyExchange/Empty, ApplicationDataEmpty/Empty, ChangeCipherSpec/Empty, ApplicationDataEmpty/Empty, Finished/ChangeCipherSpec & Finished, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ApplicationDataEmpty/Empty, ClientKeyExchange/Empty, ApplicationDataEmpty/Empty
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ApplicationDataEmpty/Empty, ClientKeyExchange/Empty, ApplicationDataEmpty/Empty, ChangeCipherSpec/Empty, Finished/ChangeCipherSpec & Finished
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ApplicationDataEmpty/Empty, ClientKeyExchange/Empty, ChangeCipherSpec/Empty, ApplicationDataEmpty/Empty, Finished/ChangeCipherSpec & Finished
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ClientKeyExchange/Empty, ChangeCipherSpec/Empty, ApplicationDataEmpty/Empty, Finished/ChangeCipherSpec & Finished
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ApplicationDataEmpty/Empty, ClientKeyExchange/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ChangeCipherSpec/Empty, Finished/ChangeCipherSpec & Finished
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ClientKeyExchange/Empty, ChangeCipherSpec/Empty, ApplicationDataEmpty/Empty
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ClientKeyExchange/Empty, ChangeCipherSpec/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ClientKeyExchange/Empty, ChangeCipherSpec/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, Finished/ChangeCipherSpec & Finished, ApplicationDataEmpty/Empty
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ClientKeyExchange/Empty, ChangeCipherSpec/Empty
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ApplicationDataEmpty/Empty, ClientKeyExchange/Empty, ChangeCipherSpec/Empty, Finished/ChangeCipherSpec & Finished
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ClientKeyExchange/Empty, ChangeCipherSpec/Empty, ApplicationDataEmpty/Empty
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ClientKeyExchange/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ChangeCipherSpec/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, Finished/ChangeCipherSpec & Finished, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ClientKeyExchange/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ChangeCipherSpec/Empty, Finished/ChangeCipherSpec & Finished, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ApplicationDataEmpty/Empty, ClientKeyExchange/Empty, ChangeCipherSpec/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, Finished/ChangeCipherSpec & Finished, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ApplicationDataEmpty/Empty, ClientKeyExchange/Empty, ChangeCipherSpec/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ApplicationDataEmpty/Empty, ClientKeyExchange/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ApplicationDataEmpty/Empty, ClientKeyExchange/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ApplicationDataEmpty/Empty, ClientKeyExchange/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ChangeCipherSpec/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, Finished/ChangeCipherSpec & Finished
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ApplicationDataEmpty/Empty, ClientKeyExchange/Empty, ChangeCipherSpec/Empty, Finished/ChangeCipherSpec & Finished, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ClientKeyExchange/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ChangeCipherSpec/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ClientKeyExchange/Empty, ApplicationDataEmpty/Empty, ChangeCipherSpec/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, Finished/ChangeCipherSpec & Finished
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ApplicationDataEmpty/Empty, ClientKeyExchange/Empty, ChangeCipherSpec/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ApplicationDataEmpty/Empty, ClientKeyExchange/Empty, ApplicationDataEmpty/Empty, ChangeCipherSpec/Empty, ApplicationDataEmpty/Empty, Finished/ChangeCipherSpec & Finished, ApplicationDataEmpty/Empty
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ClientKeyExchange/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ChangeCipherSpec/Empty, ApplicationDataEmpty/Empty
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ClientKeyExchange/Empty, ApplicationDataEmpty/Empty, ChangeCipherSpec/Empty, Finished/ChangeCipherSpec & Finished, ApplicationDataEmpty/Empty
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ClientKeyExchange/Empty, ChangeCipherSpec/Empty, Finished/ChangeCipherSpec & Finished, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ClientKeyExchange/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ChangeCipherSpec/Empty, Finished/ChangeCipherSpec & Finished
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ClientKeyExchange/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ChangeCipherSpec/Empty, Finished/ChangeCipherSpec & Finished
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ApplicationDataEmpty/Empty, ClientKeyExchange/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ChangeCipherSpec/Empty
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ApplicationDataEmpty/Empty, ClientKeyExchange/Empty, ApplicationDataEmpty/Empty, ChangeCipherSpec/Empty
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ApplicationDataEmpty/Empty, ClientKeyExchange/Empty, ChangeCipherSpec/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, Finished/ChangeCipherSpec & Finished
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ClientKeyExchange/Empty, ChangeCipherSpec/Empty
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ClientKeyExchange/Empty, ChangeCipherSpec/Empty, ApplicationDataEmpty/Empty, Finished/ChangeCipherSpec & Finished, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ClientKeyExchange/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ChangeCipherSpec/Empty, ApplicationDataEmpty/Empty, Finished/ChangeCipherSpec & Finished, ApplicationDataEmpty/Empty
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ClientKeyExchange/Empty, ChangeCipherSpec/Empty, Finished/ChangeCipherSpec & Finished, ApplicationDataEmpty/Empty
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ApplicationDataEmpty/Empty, ClientKeyExchange/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ApplicationDataEmpty/Empty, ClientKeyExchange/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ChangeCipherSpec/Empty, ApplicationDataEmpty/Empty
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ClientKeyExchange/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ClientKeyExchange/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ClientKeyExchange/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ChangeCipherSpec/Empty, Finished/ChangeCipherSpec & Finished, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ClientKeyExchange/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ChangeCipherSpec/Empty, ApplicationDataEmpty/Empty, Finished/ChangeCipherSpec & Finished, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ClientKeyExchange/Empty, ApplicationDataEmpty/Empty, ChangeCipherSpec/Empty, Finished/ChangeCipherSpec & Finished, ApplicationDataEmpty/Empty
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ClientKeyExchange/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ChangeCipherSpec/Empty, Finished/ChangeCipherSpec & Finished, ApplicationDataEmpty/Empty
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ClientKeyExchange/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ChangeCipherSpec/Empty
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ClientKeyExchange/Empty, ChangeCipherSpec/Empty, ApplicationDataEmpty/Empty, Finished/ChangeCipherSpec & Finished, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ApplicationDataEmpty/Empty, ClientKeyExchange/Empty, ApplicationDataEmpty/Empty, ChangeCipherSpec/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ClientKeyExchange/Empty, ApplicationDataEmpty/Empty, ChangeCipherSpec/Empty
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ClientKeyExchange/Empty, ChangeCipherSpec/Empty, Finished/ChangeCipherSpec & Finished, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ClientKeyExchange/Empty, ApplicationDataEmpty/Empty
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ClientKeyExchange/Empty, ChangeCipherSpec/Empty, Finished/ChangeCipherSpec & Finished
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ClientKeyExchange/Empty, ChangeCipherSpec/Empty
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ApplicationDataEmpty/Empty, ClientKeyExchange/Empty, ChangeCipherSpec/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, Finished/ChangeCipherSpec & Finished
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ClientKeyExchange/Empty, ChangeCipherSpec/Empty, Finished/ChangeCipherSpec & Finished, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty
+__________Learning_Negative Traces_________
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ApplicationDataEmpty / ConnectionClosed
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ApplicationDataEmpty/Empty, ClientHelloRSA/Alert Fatal (Unexpected message) & ConnectionClosed
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ClientKeyExchange/Empty, ApplicationDataEmpty/Empty, EmptyCertificate/Alert Fatal (Unexpected message) & ConnectionClosed
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ApplicationData/Alert Fatal (Unexpected message) & ConnectionClosed
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, EmptyCertificate/Alert Fatal (Unexpected message) & ConnectionClosed
+ChangeCipherSpec/Empty
+ApplicationData/ConnectionClosed
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ClientKeyExchange/Empty, ChangeCipherSpec/Empty, Finished/ChangeCipherSpec & Finished, Finished/Alert Fatal (Unexpected message) & ConnectionClosed
+ClientHelloRSA / Alert Fatal (Unexpected message) & ConnectionClosed
+ClientKeyExchange/ConnectionClosed
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ClientKeyExchange / ConnectionClosed
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ClientKeyExchange/Empty, EmptyCertificate/Alert Fatal (Unexpected message) & ConnectionClosed
+ClientHelloRSA / ConnectionClosed
+EmptyCertificate/ConnectionClosed
+ApplicationDataEmpty/ConnectionClosed
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ClientHelloRSA/Alert Fatal (Unexpected message) & ConnectionClosed
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ApplicationDataEmpty/Empty, ClientKeyExchange/Empty, ChangeCipherSpec/Empty, ApplicationData/Alert Fatal (Unexpected message) & ConnectionClosed
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ChangeCipherSpec/Alert Fatal (Unexpected message) & ConnectionClosed
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ClientKeyExchange/Empty, ChangeCipherSpec/Empty, ChangeCipherSpec/Alert Fatal (Unexpected message) & ConnectionClosed
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ApplicationDataEmpty/Empty, ClientKeyExchange/Empty, ApplicationDataEmpty/Empty, ChangeCipherSpec/Empty, Finished/ChangeCipherSpec & Finished, ApplicationDataEmpty/Empty, EmptyCertificate/Alert Fatal (Unexpected message) & ConnectionClosed
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ClientKeyExchange/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty / ConnectionClosed
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ClientKeyExchange/Empty, ChangeCipherSpec/Empty, Finished/ChangeCipherSpec & Finished, ApplicationDataEmpty/Empty, ChangeCipherSpec/Alert Fatal (Unexpected message) & ConnectionClosed
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ApplicationDataEmpty/Empty, ApplicationDataEmpty / ConnectionClosed
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ApplicationDataEmpty/Empty, EmptyCertificate/Alert Fatal (Unexpected message) & ConnectionClosed
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ClientKeyExchange/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ChangeCipherSpec/Empty, ApplicationDataEmpty/Empty, ClientHelloRSA/Alert Fatal (Unexpected message) & ConnectionClosed
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty / ConnectionClosed
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ClientKeyExchange/Empty, ApplicationData/Alert Fatal (Unexpected message) & ConnectionClosed
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ApplicationDataEmpty/Empty, ClientKeyExchange/Empty, ClientHelloRSA/Alert Fatal (Unexpected message) & ConnectionClosed
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ClientKeyExchange/Empty, ClientKeyExchange/Alert Fatal (Unexpected message) & ConnectionClosed
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ClientKeyExchange/Empty, ApplicationDataEmpty/Empty, Finished/Alert Fatal (Unexpected message) & ConnectionClosed
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ClientKeyExchange/Empty, ApplicationDataEmpty/Empty, ApplicationData/Alert Fatal (Unexpected message) & ConnectionClosed
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ApplicationDataEmpty/Empty, ApplicationData/Alert Fatal (Unexpected message) & ConnectionClosed
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ClientKeyExchange/Empty, ApplicationDataEmpty/Empty, ChangeCipherSpec/Empty, ChangeCipherSpec/Alert Fatal (Unexpected message) & ConnectionClosed
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ClientKeyExchange/Empty, ApplicationDataEmpty/Empty, ChangeCipherSpec/Empty, ClientHelloRSA/Alert Fatal (Unexpected message) & ConnectionClosed
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ClientKeyExchange/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ApplicationData/Alert Fatal (Unexpected message) & ConnectionClosed
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ApplicationDataEmpty/Empty, ClientKeyExchange/Empty, EmptyCertificate/Alert Fatal (Unexpected message) & ConnectionClosed
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, EmptyCertificate/Alert Fatal (Unexpected message) & ConnectionClosed
+__________EVALUATION_Positive Traces_________
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ClientKeyExchange/Empty, ApplicationDataEmpty/Empty, ChangeCipherSpec/Empty, Finished/ChangeCipherSpec & Finished, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ClientKeyExchange/Empty, ChangeCipherSpec/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, Finished/ChangeCipherSpec & Finished
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ClientKeyExchange/Empty, ChangeCipherSpec/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ClientKeyExchange/Empty, ChangeCipherSpec/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ApplicationDataEmpty/Empty
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ClientKeyExchange/Empty
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ClientKeyExchange/Empty, ApplicationDataEmpty/Empty, ChangeCipherSpec/Empty, ApplicationDataEmpty/Empty
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ClientKeyExchange/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ClientKeyExchange/Empty, ChangeCipherSpec/Empty
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ApplicationDataEmpty/Empty, ClientKeyExchange/Empty, ApplicationDataEmpty/Empty, ChangeCipherSpec/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, Finished/ChangeCipherSpec & Finished
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ApplicationDataEmpty/Empty, ClientKeyExchange/Empty, ChangeCipherSpec/Empty, Finished/ChangeCipherSpec & Finished, ApplicationDataEmpty/Empty
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ClientKeyExchange/Empty, ApplicationDataEmpty/Empty, ChangeCipherSpec/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ClientKeyExchange/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ClientKeyExchange/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ClientKeyExchange/Empty, ApplicationDataEmpty/Empty, ChangeCipherSpec/Empty, ApplicationDataEmpty/Empty
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ClientKeyExchange/Empty, ApplicationDataEmpty/Empty
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ClientKeyExchange/Empty, ApplicationDataEmpty/Empty, ChangeCipherSpec/Empty, ApplicationDataEmpty/Empty, Finished/ChangeCipherSpec & Finished, ApplicationDataEmpty/Empty
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ClientKeyExchange/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ChangeCipherSpec/Empty
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ClientKeyExchange/Empty, ApplicationDataEmpty/Empty, ChangeCipherSpec/Empty
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ClientKeyExchange/Empty
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ClientKeyExchange/Empty, ApplicationDataEmpty/Empty, ChangeCipherSpec/Empty, Finished/ChangeCipherSpec & Finished, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ClientKeyExchange/Empty, ChangeCipherSpec/Empty, ApplicationDataEmpty/Empty, Finished/ChangeCipherSpec & Finished, ApplicationDataEmpty/Empty
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ClientKeyExchange/Empty, ChangeCipherSpec/Empty, ApplicationDataEmpty/Empty, Finished/ChangeCipherSpec & Finished, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ClientKeyExchange/Empty, ChangeCipherSpec/Empty, Finished/ChangeCipherSpec & Finished, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ClientKeyExchange/Empty, ChangeCipherSpec/Empty, ApplicationDataEmpty/Empty, Finished/ChangeCipherSpec & Finished, ApplicationDataEmpty/Empty
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ClientKeyExchange/Empty, ChangeCipherSpec/Empty, Finished/ChangeCipherSpec & Finished, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty
+__________EVALUATION_Negative Traces_________
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ClientKeyExchange/Empty, ChangeCipherSpec / Alert Fatal (Unexpected message) & ConnectionClosed
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ClientKeyExchange/Empty, ApplicationDataEmpty / ConnectionClosed
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ClientKeyExchange / Alert Fatal (Unexpected message) & ConnectionClosed
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ApplicationDataEmpty/Empty, ClientKeyExchange / ConnectionClosed
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, Finished/Alert Fatal (Unexpected message) & ConnectionClosed
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ClientKeyExchange/Empty, ChangeCipherSpec/Empty, ClientHelloRSA/Alert Fatal (Unexpected message) & ConnectionClosed
+Finished/ConnectionClosed
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ApplicationDataEmpty/Empty, ClientKeyExchange/Empty, Finished/Alert Fatal (Unexpected message) & ConnectionClosed
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ClientKeyExchange/Empty, ChangeCipherSpec / ConnectionClosed
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ClientKeyExchange/Empty, ChangeCipherSpec/Empty, ClientKeyExchange/Alert Fatal (Unexpected message) & ConnectionClosed
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ApplicationDataEmpty/Empty, ApplicationDataEmpty/Empty, ClientKeyExchange / ConnectionClosed
+ClientHelloRSA/ServerHello & Certificate & ServerHelloDone, ClientKeyExchange/Empty, ClientHelloRSA/Alert Fatal (Unexpected message) & ConnectionClosed

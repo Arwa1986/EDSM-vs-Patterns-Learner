@@ -1,0 +1,14 @@
+__________Learning______________
+__________Positive Traces_________
+WATER / ok, 
+WATER / ok, WATER / ok, POD / ok, WATER / ok, CLEAN / ok, WATER / ok, 
+WATER / ok, POD / ok, 
+__________Negative Traces_________
+WATER / error, 
+WATER / ok, CLEAN / ok, POD / ok, WATER / error, 
+POD / ok, WATER / error, 
+CLEAN / ok, WATER / error, 
+__________EVALUATION______________
+__________Positive Traces_________
+POD / ok, 
+__________Negative Traces_________

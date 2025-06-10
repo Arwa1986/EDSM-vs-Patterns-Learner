@@ -1,0 +1,4 @@
+system_name,true_positive,true_negative,false_positive,false_negative,precision,recall,specificity,F_measure,Accuracy,BCR,actual_size,size_after_learning,correct_merges,incorrect_merges
+Bluetooth_CYW43455_classical,12,15,0,13,1.0,0.48,1.0,0.6,0.7,0.7,152,32,9,26
+OpenSSL_1.0.2_server_regular_classical,27,12,0,0,1.0,1.0,1.0,1.0,1.0,1.0,145,19,2,2
+coffeemachine_classical,27,13,0,1,1.0,0.9642857142857143,1.0,1.0,1.0,1.0,137,21,5,12

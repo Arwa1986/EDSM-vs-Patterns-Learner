@@ -1,0 +1,17 @@
+digraph G {
+  rankdir=LR;
+  node [shape=circle, style=filled, fillcolor=white];
+  "0" [fillcolor=lightblue, shape=doublecircle];
+  "1" [fillcolor=red, shape=doublecircle];
+  "8" [fillcolor=red, shape=square];
+  "9" [fillcolor=red, shape=doublecircle];
+  "12" [fillcolor=red, shape=doublecircle];
+  "0" -> "1" [label="WATER / ok"];
+  "0" -> "8" [label="WATER / error"];
+  "0" -> "12" [label="POD / ok\nCLEAN / ok"];
+  "1" -> "9" [label="CLEAN / ok"];
+  "1" -> "1" [label="WATER / ok\nPOD / ok"];
+  "9" -> "12" [label="POD / ok"];
+  "9" -> "1" [label="WATER / ok"];
+  "12" -> "8" [label="WATER / error"];
+}

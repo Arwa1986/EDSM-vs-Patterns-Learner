@@ -1,0 +1,153 @@
+__________Learning_Positive Traces_________
+WATER / ok
+CLEAN / ok, POD / ok
+POD / ok
+POD / ok, CLEAN / ok, POD / ok, CLEAN / ok
+CLEAN / ok
+CLEAN / ok, CLEAN / ok
+POD / ok, WATER / ok, WATER / ok
+POD / ok, POD / ok, POD / ok
+WATER / ok, WATER / ok
+WATER / ok, POD / ok
+POD / ok, WATER / ok, WATER / ok, WATER / ok
+CLEAN / ok, POD / ok, POD / ok, WATER / ok, BUTTON / coffee, CLEAN / ok, WATER / ok, CLEAN / ok
+WATER / ok, POD / ok, BUTTON / coffee, CLEAN / ok, CLEAN / ok, WATER / ok, CLEAN / ok
+POD / ok, POD / ok, CLEAN / ok, WATER / ok
+WATER / ok, WATER / ok, POD / ok, BUTTON / coffee, CLEAN / ok
+POD / ok, WATER / ok, BUTTON / coffee, CLEAN / ok, POD / ok, WATER / ok
+POD / ok, POD / ok, WATER / ok
+CLEAN / ok, WATER / ok, WATER / ok, POD / ok
+POD / ok, POD / ok, CLEAN / ok, POD / ok, WATER / ok
+POD / ok, CLEAN / ok
+CLEAN / ok, WATER / ok, CLEAN / ok
+CLEAN / ok, WATER / ok
+POD / ok, WATER / ok
+POD / ok, POD / ok, WATER / ok, CLEAN / ok, WATER / ok
+POD / ok, CLEAN / ok, CLEAN / ok, POD / ok, CLEAN / ok, CLEAN / ok
+CLEAN / ok, POD / ok, WATER / ok
+POD / ok, POD / ok, WATER / ok, WATER / ok, WATER / ok, POD / ok
+CLEAN / ok, CLEAN / ok, WATER / ok
+WATER / ok, CLEAN / ok, CLEAN / ok
+POD / ok, POD / ok, WATER / ok, BUTTON / coffee
+POD / ok, WATER / ok, WATER / ok, POD / ok, POD / ok
+WATER / ok, CLEAN / ok, POD / ok, CLEAN / ok, WATER / ok, POD / ok
+POD / ok, CLEAN / ok, POD / ok
+CLEAN / ok, CLEAN / ok, CLEAN / ok, POD / ok, WATER / ok, BUTTON / coffee, CLEAN / ok
+WATER / ok, POD / ok, POD / ok
+CLEAN / ok, POD / ok, POD / ok, CLEAN / ok
+WATER / ok, WATER / ok, WATER / ok, POD / ok, POD / ok, POD / ok
+CLEAN / ok, WATER / ok, CLEAN / ok, POD / ok, WATER / ok, WATER / ok
+POD / ok, WATER / ok, CLEAN / ok, POD / ok
+WATER / ok, CLEAN / ok, POD / ok, WATER / ok
+CLEAN / ok, POD / ok, CLEAN / ok, WATER / ok, WATER / ok
+WATER / ok, CLEAN / ok, CLEAN / ok, POD / ok
+CLEAN / ok, WATER / ok, WATER / ok
+CLEAN / ok, WATER / ok, POD / ok, POD / ok
+WATER / ok, WATER / ok, POD / ok, WATER / ok, CLEAN / ok, WATER / ok, WATER / ok
+POD / ok, POD / ok, POD / ok, POD / ok
+CLEAN / ok, POD / ok, CLEAN / ok
+POD / ok, POD / ok, CLEAN / ok, POD / ok
+POD / ok, POD / ok, WATER / ok, CLEAN / ok
+POD / ok, WATER / ok, WATER / ok, BUTTON / coffee
+CLEAN / ok, WATER / ok, CLEAN / ok, POD / ok, WATER / ok
+WATER / ok, WATER / ok, CLEAN / ok, POD / ok, CLEAN / ok
+CLEAN / ok, POD / ok, POD / ok, POD / ok, WATER / ok, POD / ok
+WATER / ok, CLEAN / ok, POD / ok
+CLEAN / ok, CLEAN / ok, POD / ok, WATER / ok
+POD / ok, POD / ok, POD / ok, WATER / ok
+WATER / ok, WATER / ok, WATER / ok
+WATER / ok, POD / ok, POD / ok, BUTTON / coffee
+WATER / ok, POD / ok, WATER / ok
+CLEAN / ok, WATER / ok, POD / ok, WATER / ok, BUTTON / coffee
+POD / ok, CLEAN / ok, POD / ok, POD / ok
+WATER / ok, POD / ok, CLEAN / ok
+POD / ok, CLEAN / ok, CLEAN / ok, WATER / ok, CLEAN / ok, WATER / ok
+CLEAN / ok, WATER / ok, CLEAN / ok, POD / ok
+CLEAN / ok, WATER / ok, CLEAN / ok, WATER / ok, POD / ok, WATER / ok
+CLEAN / ok, CLEAN / ok, CLEAN / ok
+WATER / ok, POD / ok, BUTTON / coffee, CLEAN / ok, POD / ok
+POD / ok, WATER / ok, POD / ok, WATER / ok
+WATER / ok, WATER / ok, POD / ok, BUTTON / coffee
+WATER / ok, POD / ok, CLEAN / ok, WATER / ok
+CLEAN / ok, POD / ok, WATER / ok, WATER / ok
+CLEAN / ok, POD / ok, POD / ok, POD / ok, WATER / ok
+__________Learning_Negative Traces_________
+WATER / ok, WATER / error
+CLEAN / error
+BUTTON / error
+WATER / ok, CLEAN / error
+POD / ok, POD / ok, POD / ok, WATER / error
+WATER / error
+CLEAN / ok, CLEAN / ok, POD / ok, CLEAN / error
+WATER / ok, CLEAN / ok, CLEAN / error
+POD / ok, CLEAN / error
+WATER / ok, WATER / ok, CLEAN / ok, POD / ok, CLEAN / ok, WATER / error
+WATER / ok, POD / ok, CLEAN / ok, CLEAN / ok, POD / error
+WATER / ok, POD / ok, BUTTON / coffee, POD / error
+POD / ok, WATER / error
+POD / ok, CLEAN / ok, POD / error
+POD / ok, WATER / ok, BUTTON / error
+WATER / ok, CLEAN / ok, POD / error
+CLEAN / ok, CLEAN / ok, WATER / error
+CLEAN / ok, WATER / ok, WATER / ok, POD / error
+CLEAN / ok, WATER / ok, CLEAN / error
+POD / ok, WATER / ok, POD / error
+CLEAN / ok, CLEAN / ok, CLEAN / error
+WATER / ok, WATER / ok, WATER / ok, WATER / ok, WATER / error
+POD / ok, POD / ok, CLEAN / ok, WATER / error
+CLEAN / ok, CLEAN / ok, WATER / ok, WATER / ok, POD / ok, POD / error
+POD / ok, POD / ok, WATER / ok, CLEAN / error
+WATER / ok, POD / ok, WATER / error
+POD / ok, POD / ok, BUTTON / error
+WATER / ok, BUTTON / error
+WATER / ok, CLEAN / ok, WATER / ok, CLEAN / error
+POD / ok, BUTTON / error
+WATER / ok, POD / ok, BUTTON / coffee, CLEAN / ok, POD / ok, CLEAN / ok, BUTTON / error
+CLEAN / ok, WATER / ok, POD / ok, CLEAN / error
+WATER / ok, CLEAN / ok, WATER / error
+WATER / ok, POD / ok, POD / error
+CLEAN / ok, CLEAN / ok, POD / error
+POD / ok, POD / error
+__________EVALUATION_Positive Traces_________
+WATER / ok, POD / ok, WATER / ok, BUTTON / coffee
+POD / ok, POD / ok
+WATER / ok, WATER / ok, CLEAN / ok, WATER / ok
+WATER / ok, WATER / ok, POD / ok
+POD / ok, POD / ok, CLEAN / ok
+POD / ok, POD / ok, CLEAN / ok, WATER / ok, CLEAN / ok, POD / ok
+CLEAN / ok, CLEAN / ok, POD / ok
+POD / ok, WATER / ok, CLEAN / ok, WATER / ok
+POD / ok, POD / ok, WATER / ok, WATER / ok
+POD / ok, CLEAN / ok, WATER / ok, CLEAN / ok, CLEAN / ok
+CLEAN / ok, WATER / ok, POD / ok, WATER / ok
+POD / ok, POD / ok, WATER / ok, CLEAN / ok, WATER / ok, CLEAN / ok
+WATER / ok, POD / ok, BUTTON / coffee, CLEAN / ok
+WATER / ok, WATER / ok, POD / ok, POD / ok
+POD / ok, WATER / ok, CLEAN / ok, CLEAN / ok
+WATER / ok, WATER / ok, WATER / ok, WATER / ok
+POD / ok, CLEAN / ok, CLEAN / ok, POD / ok
+WATER / ok, CLEAN / ok
+POD / ok, WATER / ok, BUTTON / coffee
+WATER / ok, WATER / ok, WATER / ok, POD / ok, WATER / ok
+WATER / ok, POD / ok, POD / ok, BUTTON / coffee, CLEAN / ok
+CLEAN / ok, WATER / ok, WATER / ok, WATER / ok
+CLEAN / ok, POD / ok, CLEAN / ok, WATER / ok
+WATER / ok, WATER / ok, CLEAN / ok
+POD / ok, CLEAN / ok, CLEAN / ok
+WATER / ok, WATER / ok, CLEAN / ok, CLEAN / ok
+CLEAN / ok, WATER / ok, WATER / ok, CLEAN / ok, CLEAN / ok, CLEAN / ok
+WATER / ok, POD / ok, BUTTON / coffee
+__________EVALUATION_Negative Traces_________
+CLEAN / ok, POD / error
+WATER / ok, POD / error
+POD / ok, WATER / ok, WATER / error
+WATER / ok, CLEAN / ok, WATER / ok, POD / ok, CLEAN / error
+CLEAN / ok, WATER / ok, CLEAN / ok, WATER / ok, CLEAN / ok, POD / error
+CLEAN / ok, WATER / ok, POD / ok, POD / ok, CLEAN / ok, CLEAN / ok, BUTTON / error
+WATER / ok, WATER / ok, CLEAN / error
+POD / error
+CLEAN / ok, WATER / error
+CLEAN / ok, BUTTON / error
+WATER / ok, CLEAN / ok, WATER / ok, BUTTON / error
+POD / ok, POD / ok, POD / error
+CLEAN / ok, CLEAN / ok, POD / ok, POD / ok, WATER / ok, WATER / error

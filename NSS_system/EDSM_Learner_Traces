@@ -1,0 +1,7 @@
+__________Learning______________
+__________Positive Traces_________
+ClientHelloRSA/ServerHello Certificate & CertificateRequest & ServerHelloDone, EmptyCertificate/Empty, ClientKeyExchange/Empty, 
+ClientHelloRSA/ServerHello Certificate & CertificateRequest & ServerHelloDone, EmptyCertificate/Empty, 
+ClientHelloRSA/ServerHello Certificate & CertificateRequest & ServerHelloDone, EmptyCertificate/Empty, ClientKeyExchange/Empty, ChangeCipherSpec/Empty, Finished/ChangeCipherSpec & Finished, 
+ClientHelloRSA/ServerHello Certificate & CertificateRequest & ServerHelloDone, EmptyCertificate/Empty, ClientKeyExchange/Empty, ChangeCipherSpec/Empty, 
+ClientHelloRSA/ServerHello Certificate & CertificateRequest & ServerHelloDone, 

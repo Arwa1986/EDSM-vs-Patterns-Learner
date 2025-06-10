@@ -1,0 +1,118 @@
+BLUE_STATES: [State(1), State(117), State(118), State(120), State(122), State(123)]
+RED_STATES: [State(0)]
+BLUE: State(1) - RED: State(0)=> -1
+BLUE_STATES: [State(117), State(118), State(120), State(122), State(123), State(2), State(3), State(115), State(116), State(124), State(126)]
+RED_STATES: [State(0), State(1)]
+BLUE: State(117) - RED: State(0)=> -1
+BLUE: State(117) - RED: State(1)=> -1
+BLUE_STATES: [State(118), State(120), State(122), State(123), State(2), State(3), State(115), State(116), State(124), State(126)]
+RED_STATES: [State(0), State(1), State(117)]
+BLUE: State(118) - RED: State(0)=> -1
+BLUE: State(118) - RED: State(1)=> -1
+Merging State(117) & State(118) => score: 0
+= > bisaed_score: 0
+BLUE: State(118) - RED: State(117)=> 0
+RED_STATES: [State(0), State(1), State(117)]
+BLUE: State(120) - RED: State(0)=> -1
+BLUE: State(120) - RED: State(1)=> -1
+Merging State(117) & State(120) => score: 0
+= > bisaed_score: 0
+BLUE: State(120) - RED: State(117)=> 0
+RED_STATES: [State(0), State(1), State(117)]
+BLUE: State(122) - RED: State(0)=> -1
+BLUE: State(122) - RED: State(1)=> -1
+Merging State(117) & State(122) => score: 0
+= > bisaed_score: 0
+BLUE: State(122) - RED: State(117)=> 0
+RED_STATES: [State(0), State(1), State(117)]
+BLUE: State(123) - RED: State(0)=> -1
+BLUE: State(123) - RED: State(1)=> -1
+Merging State(117) & State(123) => score: 0
+= > bisaed_score: 0
+BLUE: State(123) - RED: State(117)=> 0
+RED_STATES: [State(0), State(1), State(117)]
+BLUE: State(2) - RED: State(0)=> -1
+BLUE: State(2) - RED: State(1)=> -1
+BLUE: State(2) - RED: State(117)=> -1
+RED_STATES: [State(0), State(1), State(117)]
+BLUE: State(3) - RED: State(0)=> -1
+Merging State(1) & State(3) => score: 62
+= > bisaed_score: 1077.5599999999997
+BLUE: State(3) - RED: State(1)=> 1077.5599999999997
+BLUE: State(3) - RED: State(117)=> -1
+RED_STATES: [State(0), State(1), State(117)]
+BLUE: State(115) - RED: State(0)=> -1
+BLUE: State(115) - RED: State(1)=> -1
+Merging State(117) & State(115) => score: 0
+= > bisaed_score: 0
+BLUE: State(115) - RED: State(117)=> 0
+RED_STATES: [State(0), State(1), State(117)]
+BLUE: State(116) - RED: State(0)=> -1
+BLUE: State(116) - RED: State(1)=> -1
+Merging State(117) & State(116) => score: 0
+= > bisaed_score: 0
+BLUE: State(116) - RED: State(117)=> 0
+RED_STATES: [State(0), State(1), State(117)]
+BLUE: State(124) - RED: State(0)=> -1
+BLUE: State(124) - RED: State(1)=> -1
+Merging State(117) & State(124) => score: 0
+= > bisaed_score: 0
+BLUE: State(124) - RED: State(117)=> 0
+RED_STATES: [State(0), State(1), State(117)]
+BLUE: State(126) - RED: State(0)=> -1
+BLUE: State(126) - RED: State(1)=> -1
+Merging State(117) & State(126) => score: 0
+= > bisaed_score: 0
+BLUE: State(126) - RED: State(117)=> 0
+State(1) & State(3) has the highest scour : 1077.5599999999997
+BLUE_STATES: [State(2)]
+RED_STATES: [State(0), State(1), State(117)]
+BLUE: State(2) - RED: State(0)=> -1
+BLUE: State(2) - RED: State(1)=> -1
+BLUE: State(2) - RED: State(117)=> -1
+BLUE_STATES: [State(6), State(10), State(132), State(134), State(121), State(133)]
+RED_STATES: [State(0), State(1), State(2), State(117)]
+BLUE: State(6) - RED: State(0)=> -1
+BLUE: State(6) - RED: State(1)=> -1
+Merging State(2) & State(6) => score: 37
+= > bisaed_score: 324.49
+BLUE: State(6) - RED: State(2)=> 324.49
+BLUE: State(6) - RED: State(117)=> -1
+RED_STATES: [State(0), State(1), State(2), State(117)]
+BLUE: State(10) - RED: State(0)=> -1
+Merging State(1) & State(10) => score: 18
+= > bisaed_score: 67.68
+BLUE: State(10) - RED: State(1)=> 67.68
+Merging State(2) & State(10) => score: 0
+= > bisaed_score: 0.0
+BLUE: State(10) - RED: State(2)=> 0.0
+BLUE: State(10) - RED: State(117)=> -1
+RED_STATES: [State(0), State(1), State(2), State(117)]
+BLUE: State(132) - RED: State(0)=> -1
+BLUE: State(132) - RED: State(1)=> -1
+BLUE: State(132) - RED: State(2)=> -1
+Merging State(117) & State(132) => score: 0
+= > bisaed_score: 0
+BLUE: State(132) - RED: State(117)=> 0
+RED_STATES: [State(0), State(1), State(2), State(117)]
+BLUE: State(134) - RED: State(0)=> -1
+BLUE: State(134) - RED: State(1)=> -1
+BLUE: State(134) - RED: State(2)=> -1
+Merging State(117) & State(134) => score: 0
+= > bisaed_score: 0
+BLUE: State(134) - RED: State(117)=> 0
+RED_STATES: [State(0), State(1), State(2), State(117)]
+BLUE: State(121) - RED: State(0)=> -1
+BLUE: State(121) - RED: State(1)=> -1
+BLUE: State(121) - RED: State(2)=> -1
+Merging State(117) & State(121) => score: 0
+= > bisaed_score: 0
+BLUE: State(121) - RED: State(117)=> 0
+RED_STATES: [State(0), State(1), State(2), State(117)]
+BLUE: State(133) - RED: State(0)=> -1
+BLUE: State(133) - RED: State(1)=> -1
+BLUE: State(133) - RED: State(2)=> -1
+Merging State(117) & State(133) => score: 0
+= > bisaed_score: 0
+BLUE: State(133) - RED: State(117)=> 0
+State(2) & State(6) has the highest scour : 324.49

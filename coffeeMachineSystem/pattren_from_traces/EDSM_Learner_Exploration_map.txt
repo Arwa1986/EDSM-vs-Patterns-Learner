@@ -1,0 +1,98 @@
+Exploration Map
+==============================
+Event: WATER / error
+  Followed by:
+  Not followed by:
+    WATER / error
+    CLEAN / error
+    CLEAN / ok
+    WATER / ok
+    BUTTON / error
+    POD / error
+    POD / ok
+    BUTTON / coffee
+------------------------------
+Event: CLEAN / error
+  Followed by:
+  Not followed by:
+    WATER / error
+    CLEAN / error
+    CLEAN / ok
+    WATER / ok
+    BUTTON / error
+    POD / error
+    POD / ok
+    BUTTON / coffee
+------------------------------
+Event: CLEAN / ok
+  Followed by:
+    POD / ok: 33%
+    WATER / ok: 33%
+  Not followed by:
+    WATER / error
+    CLEAN / error
+    CLEAN / ok
+    BUTTON / error
+    POD / error
+    BUTTON / coffee
+------------------------------
+Event: WATER / ok
+  Followed by:
+    WATER / ok: 25%
+    POD / ok: 50%
+    CLEAN / ok: 50%
+  Not followed by:
+    WATER / error
+    CLEAN / error
+    BUTTON / error
+    POD / error
+    BUTTON / coffee
+------------------------------
+Event: BUTTON / error
+  Followed by:
+  Not followed by:
+    WATER / error
+    CLEAN / error
+    CLEAN / ok
+    WATER / ok
+    BUTTON / error
+    POD / error
+    POD / ok
+    BUTTON / coffee
+------------------------------
+Event: POD / error
+  Followed by:
+  Not followed by:
+    WATER / error
+    CLEAN / error
+    CLEAN / ok
+    WATER / ok
+    BUTTON / error
+    POD / error
+    POD / ok
+    BUTTON / coffee
+------------------------------
+Event: POD / ok
+  Followed by:
+    WATER / ok: 25%
+  Not followed by:
+    WATER / error
+    CLEAN / error
+    CLEAN / ok
+    BUTTON / error
+    POD / error
+    POD / ok
+    BUTTON / coffee
+------------------------------
+Event: BUTTON / coffee
+  Followed by:
+  Not followed by:
+    WATER / error
+    CLEAN / error
+    CLEAN / ok
+    WATER / ok
+    BUTTON / error
+    POD / error
+    POD / ok
+    BUTTON / coffee
+------------------------------

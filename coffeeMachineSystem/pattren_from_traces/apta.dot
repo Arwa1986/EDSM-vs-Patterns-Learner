@@ -1,0 +1,35 @@
+digraph G {
+  rankdir=LR;
+  node [shape=circle, style=filled, fillcolor=white];
+  "0" [fillcolor=lightblue, shape=doublecircle];
+  "1" [shape=doublecircle];
+  "2" [shape=doublecircle];
+  "3" [shape=doublecircle];
+  "4" [shape=doublecircle];
+  "5" [shape=doublecircle];
+  "6" [shape=doublecircle];
+  "7" [shape=doublecircle];
+  "8" [shape=square];
+  "9" [shape=doublecircle];
+  "10" [shape=doublecircle];
+  "11" [shape=square];
+  "12" [shape=doublecircle];
+  "13" [shape=square];
+  "14" [shape=doublecircle];
+  "15" [shape=square];
+  "0" -> "1" [label="WATER / ok"];
+  "0" -> "8" [label="WATER / error"];
+  "0" -> "12" [label="POD / ok"];
+  "0" -> "14" [label="CLEAN / ok"];
+  "1" -> "2" [label="WATER / ok"];
+  "1" -> "7" [label="POD / ok"];
+  "1" -> "9" [label="CLEAN / ok"];
+  "2" -> "3" [label="POD / ok"];
+  "3" -> "4" [label="WATER / ok"];
+  "4" -> "5" [label="CLEAN / ok"];
+  "5" -> "6" [label="WATER / ok"];
+  "9" -> "10" [label="POD / ok"];
+  "10" -> "11" [label="WATER / error"];
+  "12" -> "13" [label="WATER / error"];
+  "14" -> "15" [label="WATER / error"];
+}
