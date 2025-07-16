@@ -52,8 +52,8 @@ def get_model(sat_solution, variables_map, initial_state_in_partial_model, numbe
         graph_dict[state] = {}
     for (parent_color_id, input), transition in transition_map_temp.items():
         child_color_id = transition["child_color_id"]
-        parent_state = next((state for state in accepted_rejected_map.values() if state.label == parent_color_id), None)
-        child_state =  next((state for state in accepted_rejected_map.values() if state.label == child_color_id), None)
+        parent_state = next((state for state in graph_dict.keys() if state.label == parent_color_id), None)
+        child_state =  next((state for state in graph_dict.keys() if state.label == child_color_id), None)
         if parent_state and child_state:
             if parent_state not in graph_dict.keys():
                 graph_dict[parent_state] = {child_state : [Transition(parent_state, child_state, f'{input}/{transition["output"]}')]}

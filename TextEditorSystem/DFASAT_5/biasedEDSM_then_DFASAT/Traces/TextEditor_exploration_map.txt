@@ -1,0 +1,152 @@
+Exploration Map
+==============================
+Event: exit / 0
+  Followed by:
+  Not followed by:
+    exit / 0
+    edit / 0
+    exit / 2
+    open / 1
+    load / 0
+    open / 0
+    save / 0
+    edit / 1
+    save / 1
+    load / 1
+Percentage_of_appearance: 10%
+------------------------------
+Event: edit / 0
+  Followed by:
+  Not followed by:
+    exit / 0
+    edit / 0
+    exit / 2
+    open / 1
+    load / 0
+    open / 0
+    save / 0
+    edit / 1
+    save / 1
+    load / 1
+Percentage_of_appearance: 10%
+------------------------------
+Event: exit / 2
+  Followed by:
+  Not followed by:
+    exit / 0
+    edit / 0
+    exit / 2
+    open / 1
+    load / 0
+    open / 0
+    save / 0
+    edit / 1
+    save / 1
+    load / 1
+Percentage_of_appearance: 5%
+------------------------------
+Event: open / 1
+  Followed by:
+    exit / 2: 50%
+    edit / 1: 100%
+  Not followed by:
+    exit / 0
+    edit / 0
+    open / 1
+    load / 0
+    open / 0
+    save / 0
+    save / 1
+    load / 1
+Percentage_of_appearance: 10%
+------------------------------
+Event: load / 0
+  Followed by:
+  Not followed by:
+    exit / 0
+    edit / 0
+    exit / 2
+    open / 1
+    load / 0
+    open / 0
+    save / 0
+    edit / 1
+    save / 1
+    load / 1
+Percentage_of_appearance: 5%
+------------------------------
+Event: open / 0
+  Followed by:
+  Not followed by:
+    exit / 0
+    edit / 0
+    exit / 2
+    open / 1
+    load / 0
+    open / 0
+    save / 0
+    edit / 1
+    save / 1
+    load / 1
+Percentage_of_appearance: 5%
+------------------------------
+Event: save / 0
+  Followed by:
+  Not followed by:
+    exit / 0
+    edit / 0
+    exit / 2
+    open / 1
+    load / 0
+    open / 0
+    save / 0
+    edit / 1
+    save / 1
+    load / 1
+Percentage_of_appearance: 5%
+------------------------------
+Event: edit / 1
+  Followed by:
+    edit / 1: 57%
+    save / 1: 14%
+  Not followed by:
+    exit / 0
+    edit / 0
+    exit / 2
+    open / 1
+    load / 0
+    open / 0
+    save / 0
+    load / 1
+Percentage_of_appearance: 35%
+------------------------------
+Event: save / 1
+  Followed by:
+    edit / 1: 100%
+  Not followed by:
+    exit / 0
+    edit / 0
+    exit / 2
+    open / 1
+    load / 0
+    open / 0
+    save / 0
+    save / 1
+    load / 1
+Percentage_of_appearance: 5%
+------------------------------
+Event: load / 1
+  Followed by:
+    load / 1: 50%
+    open / 1: 50%
+  Not followed by:
+    exit / 0
+    edit / 0
+    exit / 2
+    load / 0
+    open / 0
+    save / 0
+    edit / 1
+    save / 1
+Percentage_of_appearance: 10%
+------------------------------

@@ -1,0 +1,153 @@
+X(0, 0): 1
+X(0, 1): 2
+X(0, 2): 3
+X(6, 0): 4
+X(6, 1): 5
+X(6, 2): 6
+X(15, 0): 7
+X(15, 1): 8
+X(15, 2): 9
+X(18, 0): 10
+X(18, 1): 11
+X(18, 2): 12
+X(20, 0): 13
+X(20, 1): 14
+X(20, 2): 15
+Z(0): 16
+Z(1): 17
+Z(2): 18
+YW(exit, 2 , 0, 0): 19
+YW(exit, 2 , 0, 1): 20
+YW(exit, 2 , 0, 2): 21
+YW(exit, 2 , 1, 0): 22
+YW(exit, 2 , 1, 1): 23
+YW(exit, 2 , 1, 2): 24
+YW(exit, 2 , 2, 0): 25
+YW(exit, 2 , 2, 1): 26
+YW(exit, 2 , 2, 2): 27
+YW(exit, 0 , 0, 0): 28
+YW(exit, 0 , 0, 1): 29
+YW(exit, 0 , 0, 2): 30
+YW(exit, 0 , 1, 0): 31
+YW(exit, 0 , 1, 1): 32
+YW(exit, 0 , 1, 2): 33
+YW(exit, 0 , 2, 0): 34
+YW(exit, 0 , 2, 1): 35
+YW(exit, 0 , 2, 2): 36
+YW(exit, 1 , 0, 0): 37
+YW(exit, 1 , 0, 1): 38
+YW(exit, 1 , 0, 2): 39
+YW(exit, 1 , 1, 0): 40
+YW(exit, 1 , 1, 1): 41
+YW(exit, 1 , 1, 2): 42
+YW(exit, 1 , 2, 0): 43
+YW(exit, 1 , 2, 1): 44
+YW(exit, 1 , 2, 2): 45
+YW(save, 2 , 0, 0): 46
+YW(save, 2 , 0, 1): 47
+YW(save, 2 , 0, 2): 48
+YW(save, 2 , 1, 0): 49
+YW(save, 2 , 1, 1): 50
+YW(save, 2 , 1, 2): 51
+YW(save, 2 , 2, 0): 52
+YW(save, 2 , 2, 1): 53
+YW(save, 2 , 2, 2): 54
+YW(save, 0 , 0, 0): 55
+YW(save, 0 , 0, 1): 56
+YW(save, 0 , 0, 2): 57
+YW(save, 0 , 1, 0): 58
+YW(save, 0 , 1, 1): 59
+YW(save, 0 , 1, 2): 60
+YW(save, 0 , 2, 0): 61
+YW(save, 0 , 2, 1): 62
+YW(save, 0 , 2, 2): 63
+YW(save, 1 , 0, 0): 64
+YW(save, 1 , 0, 1): 65
+YW(save, 1 , 0, 2): 66
+YW(save, 1 , 1, 0): 67
+YW(save, 1 , 1, 1): 68
+YW(save, 1 , 1, 2): 69
+YW(save, 1 , 2, 0): 70
+YW(save, 1 , 2, 1): 71
+YW(save, 1 , 2, 2): 72
+YW(open, 2 , 0, 0): 73
+YW(open, 2 , 0, 1): 74
+YW(open, 2 , 0, 2): 75
+YW(open, 2 , 1, 0): 76
+YW(open, 2 , 1, 1): 77
+YW(open, 2 , 1, 2): 78
+YW(open, 2 , 2, 0): 79
+YW(open, 2 , 2, 1): 80
+YW(open, 2 , 2, 2): 81
+YW(open, 0 , 0, 0): 82
+YW(open, 0 , 0, 1): 83
+YW(open, 0 , 0, 2): 84
+YW(open, 0 , 1, 0): 85
+YW(open, 0 , 1, 1): 86
+YW(open, 0 , 1, 2): 87
+YW(open, 0 , 2, 0): 88
+YW(open, 0 , 2, 1): 89
+YW(open, 0 , 2, 2): 90
+YW(open, 1 , 0, 0): 91
+YW(open, 1 , 0, 1): 92
+YW(open, 1 , 0, 2): 93
+YW(open, 1 , 1, 0): 94
+YW(open, 1 , 1, 1): 95
+YW(open, 1 , 1, 2): 96
+YW(open, 1 , 2, 0): 97
+YW(open, 1 , 2, 1): 98
+YW(open, 1 , 2, 2): 99
+YW(load, 2 , 0, 0): 100
+YW(load, 2 , 0, 1): 101
+YW(load, 2 , 0, 2): 102
+YW(load, 2 , 1, 0): 103
+YW(load, 2 , 1, 1): 104
+YW(load, 2 , 1, 2): 105
+YW(load, 2 , 2, 0): 106
+YW(load, 2 , 2, 1): 107
+YW(load, 2 , 2, 2): 108
+YW(load, 0 , 0, 0): 109
+YW(load, 0 , 0, 1): 110
+YW(load, 0 , 0, 2): 111
+YW(load, 0 , 1, 0): 112
+YW(load, 0 , 1, 1): 113
+YW(load, 0 , 1, 2): 114
+YW(load, 0 , 2, 0): 115
+YW(load, 0 , 2, 1): 116
+YW(load, 0 , 2, 2): 117
+YW(load, 1 , 0, 0): 118
+YW(load, 1 , 0, 1): 119
+YW(load, 1 , 0, 2): 120
+YW(load, 1 , 1, 0): 121
+YW(load, 1 , 1, 1): 122
+YW(load, 1 , 1, 2): 123
+YW(load, 1 , 2, 0): 124
+YW(load, 1 , 2, 1): 125
+YW(load, 1 , 2, 2): 126
+YW(edit, 2 , 0, 0): 127
+YW(edit, 2 , 0, 1): 128
+YW(edit, 2 , 0, 2): 129
+YW(edit, 2 , 1, 0): 130
+YW(edit, 2 , 1, 1): 131
+YW(edit, 2 , 1, 2): 132
+YW(edit, 2 , 2, 0): 133
+YW(edit, 2 , 2, 1): 134
+YW(edit, 2 , 2, 2): 135
+YW(edit, 0 , 0, 0): 136
+YW(edit, 0 , 0, 1): 137
+YW(edit, 0 , 0, 2): 138
+YW(edit, 0 , 1, 0): 139
+YW(edit, 0 , 1, 1): 140
+YW(edit, 0 , 1, 2): 141
+YW(edit, 0 , 2, 0): 142
+YW(edit, 0 , 2, 1): 143
+YW(edit, 0 , 2, 2): 144
+YW(edit, 1 , 0, 0): 145
+YW(edit, 1 , 0, 1): 146
+YW(edit, 1 , 0, 2): 147
+YW(edit, 1 , 1, 0): 148
+YW(edit, 1 , 1, 1): 149
+YW(edit, 1 , 1, 2): 150
+YW(edit, 1 , 2, 0): 151
+YW(edit, 1 , 2, 1): 152
+YW(edit, 1 , 2, 2): 153

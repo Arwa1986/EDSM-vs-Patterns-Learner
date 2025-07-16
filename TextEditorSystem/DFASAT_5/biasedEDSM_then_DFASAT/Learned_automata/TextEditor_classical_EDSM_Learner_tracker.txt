@@ -1,0 +1,159 @@
+BLUE_STATES: [State(1), State(2), State(15), State(16), State(19)]
+RED_STATES: [State(0)]
+merging score for State(0) & State(1): 0
+==============================
+==============================
+BLUE_STATES: [State(2), State(15), State(16), State(19), State(4), State(6), State(14), State(20)]
+RED_STATES: [State(0), State(1)]
+merging score for State(0) & State(2): 4
+merging score for State(1) & State(2): 1
+RED_STATES: [State(0), State(1)]
+merging score for State(0) & State(15): -1
+merging score for State(1) & State(15): -1
+RED_STATES: [State(0), State(1)]
+merging score for State(0) & State(16): -1
+merging score for State(1) & State(16): -1
+RED_STATES: [State(0), State(1)]
+merging score for State(0) & State(19): -1
+merging score for State(1) & State(19): -1
+RED_STATES: [State(0), State(1)]
+merging score for State(0) & State(4): 0
+merging score for State(1) & State(4): 0
+RED_STATES: [State(0), State(1)]
+merging score for State(0) & State(6): 1
+merging score for State(1) & State(6): 2
+RED_STATES: [State(0), State(1)]
+merging score for State(0) & State(14): -1
+merging score for State(1) & State(14): -1
+RED_STATES: [State(0), State(1)]
+merging score for State(0) & State(20): -1
+merging score for State(1) & State(20): -1
+***********************************************************
+State(0) & State(2) has the highest score : 4
+***********************************************************
+==============================
+==============================
+BLUE_STATES: [State(15), State(16), State(19), State(17), State(4), State(6), State(14), State(20)]
+RED_STATES: [State(0), State(1)]
+merging score for State(0) & State(15): -1
+merging score for State(1) & State(15): -1
+==============================
+==============================
+BLUE_STATES: [State(16), State(19), State(17), State(4), State(6), State(14), State(20)]
+RED_STATES: [State(0), State(1), State(15)]
+merging score for State(0) & State(16): -1
+merging score for State(1) & State(16): -1
+merging score for State(15) & State(16): 0
+==============================
+==============================
+BLUE_STATES: [State(19), State(17), State(4), State(6), State(14), State(20)]
+RED_STATES: [State(0), State(1), State(15), State(16)]
+merging score for State(0) & State(19): -1
+merging score for State(1) & State(19): -1
+merging score for State(15) & State(19): 0
+merging score for State(16) & State(19): 0
+==============================
+==============================
+BLUE_STATES: [State(17), State(4), State(6), State(14), State(20)]
+RED_STATES: [State(0), State(1), State(15), State(16), State(19)]
+merging score for State(0) & State(17): -1
+merging score for State(1) & State(17): -1
+merging score for State(15) & State(17): 0
+merging score for State(16) & State(17): 0
+merging score for State(19) & State(17): 0
+==============================
+==============================
+BLUE_STATES: [State(4), State(6), State(14), State(20)]
+RED_STATES: [State(0), State(1), State(15), State(16), State(17), State(19)]
+merging score for State(0) & State(4): 0
+merging score for State(1) & State(4): 0
+merging score for State(15) & State(4): -1
+merging score for State(16) & State(4): -1
+merging score for State(17) & State(4): -1
+merging score for State(19) & State(4): -1
+==============================
+==============================
+BLUE_STATES: [State(6), State(14), State(20)]
+RED_STATES: [State(0), State(1), State(4), State(15), State(16), State(17), State(19)]
+merging score for State(0) & State(6): 1
+merging score for State(1) & State(6): 2
+merging score for State(4) & State(6): 0
+merging score for State(15) & State(6): -1
+merging score for State(16) & State(6): -1
+merging score for State(17) & State(6): -1
+merging score for State(19) & State(6): -1
+RED_STATES: [State(0), State(1), State(4), State(15), State(16), State(17), State(19)]
+merging score for State(0) & State(14): -1
+merging score for State(1) & State(14): -1
+merging score for State(4) & State(14): -1
+merging score for State(15) & State(14): 0
+merging score for State(16) & State(14): 0
+merging score for State(17) & State(14): 0
+merging score for State(19) & State(14): 0
+RED_STATES: [State(0), State(1), State(4), State(15), State(16), State(17), State(19)]
+merging score for State(0) & State(20): -1
+merging score for State(1) & State(20): -1
+merging score for State(4) & State(20): -1
+merging score for State(15) & State(20): 0
+merging score for State(16) & State(20): 0
+merging score for State(17) & State(20): 0
+merging score for State(19) & State(20): 0
+***********************************************************
+State(1) & State(6) has the highest score : 2
+***********************************************************
+Incorrect merge: State(1) & State(6)
+==============================
+==============================
+BLUE_STATES: [State(14), State(20), State(18), State(9)]
+RED_STATES: [State(0), State(1), State(4), State(15), State(16), State(17), State(19)]
+merging score for State(0) & State(14): -1
+merging score for State(1) & State(14): -1
+merging score for State(4) & State(14): -1
+merging score for State(15) & State(14): 0
+merging score for State(16) & State(14): 0
+merging score for State(17) & State(14): 0
+merging score for State(19) & State(14): 0
+==============================
+==============================
+BLUE_STATES: [State(20), State(18), State(9)]
+RED_STATES: [State(0), State(1), State(4), State(14), State(15), State(16), State(17), State(19)]
+merging score for State(0) & State(20): -1
+merging score for State(1) & State(20): -1
+merging score for State(4) & State(20): -1
+merging score for State(14) & State(20): 0
+merging score for State(15) & State(20): 0
+merging score for State(16) & State(20): 0
+merging score for State(17) & State(20): 0
+merging score for State(19) & State(20): 0
+==============================
+==============================
+BLUE_STATES: [State(18), State(9)]
+RED_STATES: [State(0), State(1), State(4), State(14), State(15), State(16), State(17), State(19), State(20)]
+merging score for State(0) & State(18): -1
+merging score for State(1) & State(18): -1
+merging score for State(4) & State(18): -1
+merging score for State(14) & State(18): 0
+merging score for State(15) & State(18): 0
+merging score for State(16) & State(18): 0
+merging score for State(17) & State(18): 0
+merging score for State(19) & State(18): 0
+merging score for State(20) & State(18): 0
+==============================
+==============================
+BLUE_STATES: [State(9)]
+RED_STATES: [State(0), State(1), State(4), State(14), State(15), State(16), State(17), State(18), State(19), State(20)]
+merging score for State(0) & State(9): 0
+merging score for State(1) & State(9): 2
+merging score for State(4) & State(9): 0
+merging score for State(14) & State(9): -1
+merging score for State(15) & State(9): -1
+merging score for State(16) & State(9): -1
+merging score for State(17) & State(9): -1
+merging score for State(18) & State(9): -1
+merging score for State(19) & State(9): -1
+merging score for State(20) & State(9): -1
+***********************************************************
+State(1) & State(9) has the highest score : 2
+***********************************************************
+==============================
+==============================

@@ -19,7 +19,7 @@ def retrieve_traces(file_name):
             elif line == '__________EVALUATION_Negative Traces_________':
                 current_section = 'evaluation_negative'
             elif current_section and line:
-                trace = [label.strip() for label in line.split(',')]
+                trace = [label.strip() for label in line.split(', ') if label.strip()]
                 if current_section == 'learning_positive':
                     learning_positive_traces.append(trace)
                 elif current_section == 'learning_negative':

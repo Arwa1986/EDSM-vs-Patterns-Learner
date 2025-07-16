@@ -77,6 +77,81 @@ class Evaluation:
 
         return true_positive, true_negative, false_positive, false_negative, precision, recall, specificity, F_measure, Accuracy, BCR
 
+    def evaluate_walks_with_limited_loops(self):
+        true_positive =0
+        false_positive = 0
+        true_negative = 0
+        false_negative = 0
+
+        true_positive_list = []
+        false_positive_list = []
+        true_negative_list = []
+        false_negative_list = []
+        for trace in self.positive_traces:
+            current_state = self.G.get_initial_state()
+            fn = False
+            for transition in trace:
+                next_state = self.G.get_target_state_for_label(current_state, transition.label)
+                if not next_state:
+                    false_negative += 1; fn = True
+                elif  next_state.type == "rejected":
+                    false_negative += 1; fn = True
+                elif transition.is_self_loop():
+                    if current_state != next_state:
+                        false_negative += 1; fn = True
+                elif not transition.is_self_loop():
+                    if current_state == next_state:
+                        false_negative += 1; fn = True
+                if not fn:
+                    current_state = next_state
+            if not fn:
+                true_positive +=1
+
+        for trace in self.negative_traces:
+            current_state = self.G.get_initial_state()
+            fp = False
+            for transition in trace:
+                next_state = self.G.get_target_state_for_label(current_state, transition.label)
+                if not next_state:
+                    false_negative += 1;
+                    fn = True
+                elif next_state.type == "rejected":
+                    false_negative += 1;
+                    fn = True
+                elif transition.is_self_loop():
+                    if current_state != next_state:
+                        false_negative += 1;
+                        fn = True
+                elif not transition.is_self_loop():
+                    if current_state == next_state:
+                        false_negative += 1;
+                        fn = True
+                if not fn:
+                    current_state = next_state
+            if trace[-1].to_state.type == "rejected":
+                true_negative += 1
+            else:
+                false_positive += 1
+
+        if true_positive+false_positive == 0:
+            precision = 0
+            specificity = 0
+        else:
+            precision = round(true_positive/(true_positive+false_positive),1)
+            specificity = round(true_negative/(true_negative+false_positive),1)
+        if true_positive+false_negative == 0:
+            recall = 0
+        else:
+            recall = true_positive / (true_positive + false_negative)
+        if precision+recall == 0:
+            F_measure = 0
+        else:
+            F_measure = round((2*precision*recall)/(precision+recall),1)
+        Accuracy = round((true_positive + true_negative) / (len(self.positive_traces) + len(self.negative_traces)),1)
+        BCR = round(0.5 * (recall+specificity),1)
+
+        return true_positive, true_negative, false_positive, false_negative, precision, recall, specificity, F_measure, Accuracy, BCR
+
     def print_lst(self, lst):
         for item in lst:
             print(item)

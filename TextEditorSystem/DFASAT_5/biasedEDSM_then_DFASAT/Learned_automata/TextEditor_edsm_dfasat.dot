@@ -1,0 +1,13 @@
+digraph G {
+  rankdir=LR;
+  node [shape=circle, style=filled, fillcolor=white];
+  "0" [fillcolor=lightblue, shape=doublecircle];
+  "1" [shape=doublecircle];
+  "2" [shape=square];
+  "0" -> "0" [label="exit/2\nopen/1\nload/1"];
+  "0" -> "2" [label="exit/0\nexit/1\nsave/0\nsave/1\nopen/2\nopen/0\nload/2\nload/0\nedit/2\nedit/0"];
+  "0" -> "1" [label="edit/1"];
+  "1" -> "2" [label="exit/2\nexit/0\nsave/2\nsave/0\nopen/0\nopen/1\nload/0\nload/1\nedit/2\nedit/0"];
+  "1" -> "1" [label="save/1\nedit/1"];
+  "2" -> "2" [label="exit/0\nsave/0\nopen/0\nload/0\nedit/0\nedit/1"];
+}

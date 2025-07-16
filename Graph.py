@@ -158,6 +158,16 @@ class Graph:
             transitions_set.add(tuple([transition.input, transition.output]))
         return transitions_set
 
+    # Function to get all transitions for a given label
+    def get_transitions_for_label(self, label):
+        transitions = []
+        for state, transitions_dict in self.graph.items():
+            for to_state, transaction_list in transitions_dict.items():
+                for transaction in transaction_list:
+                    if transaction.label == label:
+                        transitions.append(transaction)
+        return transitions
+
     # Function to get incoming transitions for a given state
     def get_incoming_transitions(self, target_state):
         incoming_transitions = []
@@ -171,7 +181,7 @@ class Graph:
     def has_incoming_transition_label(self, state, transition):
         if state in self.graph:
             for t in self.get_incoming_transitions(state):
-                if t.input == transition.input and t.from_state == transition.from_state:
+                if t.label == transition.label and t.from_state == transition.from_state:
                     return True
         return False
 
@@ -224,13 +234,11 @@ class Graph:
 
     # returns the target_state for a given state with a given input
     def get_target_state_for_label(self, current_state, trnsitionLabel):
-        target_state = None
         for to_state, transitions in self.graph[current_state].items():
             for tran in transitions:
-                if tran.label == trnsitionLabel:
-                    target_state = to_state
-
-        return target_state
+                if tran.is_label_match(trnsitionLabel): #.label == trnsitionLabel:
+                    return to_state
+        return None
 
     # Function to print the graph
     def get_children(self, state):
@@ -266,7 +274,7 @@ class Graph:
         state1_outgoing_transitions = self.get_outgoing_transitions_for_state(state1)
         state1_labels = set()
         for transition in state1_outgoing_transitions:
-            state1_labels.add(transition.input)
+            state1_labels.add(transition.label)
 
         # Collect labels of outgoing transitions for state2
         state2_outgoing_transitions = self.get_outgoing_transitions_for_state(state2)
@@ -398,6 +406,7 @@ class Graph:
         for s in self.get_all_states():
             if s!= self.initial_state and not self.get_incoming_transitions(s):
                 disconnected = True
+        return disconnected
 
     def get_missing_transitions(self, graph_before_merge, target_state, set_to_merge):
         missing_transitions = []
