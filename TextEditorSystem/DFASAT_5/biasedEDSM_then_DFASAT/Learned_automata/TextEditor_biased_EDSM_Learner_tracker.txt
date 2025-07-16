@@ -1,0 +1,171 @@
+BLUE_STATES: [State(1), State(2), State(15), State(16), State(19)]
+RED_STATES: [State(0)]
+Merging State(0) & State(1) => score: 1
+= > bisaed_score: 0.8
+RED_STATES: [State(0)]
+Merging State(0) & State(2) => score: 5
+= > bisaed_score: 5
+RED_STATES: [State(0)]
+Merging State(0) & State(15) => score: -1
+RED_STATES: [State(0)]
+Merging State(0) & State(16) => score: -1
+RED_STATES: [State(0)]
+Merging State(0) & State(19) => score: -1
+******************************
+State(0) & State(2) has the highest scour : 5
+******************************
+BLUE_STATES: [State(1), State(15), State(16), State(19), State(17)]
+RED_STATES: [State(0)]
+Merging State(0) & State(1) => score: 1
+= > bisaed_score: 0.6
+RED_STATES: [State(0)]
+Merging State(0) & State(15) => score: -1
+RED_STATES: [State(0)]
+Merging State(0) & State(16) => score: -1
+RED_STATES: [State(0)]
+Merging State(0) & State(19) => score: -1
+RED_STATES: [State(0)]
+Merging State(0) & State(17) => score: -1
+******************************
+State(0) & State(1) has the highest scour : 0.6
+Incorrect merge: State(0) & State(1)
+******************************
+BLUE_STATES: [State(15), State(16), State(19), State(17), State(4), State(6), State(20)]
+RED_STATES: [State(0)]
+Merging State(0) & State(15) => score: -1
+BLUE_STATES: [State(16), State(19), State(17), State(4), State(6), State(20)]
+RED_STATES: [State(0), State(15)]
+Merging State(0) & State(16) => score: -1
+Merging State(15) & State(16) => score: 0
+= > bisaed_score: 0
+RED_STATES: [State(0), State(15)]
+Merging State(0) & State(19) => score: -1
+Merging State(15) & State(19) => score: 0
+= > bisaed_score: 0
+RED_STATES: [State(0), State(15)]
+Merging State(0) & State(17) => score: -1
+Merging State(15) & State(17) => score: 0
+= > bisaed_score: 0
+RED_STATES: [State(0), State(15)]
+Merging State(0) & State(4) => score: 1
+= > bisaed_score: 0.3999999999999999
+Merging State(15) & State(4) => score: -1
+RED_STATES: [State(0), State(15)]
+Merging State(0) & State(6) => score: 3
+= > bisaed_score: -1.9500000000000002
+Merging State(15) & State(6) => score: -1
+RED_STATES: [State(0), State(15)]
+Merging State(0) & State(20) => score: -1
+Merging State(15) & State(20) => score: 0
+= > bisaed_score: 0
+******************************
+State(0) & State(4) has the highest scour : 0.3999999999999999
+******************************
+BLUE_STATES: [State(16), State(19), State(17), State(6), State(20)]
+RED_STATES: [State(0), State(15)]
+Merging State(0) & State(16) => score: -1
+Merging State(15) & State(16) => score: 0
+= > bisaed_score: 0
+RED_STATES: [State(0), State(15)]
+Merging State(0) & State(19) => score: -1
+Merging State(15) & State(19) => score: 0
+= > bisaed_score: 0
+RED_STATES: [State(0), State(15)]
+Merging State(0) & State(17) => score: -1
+Merging State(15) & State(17) => score: 0
+= > bisaed_score: 0
+RED_STATES: [State(0), State(15)]
+Merging State(0) & State(6) => score: 3
+= > bisaed_score: -2.6999999999999993
+Merging State(15) & State(6) => score: -1
+RED_STATES: [State(0), State(15)]
+Merging State(0) & State(20) => score: -1
+Merging State(15) & State(20) => score: 0
+= > bisaed_score: 0
+******************************
+State(15) & State(16) has the highest scour : 0
+Incorrect merge: State(15) & State(16)
+******************************
+BLUE_STATES: [State(19), State(17), State(6), State(20)]
+RED_STATES: [State(0), State(15)]
+Merging State(0) & State(19) => score: -1
+Merging State(15) & State(19) => score: 0
+= > bisaed_score: 0
+RED_STATES: [State(0), State(15)]
+Merging State(0) & State(17) => score: -1
+Merging State(15) & State(17) => score: 0
+= > bisaed_score: 0
+RED_STATES: [State(0), State(15)]
+Merging State(0) & State(6) => score: 3
+= > bisaed_score: -2.6999999999999993
+Merging State(15) & State(6) => score: -1
+RED_STATES: [State(0), State(15)]
+Merging State(0) & State(20) => score: -1
+Merging State(15) & State(20) => score: 0
+= > bisaed_score: 0
+******************************
+State(15) & State(19) has the highest scour : 0
+******************************
+BLUE_STATES: [State(17), State(6), State(20)]
+RED_STATES: [State(0), State(15)]
+Merging State(0) & State(17) => score: -1
+Merging State(15) & State(17) => score: 0
+= > bisaed_score: 0
+RED_STATES: [State(0), State(15)]
+Merging State(0) & State(6) => score: 3
+= > bisaed_score: -2.6999999999999993
+Merging State(15) & State(6) => score: -1
+RED_STATES: [State(0), State(15)]
+Merging State(0) & State(20) => score: -1
+Merging State(15) & State(20) => score: 0
+= > bisaed_score: 0
+******************************
+State(15) & State(17) has the highest scour : 0
+Incorrect merge: State(15) & State(17)
+******************************
+BLUE_STATES: [State(6), State(20)]
+RED_STATES: [State(0), State(15)]
+Merging State(0) & State(6) => score: 3
+= > bisaed_score: -2.6999999999999993
+Merging State(15) & State(6) => score: -1
+BLUE_STATES: [State(20), State(7), State(18)]
+RED_STATES: [State(0), State(6), State(15)]
+Merging State(0) & State(20) => score: -1
+Merging State(6) & State(20) => score: -1
+Merging State(15) & State(20) => score: 0
+= > bisaed_score: 0
+RED_STATES: [State(0), State(6), State(15)]
+Merging State(0) & State(7) => score: 2
+= > bisaed_score: -1.2999999999999998
+Merging State(6) & State(7) => score: 2
+= > bisaed_score: 2
+Merging State(15) & State(7) => score: -1
+RED_STATES: [State(0), State(6), State(15)]
+Merging State(0) & State(18) => score: -1
+Merging State(6) & State(18) => score: -1
+Merging State(15) & State(18) => score: 0
+= > bisaed_score: 0
+******************************
+State(6) & State(7) has the highest scour : 2
+******************************
+BLUE_STATES: [State(20), State(18), State(9)]
+RED_STATES: [State(0), State(6), State(15)]
+Merging State(0) & State(20) => score: -1
+Merging State(6) & State(20) => score: -1
+Merging State(15) & State(20) => score: 0
+= > bisaed_score: 0
+RED_STATES: [State(0), State(6), State(15)]
+Merging State(0) & State(18) => score: -1
+Merging State(6) & State(18) => score: -1
+Merging State(15) & State(18) => score: 0
+= > bisaed_score: 0
+RED_STATES: [State(0), State(6), State(15)]
+Merging State(0) & State(9) => score: 3
+= > bisaed_score: 0.7500000000000004
+Merging State(6) & State(9) => score: 3
+= > bisaed_score: 2.85
+Merging State(15) & State(9) => score: -1
+******************************
+State(6) & State(9) has the highest scour : 2.85
+Incorrect merge: State(6) & State(9)
+******************************

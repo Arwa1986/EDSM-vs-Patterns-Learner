@@ -157,7 +157,7 @@ def long_enough():
 def split_into_evaluation_and_training_lists(walks, evaluation_walks_size=30):
     Evaluation_pos_walks = []
     random_index_list = []
-    evaluation_walks_size = int(0.3 * len(walks))
+    evaluation_walks_size = int(0.5 * len(walks))
     for i in range(evaluation_walks_size):
         random_index = random.randint(0, len(walks) - 1)
         if random_index not in random_index_list:
@@ -227,7 +227,7 @@ def generate_prefixed_closed_negative_walks_sink_state_is_rejected(negative_walk
                 else:
                     output = get_not_exist_output2(current_state, input, graph)
                     if output:
-                        last_label = input + ' / ' + output
+                        last_label = input + '/' + output
                         found_rejected_transition = True
         walk.append(last_label)
 
@@ -245,6 +245,76 @@ def find_what_input_lead_to_sink_state(graph):
             if ot.to_state.color == 'yellow' or ot.to_state.type == 'rejected':
                 inputs_to_sink_state[state.label].append(ot.input)
     return inputs_to_sink_state
+
+def generate_pos_walks_with_limited_loops(walks_size, graph, map_from_any_state_to_sink_state):
+    positive_walks =[]
+    while len(positive_walks)< walks_size:
+        walk = []
+        current_state = graph.get_initial_state()
+        _continue = True
+        previous_transition_is_a_loop = False
+        while _continue:
+            input = pick_random_input_to_accepted_state(graph, map_from_any_state_to_sink_state, current_state)
+            transition = graph.get_outgoing_transitions_for_state_with_input(current_state, input)
+            if not previous_transition_is_a_loop:
+                walk.append(transition)
+                _continue = toss_a_coin()
+                if transition.to_state == current_state:
+                    previous_transition_is_a_loop = True
+                current_state = graph.get_target_state(current_state, input)
+            elif transition.to_state != current_state:
+                previous_transition_is_a_loop = False
+                walk.append(transition)
+                current_state = graph.get_target_state(current_state, input)
+                _continue = toss_a_coin()
+        if walk not in positive_walks:
+            positive_walks.append(walk)
+    return positive_walks
+
+def generate_neg_walks_with_limited_loops(walks_size, graph, map_from_any_state_to_sink_state):
+    negative_walks = []
+    while len(negative_walks) < walks_size:
+        walk = []
+        current_state = graph.get_initial_state()
+        _continue = True
+        previous_transition_is_a_loop = False
+        while _continue:
+            input = pick_random_input_to_accepted_state(graph, map_from_any_state_to_sink_state, current_state)
+            transition = graph.get_outgoing_transitions_for_state_with_input(current_state, input)
+            if not previous_transition_is_a_loop:
+                walk.append(transition)
+                _continue = toss_a_coin()
+                if transition.to_state == current_state:
+                    previous_transition_is_a_loop = True
+                current_state = graph.get_target_state(current_state, input)
+            elif transition.to_state != current_state:
+                previous_transition_is_a_loop = False
+                walk.append(transition)
+                current_state = graph.get_target_state(current_state, input)
+                _continue = toss_a_coin()
+        # generate the last transition that makes the walk negative. (add not exsitiing transition to the walk)
+        found_rejected_transition = False
+        visited_input = []
+        last_transition = Transition(from_state=current_state, to_state=None, label='')
+        while not found_rejected_transition:
+            input = random.choice(graph.input_alphabet)
+            if input not in visited_input:
+                visited_input.append(input)
+                transition = graph.get_outgoing_transitions_for_state_with_input(current_state, input)
+                if transition.to_state.color == 'yellow':  # sink state
+                    last_transition.label = transition.label
+                    last_transition.to_state = transition.to_state
+                    found_rejected_transition = True
+                else:
+                    output = get_not_exist_output2(current_state, input, graph)
+                    if output:
+                        last_transition.label = input + ' / ' + output
+                        found_rejected_transition = True
+        walk.append(last_transition)
+        if walk not in negative_walks:
+            negative_walks.append(walk)
+    return negative_walks
+
 if __name__ == '__main__':
     # Create the state objects
     state0 = State(0)

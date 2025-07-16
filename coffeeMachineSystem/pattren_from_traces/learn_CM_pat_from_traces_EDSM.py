@@ -4,7 +4,7 @@ from Apps.RandomWalksGenerator import generate_Training_positive_walks_sink_stat
 from Form_Converters.GraphObj_DotFile_converter import dot_to_Graph, graph_to_dot
 from Form_Converters.dot_to_png import dot_to_png
 from Patterns.pattern_from_traces.Explore_PTA import explor_whatis_whatisnot_next, save_Exploration_map_to_file
-from Utilities.APTA import APTA
+from Utilities.APTA import Tree
 # from State import State
 # from Form_Converters.Dictionary_Networkx_Converter import networkx_to_dictionary
 # from Form_Converters.DotFile_Networks_converter import dot_to_multidigraph
@@ -45,8 +45,8 @@ for walk in Training_CM_neg_walks:
             walk_str+=', '
       write_to_file_in_new_line('EDSM_Learner_Traces', walk_str)
 # 4- build PTA
-_apta = APTA()
-_apta.build_labeled_pta(ref_graph, Training_CM_pos_walks, Training_CM_neg_walks)
+_apta = Tree()
+_apta.build_labeled_tree(ref_graph, Training_CM_pos_walks, Training_CM_neg_walks)
  # draw the PTA
 graph_to_dot(_apta.G, "apta.dot")
 dot_to_png("apta.dot", "apta.png")

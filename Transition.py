@@ -36,3 +36,19 @@ class Transition:
 
     def is_self_loop(self):
         return self.from_state == self.to_state
+
+    def is_label_match(self, label):
+        _input, _output = self.split_input_output(label)
+        if _input and _output:
+            return self.input == _input and self.output == _output
+        return False
+
+    def split_input_output(self, label):
+        match = re.search(r'\s*/\s*', label)
+        if match:
+            input_end = match.start()
+            output_start = match.end()
+            _input = label[:input_end]
+            _output = label[output_start:]
+            return _input, _output
+        return None, None

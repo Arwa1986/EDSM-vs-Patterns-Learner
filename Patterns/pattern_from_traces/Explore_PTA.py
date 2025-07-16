@@ -36,24 +36,37 @@ def explor_whatis_whatisnot_next(pta, alphabet):
             trans_follow_a = pta.G.get_outgoing_transitions_for_state(t.to_state)
             for ot in trans_follow_a:
                 if ot.to_state.type == "accepted":
-                    if ot.label not in transition_map_final[a]['followed_by']:
-                        transition_map_final[a]['followed_by'][ot.label] = 1
+                    if f'{ot.input}/{ot.output}' not in transition_map_final[a]['followed_by']:
+                        transition_map_final[a]['followed_by'][f'{ot.input}/{ot.output}'] = 1
                     else:
-                        transition_map_final[a]['followed_by'][ot.label] +=1
+                        transition_map_final[a]['followed_by'][f'{ot.input}/{ot.output}'] +=1
         appearance_number_of_a = len(transition_map_temp[a])
         for k in alphabet:
             if k not in transition_map_final[a]['followed_by'].keys():
                 transition_map_final[a]['not_followed_by'].append(k)
 
         for x in transition_map_final[a]['followed_by'].keys():
-            transition_map_final[a]['followed_by'][x] = round((transition_map_final[a]['followed_by'][x]/appearance_number_of_a)*100)
+            transition_map_final[a]['followed_by'][x] = round((transition_map_final[a]['followed_by'][x]/appearance_number_of_a)*100,2)
 
 
-        transition_map_final[a]['percentage_of_appearance'] = round((appearance_number_of_a / len(pta.G.get_all_transitions())) * 100)
+        transition_map_final[a]['percentage_of_appearance'] = round((appearance_number_of_a / len(pta.G.get_all_transitions())) * 100,2)
 
 
     return transition_map_final
 
+def hard_vs_soft_patterns(exploration_map):
+    hard = {}
+    soft = {}
+    for event, data in exploration_map.items():
+        if data['percentage_of_appearance'] >= 30:
+            hard[event] = data
+        else:
+            soft[event] = data
+        if len(data['followed_by'].keys()) >=1:
+            hard[event] = data
+            if event in soft:
+                del soft[event]
+    return hard, soft
 
 def print_Exploration_map(exp_map):
     for event, data in exp_map.items():
@@ -87,3 +100,27 @@ def save_Exploration_map_to_file(exp_map, file_path):
 
         write_to_file_in_new_line(file_path, f"Percentage_of_appearance: {exp_map[event]['percentage_of_appearance']}%")
         write_to_file_in_new_line(file_path,"-" * 30)
+
+def refine_exploration_map(biased_graph, exploration_map):
+    for state in biased_graph.get_all_states():
+        if state.type == 'accepted':
+            incoming_transitions = biased_graph.get_incoming_transitions(state)
+            outgoing_transitions = biased_graph.get_outgoing_transitions_for_state(state)
+            for i_t in incoming_transitions:
+                if i_t.label in exploration_map.keys():
+                    for o_t in outgoing_transitions:
+                        if o_t.label in exploration_map[i_t.label]['not_followed_by'] and o_t.to_state.type == 'accepted':
+                            print(f'Removing {i_t.label} not_followed_by {o_t.label} from exploration map')
+                            # remove the outgoing transition from the exploration map
+                            exploration_map[i_t.label]['not_followed_by'].remove(o_t.label)
+    return exploration_map
+    # all_transitions = biased_graph.get_all_transitions()
+    # for event, data in exploration_map.items():
+    #     transitions_for_event = biased_graph.get_transitions_by_label(event)
+    #     for event_transition in transitions_for_event:
+    #         if event_transition.to_state.type == 'accepted':
+    #             for non_follower in data.get('not_followed_by', []):
+    #             if tran.get_label() == event and tran.get_target_state() == non_follower:
+    #                 # if the transition exists, remove it from the exploration map
+    #                 data['not_followed_by'].remove(non_follower)
+    #                 break

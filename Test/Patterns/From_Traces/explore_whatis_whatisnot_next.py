@@ -1,18 +1,18 @@
 import unittest
 from Patterns.pattern_from_traces.Explore_PTA import explor_whatis_whatisnot_next, print_Exploration_map
-from Utilities.APTA import APTA
+from Utilities.APTA import Tree
 
 
 class TestExplorWhatisWhatisnotNext(unittest.TestCase):
     def setUp(self):
-        self.apta = APTA()
+        self.apta = Tree()
         pos_traces = [['a/1', 'a/1', 'b/1'],
                       ['a/1', 'a/1', 'a/1', 'a/1', 'a/1'],
                       ['a/1', 'b/1']]
         neg_traces = [['b/1', 'b/2'],
                       ['a/1', 'a/2'],
                       ['b/2']]
-        self.apta.build_pta(pos_traces,neg_traces)
+        self.apta.build_tree(pos_traces, neg_traces)
 
 
     def test_explor_whatis_whatisnot_next(self):

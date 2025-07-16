@@ -1,0 +1,14 @@
+digraph G {
+  rankdir=LR;
+  node [shape=circle, style=filled, fillcolor=white];
+  "0" [fillcolor=lightblue, shape=doublecircle];
+  "1" [fillcolor=red, shape=doublecircle];
+  "4" [fillcolor=red, shape=doublecircle];
+  "14" [fillcolor=red, shape=square];
+  "0" -> "1" [label="open / 1"];
+  "0" -> "0" [label="load / 1"];
+  "0" -> "14" [label="load / 0\nexit / 0\nedit / 0\nopen / 0"];
+  "1" -> "4" [label="exit / 2"];
+  "1" -> "14" [label="edit / 0\nexit / 0\nsave / 0"];
+  "1" -> "1" [label="edit / 1\nsave / 1"];
+}

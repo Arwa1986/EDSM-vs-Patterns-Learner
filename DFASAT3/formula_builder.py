@@ -1,6 +1,6 @@
 import re
 
-from DFASAT2.DFASAT_Variables2 import X, Y, W, Z
+from DFASAT3.DFASAT_Variables3 import X, Y, W
 
 clauses_counter = 0
 
@@ -56,11 +56,11 @@ def build_extra_formula(num_of_colors,  graph, file_path, exploration_map, varia
    #  write_to_file('c rejected_are_sink_states', clauses_list, file_path)
 
     # 9- pattern: a_label should not follow b_label
-    print('building b_should_not_follow_a ...')
-    for event, data in exploration_map.items():
-        for non_follower in data.get('not_followed_by', []):
-            clauses_list = b_should_not_follow_a(num_of_colors, variables_map, a=event, b=non_follower)
-            write_to_file(f'c {non_follower}_should_not_follow_{event}', clauses_list, file_path)
+    # print('building b_should_not_follow_a ...')
+    # for event, data in exploration_map.items():
+    #     for non_follower in data.get('not_followed_by', []):
+    #         clauses_list = b_should_not_follow_a(num_of_colors, variables_map, a=event, b=non_follower)
+    #         write_to_file(f'c {non_follower}_should_not_follow_{event}', clauses_list, file_path)
 
 
 def different_colors_for_red_states(graph, variables_map):
@@ -90,6 +90,7 @@ def exactly_1_color(num_of_colors, graph, variables_map):
             current_variable = [k for k, v in variables_map.items() if v == X(s.label, color_id)]
             _clause_at_most_1 += f'-{current_variable[0]} '
             _clause_at_least_1 += f'{current_variable[0]} '
+
         clauses_list.append(_clause_at_most_1)
         clauses_list.append(_clause_at_least_1)
     return clauses_list

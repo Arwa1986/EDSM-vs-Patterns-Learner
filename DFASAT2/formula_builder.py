@@ -1,6 +1,7 @@
 import re
 
 from DFASAT2.DFASAT_Variables2 import X, Y, W, Z
+from Utilities.write_clear_file import write_to_file_in_new_line
 
 clauses_counter = 0
 
@@ -57,10 +58,12 @@ def build_extra_formula(num_of_colors,  graph, file_path, exploration_map, varia
 
     # 9- pattern: a_label should not follow b_label
     print('building b_should_not_follow_a ...')
+    clauses_list = ''
     for event, data in exploration_map.items():
         for non_follower in data.get('not_followed_by', []):
-            clauses_list = b_should_not_follow_a(num_of_colors, variables_map, a=event, b=non_follower)
-            write_to_file(f'c {non_follower}_should_not_follow_{event}', clauses_list, file_path)
+            clauses_list += f'c {non_follower}_should_not_follow_{event}\n'
+            clauses_list += b_should_not_follow_a(num_of_colors, variables_map, a=event, b=non_follower)
+    write_to_file_in_new_line(file_path, clauses_list, )
 
 
 def different_colors_for_red_states(graph, variables_map):
@@ -211,6 +214,7 @@ def rejected_are_sink_states(num_of_colors, graph, variables_map):
 
 def b_should_not_follow_a(num_of_colors, variables_map, a, b):
     clauses_list = []
+    _clause = ''
     global clauses_counter
     # (Y(a.input,i,j) ⋀  W(a.input,i,a.output) ⋀ Y(b.input,j,k) ⋀  W(b.input,i,b.output) ⋀ Zj ) ⇒ ¬Zk where i!=j!=K
     a_input, a_output = split_input_output(a)
@@ -225,16 +229,15 @@ def b_should_not_follow_a(num_of_colors, variables_map, a, b):
                 W_b_input_j_output = [k for k, v in variables_map.items() if v == W(b_input, j, b_output)]
                 if Y_a_input_i_j and W_a_input_i_output and W_b_input_j_output and Z_j:
                     for k in range(num_of_colors):
-                        _clause = ''
                         if i==j and j==k:
                             continue
                         else:
                             Y_b_input_j_k = [x for x, v in variables_map.items() if v == Y(b_input, j, k)]
                             Z_k = [x for x, v in variables_map.items() if v == Z(k)]
                             if Y_a_input_i_j and W_a_input_i_output and Y_b_input_j_k and W_b_input_j_output and Z_j and Z_k:
-                                _clause = f'-{Y_a_input_i_j[0]} -{W_a_input_i_output[0]} -{Y_b_input_j_k[0]} -{W_b_input_j_output[0]} -{Z_j[0]} -{Z_k[0]} '
-                                clauses_list.append(_clause)
-    return clauses_list
+                                _clause += f'-{Y_a_input_i_j[0]} -{W_a_input_i_output[0]} -{Y_b_input_j_k[0]} -{W_b_input_j_output[0]} -{Z_j[0]} -{Z_k[0]} 0\n'
+                                # clauses_list.append(_clause)
+    return _clause
 
 def split_input_output(label):
     match = re.search(r'\s*/\s*', label)

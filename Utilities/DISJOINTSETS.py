@@ -4,7 +4,8 @@ class DisjointSet:
         self.s1 = -1
         self.s2= -1
         self.merging_score = 0
-        self.biased_merging_score = 0
+        self.biased_by = 0
+        self.biased_score = 0
 
     # disjointset1 == disjointset2
     # if both ave the same representative
@@ -79,6 +80,11 @@ class DisjointSet:
             return True
         else:
             return False
+
+    def get_percentage_of_decreasing_score(self):
+        if self.merging_score == 0:
+            return 0
+        return abs(self.merging_score - self.biased_score) / self.merging_score * 100
 
     def print(self):
         all_sets = self.get_sets()

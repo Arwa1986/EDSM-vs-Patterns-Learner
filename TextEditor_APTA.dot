@@ -1,0 +1,26 @@
+digraph G {
+  rankdir=LR;
+  node [shape=circle, style=filled, fillcolor=white];
+  "0" [shape=doublecircle, color=red];
+  "1" [shape=doublecircle, color=red];
+  "4" [shape=doublecircle, color=red];
+  "14" [shape=square, color=red];
+  "15" [shape=square, color=red];
+  "16" [shape=square, color=red];
+  "17" [shape=square, color=red];
+  "18" [shape=square, color=red];
+  "19" [shape=square, color=red];
+  "20" [shape=square, color=red];
+  "0" -> "1" [label="open / 1"];
+  "0" -> "0" [label="load / 1"];
+  "0" -> "15" [label="load / 0"];
+  "0" -> "16" [label="exit / 0"];
+  "0" -> "19" [label="open / 0"];
+  "0" -> "17" [label="edit / 0"];
+  "1" -> "4" [label="exit / 2"];
+  "1" -> "1" [label="edit / 1"];
+  "1" -> "14" [label="edit / 0"];
+  "1" -> "20" [label="save / 0"];
+  "1" -> "18" [label="exit / 0"];
+  "1" -> "1" [label="save / 1"];
+}
