@@ -66,11 +66,13 @@ class PTA:
         all_output = set()
         alphabet_set = set()
         for t in positive_traces:
-            input_set, output_set = self.add_trace(t)
+            input_set, output_set, alphabet_set = self.add_trace(t)
             for i in input_set:
                 all_input.add(i)
             for o in output_set:
                 all_output.add(o)
+            for a in alphabet_set:
+                alphabet_set.add(a)
         self.G.set_alphabet(list(alphabet_set))
         self.G.set_input_alphabet(list(all_input))
         self.G.set_output_alphabet(list(all_output))

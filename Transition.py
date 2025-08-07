@@ -2,24 +2,28 @@ import re
 
 
 class Transition:
-    def __init__(self, from_state, to_state, label):
+    def __init__(self, from_state, to_state, input_key, output_key):
+
         self.from_state = from_state
         self.to_state = to_state
-        self.label = label
-        self.input = ''
-        self.output = ''
-        self.set_input_output()
+        # self.input_symbol = input_symbol
+        self.input_key = input_key
+        # self.output_symbol = output_symbol
+        self.output_key = output_key
+        self.label = f'{self.input_key}/{self.output_key}'
+        # self.set_input_output()
 
 
     def __repr__(self):
-        return f'Transition({self.label})'
+        return f'Transition({self.input_key}/{self.output_key})'
 
     def __eq__(self, other):
         if isinstance(other, Transition):
-            return self.label == other.label and self.from_state == other.from_state and self.to_state == other.to_state
+            return (self.input_key == other.input_key and self.output_key == other.output_key
+                    and self.from_state == other.from_state and self.to_state == other.to_state)
         return False
     def __hash__(self):
-        return hash((self.from_state, self.to_state, self.label))
+        return hash((self.from_state, self.to_state, self.input_key, self.output_key))
 
     def set_input_output(self):
         # index = self.label.find(' / ')
@@ -31,8 +35,8 @@ class Transition:
         if match:
             input_end = match.start()
             output_start = match.end()
-            self.input = self.label[:input_end]
-            self.output = self.label[output_start:]
+            self.input_key = self.label[:input_end]
+            self.output_key = self.label[output_start:]
 
     def is_self_loop(self):
         return self.from_state == self.to_state
@@ -40,7 +44,7 @@ class Transition:
     def is_label_match(self, label):
         _input, _output = self.split_input_output(label)
         if _input and _output:
-            return self.input == _input and self.output == _output
+            return self.input_key == _input and self.output_key == _output
         return False
 
     def split_input_output(self, label):

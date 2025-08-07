@@ -14,6 +14,7 @@ class MyTestCase(unittest.TestCase):
         pta.build_pta(positive_traces)
         pta.G.print_graph()
         self.edsm = Learner(pta)
+        self.edsm.setup('test_edsm_tracker','')
 
     def test_learner(self):
         self.edsm.run_EDSM_learner()

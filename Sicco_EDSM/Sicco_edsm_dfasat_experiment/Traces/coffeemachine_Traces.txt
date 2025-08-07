@@ -1,0 +1,602 @@
+__________Learning_Positive Traces_________
+CLEAN / ok, WATER / ok, POD / ok
+CLEAN / ok, POD / ok
+WATER / ok, WATER / ok
+WATER / ok
+WATER / ok, CLEAN / ok, WATER / ok
+POD / ok, POD / ok
+POD / ok
+POD / ok, CLEAN / ok
+WATER / ok, POD / ok
+WATER / ok, POD / ok, CLEAN / ok
+CLEAN / ok, CLEAN / ok, CLEAN / ok, CLEAN / ok, POD / ok, WATER / ok, CLEAN / ok
+CLEAN / ok, WATER / ok, CLEAN / ok
+POD / ok, WATER / ok, WATER / ok
+CLEAN / ok, POD / ok, CLEAN / ok, CLEAN / ok
+WATER / ok, WATER / ok, CLEAN / ok
+CLEAN / ok, CLEAN / ok, WATER / ok, WATER / ok, POD / ok
+CLEAN / ok, POD / ok, CLEAN / ok
+WATER / ok, CLEAN / ok, POD / ok, CLEAN / ok, CLEAN / ok, CLEAN / ok
+POD / ok, WATER / ok, WATER / ok, WATER / ok
+POD / ok, POD / ok, WATER / ok
+CLEAN / ok, POD / ok, POD / ok, POD / ok
+CLEAN / ok, POD / ok, POD / ok, CLEAN / ok, CLEAN / ok
+CLEAN / ok, CLEAN / ok, POD / ok
+WATER / ok, POD / ok, WATER / ok, CLEAN / ok
+CLEAN / ok, CLEAN / ok, WATER / ok, CLEAN / ok, CLEAN / ok
+POD / ok, WATER / ok, CLEAN / ok, CLEAN / ok, WATER / ok
+CLEAN / ok, WATER / ok, WATER / ok, POD / ok, WATER / ok
+CLEAN / ok, CLEAN / ok, WATER / ok
+WATER / ok, CLEAN / ok, POD / ok
+WATER / ok, WATER / ok, CLEAN / ok, POD / ok
+CLEAN / ok, WATER / ok, WATER / ok
+WATER / ok, CLEAN / ok, POD / ok, POD / ok, WATER / ok
+WATER / ok, CLEAN / ok, CLEAN / ok, WATER / ok
+WATER / ok, CLEAN / ok, WATER / ok, CLEAN / ok, POD / ok, WATER / ok
+CLEAN / ok, POD / ok, POD / ok, CLEAN / ok, WATER / ok
+POD / ok, CLEAN / ok, CLEAN / ok
+CLEAN / ok, CLEAN / ok, CLEAN / ok
+WATER / ok, WATER / ok, CLEAN / ok, POD / ok, WATER / ok, POD / ok
+CLEAN / ok, CLEAN / ok, CLEAN / ok, CLEAN / ok
+CLEAN / ok, POD / ok, WATER / ok
+CLEAN / ok, CLEAN / ok, POD / ok, POD / ok, WATER / ok
+CLEAN / ok, POD / ok, CLEAN / ok, CLEAN / ok, WATER / ok, WATER / ok, CLEAN / ok
+WATER / ok, POD / ok, BUTTON / coffee
+CLEAN / ok, CLEAN / ok, POD / ok, CLEAN / ok
+WATER / ok, WATER / ok, POD / ok, WATER / ok, POD / ok, WATER / ok, CLEAN / ok, CLEAN / ok
+WATER / ok, POD / ok, POD / ok
+CLEAN / ok, WATER / ok, WATER / ok, POD / ok
+WATER / ok, POD / ok, WATER / ok
+WATER / ok, WATER / ok, WATER / ok
+CLEAN / ok, POD / ok, CLEAN / ok, WATER / ok, WATER / ok, WATER / ok, CLEAN / ok
+WATER / ok, POD / ok, CLEAN / ok, WATER / ok, WATER / ok
+CLEAN / ok, POD / ok, POD / ok, POD / ok, POD / ok, CLEAN / ok, POD / ok, CLEAN / ok
+POD / ok, WATER / ok, POD / ok, CLEAN / ok, CLEAN / ok, WATER / ok
+POD / ok, WATER / ok, WATER / ok, CLEAN / ok
+CLEAN / ok, POD / ok, POD / ok
+POD / ok, POD / ok, POD / ok, POD / ok
+CLEAN / ok, WATER / ok, CLEAN / ok, WATER / ok, POD / ok
+WATER / ok, POD / ok, BUTTON / coffee, CLEAN / ok, WATER / ok
+CLEAN / ok, WATER / ok, POD / ok, CLEAN / ok, WATER / ok, POD / ok
+POD / ok, CLEAN / ok, POD / ok
+WATER / ok, POD / ok, BUTTON / coffee, CLEAN / ok
+POD / ok, WATER / ok, POD / ok, BUTTON / coffee
+POD / ok, POD / ok, CLEAN / ok, POD / ok
+CLEAN / ok, POD / ok, POD / ok, WATER / ok, BUTTON / coffee
+WATER / ok, POD / ok, CLEAN / ok, WATER / ok
+WATER / ok, WATER / ok, POD / ok, BUTTON / coffee
+WATER / ok, POD / ok, WATER / ok, BUTTON / coffee, CLEAN / ok
+WATER / ok, WATER / ok, WATER / ok, POD / ok, BUTTON / coffee, CLEAN / ok, WATER / ok
+CLEAN / ok, CLEAN / ok, POD / ok, POD / ok
+POD / ok, POD / ok, POD / ok, WATER / ok, POD / ok, BUTTON / coffee
+POD / ok, CLEAN / ok, WATER / ok, POD / ok
+POD / ok, POD / ok, WATER / ok, BUTTON / coffee
+POD / ok, WATER / ok, WATER / ok, BUTTON / coffee, CLEAN / ok
+WATER / ok, CLEAN / ok, WATER / ok, CLEAN / ok
+WATER / ok, CLEAN / ok, POD / ok, POD / ok
+CLEAN / ok, CLEAN / ok, WATER / ok, WATER / ok
+WATER / ok, WATER / ok, POD / ok, WATER / ok, BUTTON / coffee, CLEAN / ok, CLEAN / ok
+WATER / ok, WATER / ok, CLEAN / ok, POD / ok, POD / ok, POD / ok, WATER / ok
+CLEAN / ok, WATER / ok, CLEAN / ok, WATER / ok
+WATER / ok, WATER / ok, POD / ok, CLEAN / ok, WATER / ok, WATER / ok
+POD / ok, WATER / ok, POD / ok, BUTTON / coffee, CLEAN / ok, POD / ok, WATER / ok, WATER / ok
+WATER / ok, CLEAN / ok, WATER / ok, WATER / ok
+CLEAN / ok, CLEAN / ok, CLEAN / ok, POD / ok, WATER / ok
+CLEAN / ok, WATER / ok, POD / ok, BUTTON / coffee
+WATER / ok, POD / ok, POD / ok, POD / ok
+POD / ok, CLEAN / ok, POD / ok, CLEAN / ok, CLEAN / ok, POD / ok, WATER / ok
+POD / ok, POD / ok, CLEAN / ok, CLEAN / ok, POD / ok
+WATER / ok, POD / ok, CLEAN / ok, CLEAN / ok, WATER / ok
+CLEAN / ok, CLEAN / ok, WATER / ok, WATER / ok, WATER / ok
+WATER / ok, POD / ok, POD / ok, CLEAN / ok, POD / ok
+POD / ok, POD / ok, POD / ok
+POD / ok, WATER / ok, BUTTON / coffee
+CLEAN / ok, CLEAN / ok, WATER / ok, POD / ok, CLEAN / ok
+WATER / ok, WATER / ok, CLEAN / ok, WATER / ok, POD / ok, POD / ok, WATER / ok, CLEAN / ok
+POD / ok, POD / ok, CLEAN / ok, CLEAN / ok, WATER / ok
+WATER / ok, POD / ok, POD / ok, WATER / ok, POD / ok, BUTTON / coffee, CLEAN / ok, WATER / ok, CLEAN / ok, CLEAN / ok, CLEAN / ok, CLEAN / ok, POD / ok
+CLEAN / ok, WATER / ok, POD / ok, POD / ok
+WATER / ok, CLEAN / ok, POD / ok, CLEAN / ok
+CLEAN / ok, POD / ok, POD / ok, WATER / ok, WATER / ok, CLEAN / ok, WATER / ok
+CLEAN / ok, POD / ok, POD / ok, POD / ok, CLEAN / ok
+WATER / ok, POD / ok, WATER / ok, POD / ok
+POD / ok, POD / ok, WATER / ok, CLEAN / ok, POD / ok
+POD / ok, POD / ok, WATER / ok, CLEAN / ok
+CLEAN / ok, WATER / ok, WATER / ok, POD / ok, CLEAN / ok, CLEAN / ok
+POD / ok, CLEAN / ok, WATER / ok, CLEAN / ok, CLEAN / ok
+CLEAN / ok, POD / ok, CLEAN / ok, CLEAN / ok, CLEAN / ok, CLEAN / ok
+WATER / ok, WATER / ok, POD / ok, WATER / ok
+CLEAN / ok, POD / ok, POD / ok, POD / ok, WATER / ok
+CLEAN / ok, WATER / ok, WATER / ok, CLEAN / ok, WATER / ok
+POD / ok, POD / ok, CLEAN / ok, CLEAN / ok, CLEAN / ok
+POD / ok, CLEAN / ok, CLEAN / ok, CLEAN / ok, POD / ok, CLEAN / ok
+WATER / ok, CLEAN / ok, CLEAN / ok, WATER / ok, WATER / ok
+POD / ok, POD / ok, POD / ok, CLEAN / ok, WATER / ok
+POD / ok, CLEAN / ok, WATER / ok, CLEAN / ok
+POD / ok, WATER / ok, CLEAN / ok, POD / ok, POD / ok
+POD / ok, CLEAN / ok, WATER / ok, POD / ok, WATER / ok, BUTTON / coffee, CLEAN / ok
+WATER / ok, POD / ok, WATER / ok, BUTTON / coffee, CLEAN / ok, CLEAN / ok
+CLEAN / ok, WATER / ok, POD / ok, WATER / ok, CLEAN / ok
+WATER / ok, POD / ok, WATER / ok, CLEAN / ok, WATER / ok, WATER / ok
+CLEAN / ok, CLEAN / ok, POD / ok, CLEAN / ok, POD / ok, WATER / ok
+CLEAN / ok, CLEAN / ok, CLEAN / ok, CLEAN / ok, WATER / ok, POD / ok, WATER / ok, POD / ok
+POD / ok, CLEAN / ok, POD / ok, POD / ok
+WATER / ok, WATER / ok, CLEAN / ok, POD / ok, WATER / ok, CLEAN / ok, CLEAN / ok
+WATER / ok, CLEAN / ok, CLEAN / ok, WATER / ok, POD / ok
+POD / ok, WATER / ok, WATER / ok, BUTTON / coffee
+WATER / ok, POD / ok, BUTTON / coffee, CLEAN / ok, CLEAN / ok
+WATER / ok, WATER / ok, WATER / ok, WATER / ok, CLEAN / ok
+WATER / ok, WATER / ok, CLEAN / ok, WATER / ok, CLEAN / ok
+CLEAN / ok, POD / ok, CLEAN / ok, POD / ok, CLEAN / ok
+POD / ok, CLEAN / ok, WATER / ok, POD / ok, POD / ok, BUTTON / coffee
+POD / ok, CLEAN / ok, POD / ok, WATER / ok
+WATER / ok, POD / ok, WATER / ok, WATER / ok, BUTTON / coffee, CLEAN / ok, WATER / ok, WATER / ok, WATER / ok
+CLEAN / ok, POD / ok, POD / ok, CLEAN / ok, POD / ok, POD / ok
+CLEAN / ok, CLEAN / ok, CLEAN / ok, CLEAN / ok, CLEAN / ok, WATER / ok
+CLEAN / ok, CLEAN / ok, POD / ok, WATER / ok
+POD / ok, WATER / ok, CLEAN / ok, POD / ok, CLEAN / ok
+POD / ok, WATER / ok, WATER / ok, WATER / ok, BUTTON / coffee
+WATER / ok, POD / ok, POD / ok, CLEAN / ok, CLEAN / ok
+CLEAN / ok, POD / ok, CLEAN / ok, POD / ok
+WATER / ok, WATER / ok, WATER / ok, CLEAN / ok
+WATER / ok, CLEAN / ok, CLEAN / ok, CLEAN / ok, POD / ok
+CLEAN / ok, WATER / ok, POD / ok, CLEAN / ok, POD / ok, WATER / ok
+POD / ok, POD / ok, CLEAN / ok, POD / ok, CLEAN / ok
+POD / ok, POD / ok, CLEAN / ok, POD / ok, WATER / ok, CLEAN / ok
+POD / ok, WATER / ok, WATER / ok, POD / ok
+POD / ok, POD / ok, CLEAN / ok, WATER / ok, WATER / ok
+WATER / ok, WATER / ok, WATER / ok, WATER / ok, WATER / ok, WATER / ok
+CLEAN / ok, POD / ok, WATER / ok, BUTTON / coffee, CLEAN / ok
+POD / ok, WATER / ok, BUTTON / coffee, CLEAN / ok, CLEAN / ok
+WATER / ok, CLEAN / ok, CLEAN / ok, POD / ok
+CLEAN / ok, POD / ok, POD / ok, WATER / ok
+POD / ok, POD / ok, WATER / ok, WATER / ok, POD / ok, POD / ok
+WATER / ok, POD / ok, CLEAN / ok, POD / ok
+CLEAN / ok, WATER / ok, CLEAN / ok, POD / ok, CLEAN / ok, POD / ok, CLEAN / ok, WATER / ok, POD / ok, POD / ok, BUTTON / coffee
+CLEAN / ok, WATER / ok, WATER / ok, WATER / ok
+POD / ok, CLEAN / ok, CLEAN / ok, POD / ok, CLEAN / ok
+POD / ok, WATER / ok, BUTTON / coffee, CLEAN / ok, POD / ok, CLEAN / ok, WATER / ok
+WATER / ok, WATER / ok, WATER / ok, WATER / ok
+POD / ok, WATER / ok, WATER / ok, WATER / ok, POD / ok
+WATER / ok, POD / ok, WATER / ok, CLEAN / ok, WATER / ok
+WATER / ok, CLEAN / ok, CLEAN / ok, WATER / ok, CLEAN / ok
+CLEAN / ok, CLEAN / ok, CLEAN / ok, WATER / ok, CLEAN / ok, WATER / ok, POD / ok, WATER / ok, POD / ok, CLEAN / ok, WATER / ok, CLEAN / ok, CLEAN / ok, CLEAN / ok, CLEAN / ok
+CLEAN / ok, WATER / ok, WATER / ok, POD / ok, CLEAN / ok, WATER / ok, POD / ok, WATER / ok
+WATER / ok, CLEAN / ok, WATER / ok, POD / ok, BUTTON / coffee, CLEAN / ok
+POD / ok, CLEAN / ok, CLEAN / ok, POD / ok
+POD / ok, WATER / ok, CLEAN / ok, CLEAN / ok, WATER / ok, CLEAN / ok
+POD / ok, POD / ok, WATER / ok, POD / ok
+POD / ok, POD / ok, WATER / ok, BUTTON / coffee, CLEAN / ok
+WATER / ok, WATER / ok, CLEAN / ok, WATER / ok, WATER / ok, CLEAN / ok
+CLEAN / ok, POD / ok, CLEAN / ok, POD / ok, WATER / ok, WATER / ok
+WATER / ok, POD / ok, CLEAN / ok, POD / ok, WATER / ok, BUTTON / coffee
+CLEAN / ok, WATER / ok, CLEAN / ok, CLEAN / ok, POD / ok
+WATER / ok, POD / ok, POD / ok, WATER / ok
+CLEAN / ok, POD / ok, WATER / ok, POD / ok, POD / ok
+WATER / ok, POD / ok, POD / ok, WATER / ok, BUTTON / coffee, CLEAN / ok, POD / ok
+CLEAN / ok, WATER / ok, WATER / ok, CLEAN / ok, WATER / ok, WATER / ok
+POD / ok, CLEAN / ok, WATER / ok, WATER / ok, POD / ok, CLEAN / ok, WATER / ok, POD / ok, POD / ok, WATER / ok, POD / ok
+POD / ok, WATER / ok, BUTTON / coffee, CLEAN / ok, POD / ok, CLEAN / ok, WATER / ok, POD / ok, POD / ok
+POD / ok, CLEAN / ok, WATER / ok, CLEAN / ok, WATER / ok
+CLEAN / ok, WATER / ok, POD / ok, WATER / ok
+CLEAN / ok, CLEAN / ok, CLEAN / ok, WATER / ok, WATER / ok, CLEAN / ok, CLEAN / ok, POD / ok, WATER / ok
+CLEAN / ok, CLEAN / ok, WATER / ok, CLEAN / ok, WATER / ok
+CLEAN / ok, POD / ok, WATER / ok, POD / ok, CLEAN / ok, CLEAN / ok
+CLEAN / ok, POD / ok, CLEAN / ok, CLEAN / ok, POD / ok, CLEAN / ok, CLEAN / ok
+POD / ok, CLEAN / ok, WATER / ok, WATER / ok, WATER / ok
+CLEAN / ok, WATER / ok, POD / ok, BUTTON / coffee, CLEAN / ok
+CLEAN / ok, POD / ok, WATER / ok, POD / ok, BUTTON / coffee
+WATER / ok, CLEAN / ok, WATER / ok, CLEAN / ok, CLEAN / ok, POD / ok
+WATER / ok, CLEAN / ok, WATER / ok, CLEAN / ok, CLEAN / ok, CLEAN / ok
+WATER / ok, POD / ok, WATER / ok, POD / ok, WATER / ok
+POD / ok, CLEAN / ok, CLEAN / ok, WATER / ok, POD / ok, BUTTON / coffee, CLEAN / ok, CLEAN / ok
+POD / ok, POD / ok, WATER / ok, BUTTON / coffee, CLEAN / ok, POD / ok, POD / ok, CLEAN / ok, POD / ok, POD / ok
+CLEAN / ok, POD / ok, WATER / ok, CLEAN / ok
+POD / ok, CLEAN / ok, POD / ok, WATER / ok, POD / ok, CLEAN / ok, POD / ok
+CLEAN / ok, POD / ok, POD / ok, CLEAN / ok
+CLEAN / ok, WATER / ok, POD / ok, POD / ok, CLEAN / ok
+POD / ok, WATER / ok, POD / ok, CLEAN / ok, WATER / ok
+WATER / ok, WATER / ok, WATER / ok, POD / ok, POD / ok
+CLEAN / ok, CLEAN / ok, WATER / ok, WATER / ok, CLEAN / ok
+WATER / ok, CLEAN / ok, WATER / ok, POD / ok, POD / ok
+POD / ok, WATER / ok, CLEAN / ok, WATER / ok, POD / ok, CLEAN / ok, CLEAN / ok, CLEAN / ok
+POD / ok, POD / ok, CLEAN / ok, WATER / ok, POD / ok
+POD / ok, CLEAN / ok, WATER / ok, POD / ok, POD / ok
+POD / ok, POD / ok, WATER / ok, WATER / ok, POD / ok
+POD / ok, POD / ok, POD / ok, WATER / ok, CLEAN / ok, POD / ok, POD / ok
+WATER / ok, POD / ok, POD / ok, CLEAN / ok, CLEAN / ok, WATER / ok, WATER / ok, CLEAN / ok
+WATER / ok, CLEAN / ok, CLEAN / ok, CLEAN / ok, POD / ok, POD / ok
+CLEAN / ok, CLEAN / ok, WATER / ok, POD / ok
+POD / ok, POD / ok, CLEAN / ok, CLEAN / ok, CLEAN / ok, POD / ok, CLEAN / ok, WATER / ok
+POD / ok, POD / ok, POD / ok, WATER / ok, BUTTON / coffee, CLEAN / ok
+CLEAN / ok, WATER / ok, POD / ok, CLEAN / ok, POD / ok, POD / ok, CLEAN / ok
+WATER / ok, CLEAN / ok, CLEAN / ok, POD / ok, CLEAN / ok
+POD / ok, WATER / ok, CLEAN / ok, WATER / ok, POD / ok
+WATER / ok, POD / ok, POD / ok, POD / ok, POD / ok
+CLEAN / ok, POD / ok, POD / ok, CLEAN / ok, POD / ok
+WATER / ok, WATER / ok, WATER / ok, WATER / ok, POD / ok, CLEAN / ok
+CLEAN / ok, CLEAN / ok, CLEAN / ok, POD / ok, POD / ok, WATER / ok, WATER / ok, WATER / ok, BUTTON / coffee
+CLEAN / ok, CLEAN / ok, WATER / ok, POD / ok, CLEAN / ok, WATER / ok, POD / ok
+CLEAN / ok, CLEAN / ok, CLEAN / ok, CLEAN / ok, WATER / ok, CLEAN / ok
+CLEAN / ok, WATER / ok, CLEAN / ok, POD / ok, CLEAN / ok, WATER / ok, CLEAN / ok, POD / ok
+WATER / ok, POD / ok, WATER / ok, POD / ok, BUTTON / coffee, CLEAN / ok, WATER / ok, POD / ok
+POD / ok, CLEAN / ok, POD / ok, WATER / ok, WATER / ok, CLEAN / ok, POD / ok, CLEAN / ok
+WATER / ok, WATER / ok, CLEAN / ok, CLEAN / ok, CLEAN / ok, WATER / ok, CLEAN / ok
+WATER / ok, CLEAN / ok, CLEAN / ok, CLEAN / ok, CLEAN / ok, POD / ok, WATER / ok, WATER / ok
+CLEAN / ok, WATER / ok, CLEAN / ok, CLEAN / ok, POD / ok, CLEAN / ok, POD / ok
+CLEAN / ok, CLEAN / ok, POD / ok, POD / ok, POD / ok, CLEAN / ok
+POD / ok, WATER / ok, CLEAN / ok, CLEAN / ok, CLEAN / ok
+WATER / ok, WATER / ok, WATER / ok, CLEAN / ok, POD / ok, WATER / ok
+CLEAN / ok, CLEAN / ok, WATER / ok, WATER / ok, CLEAN / ok, CLEAN / ok, CLEAN / ok, WATER / ok, CLEAN / ok
+CLEAN / ok, POD / ok, CLEAN / ok, CLEAN / ok, CLEAN / ok
+CLEAN / ok, WATER / ok, WATER / ok, CLEAN / ok, POD / ok, WATER / ok
+CLEAN / ok, POD / ok, POD / ok, CLEAN / ok, WATER / ok, WATER / ok
+POD / ok, CLEAN / ok, POD / ok, POD / ok, CLEAN / ok, WATER / ok
+__________Learning_Negative Traces_________
+CLEAN/error
+CLEAN / ok, POD / ok, POD / ok, WATER / ok, POD / ok, WATER / ok, CLEAN / ok, POD / ok, WATER / ok, POD / ok, BUTTON / coffee, CLEAN / ok, POD/error
+CLEAN / ok, BUTTON / error
+POD / ok, POD/error
+POD / ok, CLEAN / ok, WATER / ok, CLEAN/error
+WATER / ok, WATER/error
+POD / ok, CLEAN / ok, CLEAN / ok, POD / ok, CLEAN/error
+CLEAN / ok, WATER / ok, POD/error
+CLEAN / ok, CLEAN / ok, CLEAN / ok, POD/error
+CLEAN / ok, POD/error
+CLEAN / ok, CLEAN / ok, WATER / ok, BUTTON / error
+WATER / ok, CLEAN/error
+CLEAN / ok, POD / ok, POD / ok, CLEAN / ok, WATER / ok, WATER/error
+CLEAN / ok, WATER / ok, CLEAN/error
+CLEAN / ok, CLEAN / ok, POD / ok, BUTTON / error
+POD / ok, POD / ok, CLEAN / ok, POD/error
+CLEAN / ok, WATER/error
+WATER / ok, BUTTON / error
+CLEAN / ok, WATER / ok, CLEAN / ok, POD / ok, WATER / ok, POD / ok, CLEAN/error
+CLEAN / ok, CLEAN/error
+CLEAN / ok, CLEAN / ok, WATER / ok, POD / ok, CLEAN / ok, POD/error
+CLEAN / ok, CLEAN / ok, CLEAN/error
+POD / ok, WATER / ok, POD/error
+POD / ok, POD / ok, WATER / ok, CLEAN / ok, POD/error
+POD / ok, POD / ok, BUTTON / error
+POD / ok, CLEAN / ok, BUTTON / error
+CLEAN / ok, CLEAN / ok, POD/error
+WATER / ok, CLEAN / ok, CLEAN / ok, POD/error
+CLEAN / ok, POD / ok, CLEAN / ok, WATER / ok, CLEAN / ok, WATER / ok, CLEAN / ok, POD / ok, POD/error
+WATER / ok, WATER / ok, POD / ok, POD/error
+WATER / ok, WATER / ok, BUTTON / error
+POD / ok, CLEAN / ok, CLEAN/error
+CLEAN / ok, WATER / ok, WATER/error
+POD / ok, POD / ok, POD / ok, CLEAN/error
+WATER / ok, WATER / ok, CLEAN/error
+POD / ok, CLEAN / ok, POD / ok, POD / ok, WATER/error
+POD / ok, WATER / ok, WATER/error
+CLEAN / ok, POD / ok, WATER / ok, BUTTON/error
+WATER / ok, POD / ok, POD/error
+CLEAN / ok, WATER / ok, POD / ok, WATER/error
+WATER / ok, POD / ok, WATER / ok, WATER / ok, WATER/error
+POD / ok, WATER / ok, BUTTON / coffee, BUTTON / error
+CLEAN / ok, WATER / ok, CLEAN / ok, WATER / ok, WATER/error
+POD / ok, WATER / ok, POD / ok, BUTTON / coffee, WATER / error
+CLEAN / ok, CLEAN / ok, POD / ok, CLEAN/error
+CLEAN / ok, CLEAN / ok, WATER / ok, CLEAN / ok, WATER / ok, POD / ok, CLEAN/error
+POD / ok, CLEAN / ok, WATER / ok, WATER / ok, POD / ok, CLEAN / ok, BUTTON / error
+WATER / ok, WATER / ok, CLEAN / ok, WATER / ok, WATER/error
+WATER / ok, CLEAN / ok, POD / ok, WATER / ok, WATER/error
+WATER / ok, WATER / ok, CLEAN / ok, BUTTON / error
+POD / ok, POD / ok, WATER / ok, CLEAN / ok, POD / ok, BUTTON / error
+CLEAN / ok, WATER / ok, POD / ok, POD / ok, CLEAN/error
+CLEAN / ok, WATER / ok, CLEAN / ok, POD/error
+WATER / ok, POD / ok, CLEAN/error
+WATER / ok, POD / ok, CLEAN / ok, POD/error
+POD / ok, POD / ok, WATER/error
+WATER / ok, POD / ok, WATER / ok, BUTTON / coffee, CLEAN/error
+POD / ok, CLEAN / ok, POD / ok, WATER / ok, BUTTON/error
+POD / ok, WATER / ok, WATER / ok, POD / ok, BUTTON/error
+CLEAN / ok, WATER / ok, BUTTON / error
+WATER / ok, WATER / ok, CLEAN / ok, POD/error
+CLEAN / ok, WATER / ok, POD / ok, POD/error
+CLEAN / ok, WATER / ok, WATER / ok, POD / ok, POD/error
+POD / ok, WATER / ok, POD / ok, BUTTON/error
+WATER / ok, POD / ok, BUTTON / coffee, CLEAN / ok, WATER / ok, WATER/error
+CLEAN / ok, CLEAN / ok, WATER / ok, CLEAN / ok, POD/error
+CLEAN / ok, POD / ok, CLEAN / ok, POD/error
+CLEAN / ok, WATER / ok, WATER / ok, POD/error
+WATER / ok, POD / ok, POD / ok, CLEAN / ok, WATER / ok, POD / ok, BUTTON / coffee, CLEAN/error
+CLEAN / ok, WATER / ok, POD / ok, WATER / ok, CLEAN/error
+POD / ok, POD / ok, POD / ok, CLEAN / ok, CLEAN / ok, CLEAN / ok, POD / ok, CLEAN/error
+POD / ok, POD / ok, POD / ok, WATER/error
+WATER / ok, WATER / ok, WATER / ok, WATER / ok, POD / ok, POD/error
+POD / ok, CLEAN / ok, CLEAN / ok, CLEAN / ok, POD/error
+WATER / ok, CLEAN / ok, CLEAN / ok, POD / ok, BUTTON / error
+CLEAN / ok, CLEAN / ok, CLEAN / ok, WATER / ok, WATER/error
+CLEAN / ok, POD / ok, WATER/error
+CLEAN / ok, CLEAN / ok, WATER / ok, WATER/error
+WATER / ok, WATER / ok, CLEAN / ok, WATER / ok, WATER / ok, POD / ok, CLEAN / ok, CLEAN / ok, WATER/error
+WATER / ok, CLEAN / ok, WATER / ok, CLEAN / ok, WATER / ok, CLEAN / ok, BUTTON / error
+CLEAN / ok, CLEAN / ok, POD / ok, WATER/error
+CLEAN / ok, POD / ok, WATER / ok, BUTTON / coffee, CLEAN / ok, POD / ok, WATER/error
+WATER / ok, CLEAN / ok, BUTTON / error
+POD / ok, CLEAN / ok, CLEAN / ok, POD / ok, POD/error
+POD / ok, WATER / ok, CLEAN / ok, CLEAN/error
+CLEAN / ok, WATER / ok, WATER / ok, CLEAN/error
+WATER / ok, CLEAN / ok, CLEAN / ok, WATER/error
+POD / ok, POD / ok, WATER / ok, WATER / ok, WATER/error
+CLEAN / ok, WATER / ok, CLEAN / ok, WATER / ok, BUTTON / error
+WATER / ok, CLEAN / ok, WATER / ok, CLEAN / ok, BUTTON / error
+CLEAN / ok, POD / ok, POD / ok, CLEAN / ok, CLEAN/error
+CLEAN / ok, POD / ok, BUTTON / error
+CLEAN / ok, WATER / ok, WATER / ok, CLEAN / ok, CLEAN / ok, WATER / ok, POD / ok, CLEAN/error
+WATER / ok, CLEAN / ok, POD / ok, CLEAN / ok, CLEAN / ok, CLEAN/error
+CLEAN / ok, WATER / ok, CLEAN / ok, CLEAN / ok, CLEAN / ok, POD / ok, CLEAN/error
+CLEAN / ok, CLEAN / ok, WATER / ok, CLEAN / ok, CLEAN / ok, POD / ok, WATER/error
+WATER / ok, CLEAN / ok, CLEAN / ok, CLEAN / ok, WATER/error
+CLEAN / ok, POD / ok, POD / ok, CLEAN/error
+WATER / ok, WATER / ok, POD / ok, WATER / ok, POD / ok, POD / ok, BUTTON/error
+CLEAN / ok, WATER / ok, CLEAN / ok, POD / ok, BUTTON / error
+CLEAN / ok, CLEAN / ok, CLEAN / ok, CLEAN / ok, WATER / ok, BUTTON / error
+WATER / ok, CLEAN / ok, WATER / ok, WATER / ok, WATER/error
+POD / ok, WATER / ok, WATER / ok, CLEAN / ok, POD / ok, POD / ok, CLEAN/error
+WATER / ok, POD / ok, WATER / ok, WATER / ok, POD/error
+POD / ok, WATER / ok, POD / ok, CLEAN/error
+WATER / ok, POD / ok, WATER / ok, CLEAN/error
+CLEAN / ok, CLEAN / ok, CLEAN / ok, CLEAN / ok, WATER/error
+POD / ok, CLEAN / ok, POD / ok, BUTTON / error
+CLEAN / ok, WATER / ok, WATER / ok, WATER / ok, WATER/error
+POD / ok, WATER / ok, CLEAN / ok, WATER / ok, CLEAN / ok, CLEAN / ok, POD / ok, CLEAN / ok, BUTTON / error
+WATER / ok, CLEAN / ok, WATER / ok, CLEAN / ok, POD / ok, WATER / ok, POD / ok, POD / ok, BUTTON/error
+POD / ok, WATER / ok, POD / ok, BUTTON / coffee, CLEAN / ok, CLEAN / ok, CLEAN/error
+WATER / ok, WATER / ok, POD / ok, POD / ok, WATER / ok, POD / ok, BUTTON/error
+WATER / ok, WATER / ok, POD / ok, BUTTON/error
+__________EVALUATION_Positive Traces_________
+CLEAN / ok, CLEAN / ok, CLEAN / ok, WATER / ok
+POD / ok, CLEAN / ok, POD / ok, CLEAN / ok, POD / ok
+POD / ok, POD / ok, WATER / ok, WATER / ok
+POD / ok, CLEAN / ok, POD / ok, POD / ok, WATER / ok
+POD / ok, WATER / ok, CLEAN / ok, WATER / ok, CLEAN / ok, CLEAN / ok, WATER / ok
+CLEAN / ok, POD / ok, CLEAN / ok, WATER / ok, WATER / ok
+WATER / ok, CLEAN / ok, WATER / ok, POD / ok
+POD / ok, POD / ok, POD / ok, POD / ok, POD / ok, POD / ok, CLEAN / ok, WATER / ok, POD / ok, CLEAN / ok, CLEAN / ok, WATER / ok, CLEAN / ok, POD / ok
+WATER / ok, CLEAN / ok, CLEAN / ok, WATER / ok, POD / ok, WATER / ok, WATER / ok, BUTTON / coffee, CLEAN / ok, POD / ok
+POD / ok, WATER / ok, WATER / ok, WATER / ok, CLEAN / ok
+CLEAN / ok, WATER / ok, WATER / ok, CLEAN / ok
+POD / ok, CLEAN / ok, CLEAN / ok, POD / ok, CLEAN / ok, CLEAN / ok, CLEAN / ok, WATER / ok
+WATER / ok, WATER / ok, POD / ok, POD / ok, WATER / ok, CLEAN / ok
+CLEAN / ok, POD / ok, WATER / ok, CLEAN / ok, WATER / ok, POD / ok
+WATER / ok, WATER / ok, POD / ok, WATER / ok, WATER / ok
+WATER / ok, POD / ok, CLEAN / ok, CLEAN / ok
+POD / ok, CLEAN / ok, CLEAN / ok, POD / ok, WATER / ok, BUTTON / coffee, CLEAN / ok
+WATER / ok, POD / ok, BUTTON / coffee, CLEAN / ok, POD / ok
+WATER / ok, CLEAN / ok, WATER / ok, POD / ok, CLEAN / ok
+POD / ok, CLEAN / ok, POD / ok, POD / ok, WATER / ok, CLEAN / ok
+POD / ok, CLEAN / ok, POD / ok, CLEAN / ok, CLEAN / ok
+POD / ok, WATER / ok, POD / ok
+WATER / ok, POD / ok, CLEAN / ok, CLEAN / ok, POD / ok, WATER / ok
+WATER / ok, POD / ok, WATER / ok, WATER / ok, BUTTON / coffee, CLEAN / ok
+CLEAN / ok, WATER / ok, CLEAN / ok, CLEAN / ok, POD / ok, CLEAN / ok, POD / ok, CLEAN / ok
+CLEAN / ok, WATER / ok, WATER / ok, WATER / ok, WATER / ok
+WATER / ok, WATER / ok, CLEAN / ok, WATER / ok, WATER / ok
+POD / ok, POD / ok, POD / ok, WATER / ok
+POD / ok, WATER / ok, CLEAN / ok
+CLEAN / ok, CLEAN / ok, CLEAN / ok, POD / ok
+CLEAN / ok, WATER / ok, CLEAN / ok, WATER / ok, CLEAN / ok, POD / ok
+WATER / ok, CLEAN / ok, POD / ok, CLEAN / ok, POD / ok, WATER / ok
+WATER / ok, WATER / ok, POD / ok
+WATER / ok, POD / ok, BUTTON / coffee, CLEAN / ok, WATER / ok, WATER / ok, CLEAN / ok
+POD / ok, WATER / ok, CLEAN / ok, CLEAN / ok, POD / ok, POD / ok
+WATER / ok, WATER / ok, WATER / ok, POD / ok, CLEAN / ok, CLEAN / ok
+CLEAN / ok, POD / ok, WATER / ok, WATER / ok, POD / ok
+CLEAN / ok, WATER / ok, CLEAN / ok, WATER / ok, WATER / ok
+CLEAN / ok, CLEAN / ok, CLEAN / ok, CLEAN / ok, CLEAN / ok
+WATER / ok, WATER / ok, CLEAN / ok, WATER / ok, CLEAN / ok, CLEAN / ok
+WATER / ok, CLEAN / ok, CLEAN / ok, CLEAN / ok, CLEAN / ok, WATER / ok, CLEAN / ok
+WATER / ok, WATER / ok, CLEAN / ok, CLEAN / ok, WATER / ok, CLEAN / ok
+CLEAN / ok, WATER / ok, CLEAN / ok, CLEAN / ok, WATER / ok
+WATER / ok, POD / ok, WATER / ok, POD / ok, WATER / ok, CLEAN / ok
+CLEAN / ok, WATER / ok, CLEAN / ok, POD / ok
+WATER / ok, CLEAN / ok
+POD / ok, WATER / ok, CLEAN / ok, POD / ok, CLEAN / ok, WATER / ok, WATER / ok
+CLEAN / ok, CLEAN / ok, POD / ok, CLEAN / ok, CLEAN / ok
+WATER / ok, WATER / ok, CLEAN / ok, POD / ok, WATER / ok
+POD / ok, WATER / ok, WATER / ok, BUTTON / coffee, CLEAN / ok, CLEAN / ok
+WATER / ok, CLEAN / ok, WATER / ok, WATER / ok, CLEAN / ok, POD / ok, CLEAN / ok
+POD / ok, POD / ok, CLEAN / ok, POD / ok, CLEAN / ok, CLEAN / ok, CLEAN / ok
+CLEAN / ok, CLEAN / ok, POD / ok, WATER / ok, CLEAN / ok, CLEAN / ok, CLEAN / ok
+POD / ok, POD / ok, CLEAN / ok, WATER / ok, CLEAN / ok
+POD / ok, CLEAN / ok, POD / ok, WATER / ok, CLEAN / ok, CLEAN / ok, WATER / ok
+CLEAN / ok, WATER / ok, POD / ok, POD / ok, WATER / ok, BUTTON / coffee
+CLEAN / ok, WATER / ok, CLEAN / ok, POD / ok, CLEAN / ok
+POD / ok, POD / ok, POD / ok, CLEAN / ok
+WATER / ok, WATER / ok, WATER / ok, CLEAN / ok, WATER / ok
+CLEAN / ok, WATER / ok, WATER / ok, CLEAN / ok, CLEAN / ok
+POD / ok, WATER / ok, BUTTON / coffee, CLEAN / ok
+POD / ok, CLEAN / ok, WATER / ok
+WATER / ok, POD / ok, BUTTON / coffee, CLEAN / ok, CLEAN / ok, WATER / ok, POD / ok, POD / ok
+POD / ok, WATER / ok, CLEAN / ok, WATER / ok
+WATER / ok, WATER / ok, POD / ok, BUTTON / coffee, CLEAN / ok, POD / ok
+WATER / ok, WATER / ok, WATER / ok, POD / ok, BUTTON / coffee, CLEAN / ok
+CLEAN / ok, WATER / ok, POD / ok, POD / ok, WATER / ok
+CLEAN / ok, CLEAN / ok, POD / ok, WATER / ok, CLEAN / ok, CLEAN / ok
+WATER / ok, WATER / ok, POD / ok, CLEAN / ok, WATER / ok
+CLEAN / ok, POD / ok, POD / ok, POD / ok, CLEAN / ok, POD / ok
+WATER / ok, WATER / ok, WATER / ok, POD / ok, WATER / ok, BUTTON / coffee, CLEAN / ok
+CLEAN / ok, POD / ok, CLEAN / ok, CLEAN / ok, WATER / ok, POD / ok
+CLEAN / ok, CLEAN / ok, POD / ok, WATER / ok, CLEAN / ok, POD / ok
+WATER / ok, CLEAN / ok, CLEAN / ok, WATER / ok, POD / ok, BUTTON / coffee
+POD / ok, CLEAN / ok, CLEAN / ok, WATER / ok
+CLEAN / ok, CLEAN / ok, WATER / ok, CLEAN / ok, WATER / ok, WATER / ok, CLEAN / ok
+WATER / ok, POD / ok, POD / ok, POD / ok, WATER / ok
+WATER / ok, POD / ok, POD / ok, WATER / ok, CLEAN / ok
+CLEAN / ok, WATER / ok
+CLEAN / ok, POD / ok, CLEAN / ok, POD / ok, POD / ok
+POD / ok, POD / ok, CLEAN / ok, CLEAN / ok, POD / ok, WATER / ok, WATER / ok, CLEAN / ok
+WATER / ok, WATER / ok, CLEAN / ok, CLEAN / ok, POD / ok
+POD / ok, WATER / ok, WATER / ok, CLEAN / ok, POD / ok
+WATER / ok, WATER / ok, WATER / ok, POD / ok, BUTTON / coffee
+POD / ok, POD / ok, WATER / ok, CLEAN / ok, CLEAN / ok, POD / ok
+WATER / ok, CLEAN / ok, POD / ok, WATER / ok
+CLEAN / ok, POD / ok, WATER / ok, BUTTON / coffee
+POD / ok, POD / ok, POD / ok, POD / ok, POD / ok
+CLEAN / ok, WATER / ok, WATER / ok, POD / ok, CLEAN / ok
+CLEAN / ok
+CLEAN / ok, WATER / ok, POD / ok, POD / ok, CLEAN / ok, WATER / ok, CLEAN / ok
+POD / ok, WATER / ok, POD / ok, CLEAN / ok
+CLEAN / ok, WATER / ok, WATER / ok, CLEAN / ok, POD / ok, POD / ok
+WATER / ok, CLEAN / ok, CLEAN / ok, POD / ok, POD / ok
+CLEAN / ok, POD / ok, WATER / ok, WATER / ok
+POD / ok, CLEAN / ok, CLEAN / ok, CLEAN / ok, CLEAN / ok, POD / ok, POD / ok, WATER / ok, WATER / ok
+CLEAN / ok, POD / ok, WATER / ok, CLEAN / ok, WATER / ok, WATER / ok, CLEAN / ok
+POD / ok, POD / ok, CLEAN / ok, WATER / ok
+POD / ok, CLEAN / ok, WATER / ok, POD / ok, BUTTON / coffee
+POD / ok, CLEAN / ok, WATER / ok, WATER / ok, CLEAN / ok, WATER / ok, WATER / ok, WATER / ok
+POD / ok, WATER / ok, CLEAN / ok, CLEAN / ok
+POD / ok, CLEAN / ok, POD / ok, CLEAN / ok, CLEAN / ok, WATER / ok
+CLEAN / ok, CLEAN / ok
+CLEAN / ok, POD / ok, WATER / ok, WATER / ok, BUTTON / coffee
+WATER / ok, CLEAN / ok, CLEAN / ok
+POD / ok, WATER / ok, WATER / ok, BUTTON / coffee, CLEAN / ok, CLEAN / ok, CLEAN / ok
+WATER / ok, CLEAN / ok, WATER / ok, WATER / ok, WATER / ok
+POD / ok, WATER / ok, CLEAN / ok, POD / ok, CLEAN / ok, WATER / ok
+POD / ok, WATER / ok, POD / ok, POD / ok
+CLEAN / ok, WATER / ok, CLEAN / ok, CLEAN / ok
+WATER / ok, WATER / ok, CLEAN / ok, CLEAN / ok
+POD / ok, POD / ok, CLEAN / ok, CLEAN / ok
+POD / ok, WATER / ok, WATER / ok, BUTTON / coffee, CLEAN / ok, POD / ok
+POD / ok, CLEAN / ok, CLEAN / ok, CLEAN / ok
+CLEAN / ok, POD / ok, WATER / ok, BUTTON / coffee, CLEAN / ok, WATER / ok
+WATER / ok, POD / ok, WATER / ok, BUTTON / coffee
+WATER / ok, WATER / ok, WATER / ok, POD / ok, CLEAN / ok, POD / ok
+CLEAN / ok, POD / ok, CLEAN / ok, CLEAN / ok, POD / ok
+WATER / ok, CLEAN / ok, WATER / ok, POD / ok, BUTTON / coffee
+POD / ok, POD / ok, CLEAN / ok, POD / ok, POD / ok, POD / ok, CLEAN / ok
+POD / ok, WATER / ok, CLEAN / ok, WATER / ok, CLEAN / ok, POD / ok
+POD / ok, POD / ok, CLEAN / ok
+WATER / ok, CLEAN / ok, CLEAN / ok, CLEAN / ok, CLEAN / ok, POD / ok, CLEAN / ok, CLEAN / ok
+CLEAN / ok, POD / ok, WATER / ok, POD / ok
+WATER / ok, WATER / ok, CLEAN / ok, WATER / ok
+WATER / ok, CLEAN / ok, CLEAN / ok, CLEAN / ok
+POD / ok, CLEAN / ok, POD / ok, CLEAN / ok
+CLEAN / ok, CLEAN / ok, CLEAN / ok, WATER / ok, WATER / ok
+POD / ok, CLEAN / ok, CLEAN / ok, POD / ok, POD / ok
+POD / ok, WATER / ok, CLEAN / ok, CLEAN / ok, POD / ok
+POD / ok, POD / ok, WATER / ok, BUTTON / coffee, CLEAN / ok, POD / ok, WATER / ok, POD / ok, POD / ok, POD / ok
+POD / ok, WATER / ok, CLEAN / ok, POD / ok
+CLEAN / ok, CLEAN / ok, POD / ok, CLEAN / ok, WATER / ok, POD / ok
+CLEAN / ok, POD / ok, WATER / ok, WATER / ok, WATER / ok
+CLEAN / ok, WATER / ok, POD / ok, WATER / ok, CLEAN / ok, CLEAN / ok, POD / ok, CLEAN / ok, CLEAN / ok, POD / ok
+CLEAN / ok, CLEAN / ok, POD / ok, POD / ok, WATER / ok, CLEAN / ok
+WATER / ok, WATER / ok, WATER / ok, POD / ok
+POD / ok, CLEAN / ok, WATER / ok, WATER / ok
+WATER / ok, CLEAN / ok, CLEAN / ok, CLEAN / ok, POD / ok, WATER / ok, BUTTON / coffee, CLEAN / ok
+POD / ok, WATER / ok, POD / ok, BUTTON / coffee, CLEAN / ok
+WATER / ok, CLEAN / ok, CLEAN / ok, CLEAN / ok, WATER / ok, POD / ok
+WATER / ok, CLEAN / ok, POD / ok, POD / ok, POD / ok
+POD / ok, WATER / ok, BUTTON / coffee, CLEAN / ok, POD / ok
+WATER / ok, WATER / ok, CLEAN / ok, POD / ok, CLEAN / ok
+WATER / ok, POD / ok, WATER / ok, WATER / ok
+WATER / ok, WATER / ok, CLEAN / ok, CLEAN / ok, CLEAN / ok
+WATER / ok, WATER / ok, CLEAN / ok, POD / ok, CLEAN / ok, POD / ok, POD / ok, POD / ok, WATER / ok, BUTTON / coffee
+CLEAN / ok, WATER / ok, WATER / ok, POD / ok, BUTTON / coffee
+WATER / ok, CLEAN / ok, WATER / ok, CLEAN / ok, WATER / ok, CLEAN / ok, POD / ok
+WATER / ok, CLEAN / ok, POD / ok, POD / ok, WATER / ok, BUTTON / coffee
+POD / ok, WATER / ok
+CLEAN / ok, WATER / ok, POD / ok, WATER / ok, POD / ok
+CLEAN / ok, CLEAN / ok, POD / ok, CLEAN / ok, POD / ok
+WATER / ok, POD / ok, POD / ok, BUTTON / coffee
+WATER / ok, POD / ok, POD / ok, CLEAN / ok
+CLEAN / ok, POD / ok, CLEAN / ok, WATER / ok
+CLEAN / ok, WATER / ok, CLEAN / ok, CLEAN / ok, WATER / ok, WATER / ok
+CLEAN / ok, WATER / ok, POD / ok, CLEAN / ok, POD / ok
+POD / ok, CLEAN / ok, WATER / ok, POD / ok, WATER / ok
+POD / ok, POD / ok, CLEAN / ok, POD / ok, CLEAN / ok, CLEAN / ok, POD / ok
+WATER / ok, CLEAN / ok, CLEAN / ok, POD / ok, WATER / ok, POD / ok
+POD / ok, CLEAN / ok, POD / ok, POD / ok, WATER / ok, BUTTON / coffee
+CLEAN / ok, WATER / ok, WATER / ok, POD / ok, POD / ok
+WATER / ok, WATER / ok, POD / ok, POD / ok
+POD / ok, WATER / ok, BUTTON / coffee, CLEAN / ok, POD / ok, POD / ok
+CLEAN / ok, CLEAN / ok, WATER / ok, CLEAN / ok
+__________EVALUATION_Negative Traces_________
+CLEAN / ok, POD / ok, POD / ok, WATER / ok, CLEAN / ok, POD/error
+CLEAN / ok, POD / ok, WATER / ok, BUTTON / coffee, CLEAN/error
+POD / ok, CLEAN / ok, WATER / ok, POD/error
+WATER / ok, WATER / ok, POD / ok, WATER / ok, CLEAN / ok, CLEAN/error
+CLEAN / ok, POD / ok, POD / ok, CLEAN / ok, POD / ok, POD/error
+POD / ok, WATER / ok, BUTTON / coffee, CLEAN/error
+CLEAN / ok, POD / ok, POD/error
+POD / ok, CLEAN / ok, CLEAN / ok, CLEAN / ok, WATER/error
+CLEAN / ok, POD / ok, POD / ok, WATER/error
+POD/error
+POD / ok, POD / ok, POD/error
+WATER / ok, POD / ok, WATER/error
+CLEAN / ok, CLEAN / ok, POD / ok, POD / ok, POD / ok, POD / ok, POD / ok, CLEAN/error
+BUTTON / error
+WATER / ok, WATER / ok, WATER / ok, CLEAN/error
+WATER / ok, POD / ok, WATER / ok, WATER/error
+WATER / ok, CLEAN / ok, CLEAN/error
+CLEAN / ok, POD / ok, CLEAN / ok, WATER / ok, WATER/error
+POD / ok, CLEAN / ok, WATER / ok, POD / ok, BUTTON / coffee, CLEAN/error
+WATER / ok, CLEAN / ok, WATER/error
+CLEAN / ok, WATER / ok, POD / ok, POD / ok, WATER / ok, BUTTON / coffee, CLEAN / ok, WATER/error
+CLEAN / ok, CLEAN / ok, WATER / ok, POD/error
+CLEAN / ok, CLEAN / ok, WATER/error
+WATER / ok, WATER / ok, WATER / ok, CLEAN / ok, WATER / ok, WATER / ok, CLEAN/error
+POD / ok, POD / ok, POD / ok, CLEAN / ok, POD/error
+CLEAN / ok, POD / ok, POD / ok, POD / ok, WATER / ok, WATER / ok, WATER / ok, WATER / ok, WATER / ok, WATER/error
+WATER / ok, POD / ok, BUTTON / coffee, BUTTON / error
+POD / ok, WATER / ok, CLEAN / ok, WATER/error
+WATER / ok, CLEAN / ok, CLEAN / ok, WATER / ok, POD/error
+POD / ok, WATER / ok, WATER / ok, POD/error
+WATER / ok, CLEAN / ok, WATER / ok, POD / ok, WATER / ok, CLEAN / ok, BUTTON / error
+CLEAN / ok, CLEAN / ok, CLEAN / ok, CLEAN / ok, POD/error
+WATER / ok, WATER / ok, WATER / ok, POD/error
+POD / ok, CLEAN / ok, CLEAN / ok, CLEAN / ok, CLEAN / ok, CLEAN/error
+WATER / ok, CLEAN / ok, WATER / ok, POD/error
+POD / ok, CLEAN / ok, POD / ok, CLEAN/error
+CLEAN / ok, POD / ok, WATER / ok, BUTTON / coffee, CLEAN / ok, POD/error
+CLEAN / ok, WATER / ok, CLEAN / ok, WATER / ok, POD / ok, POD / ok, WATER/error
+CLEAN / ok, CLEAN / ok, BUTTON / error
+POD / ok, CLEAN / ok, WATER/error
+POD / ok, WATER / ok, WATER / ok, POD / ok, BUTTON / coffee, CLEAN / ok, BUTTON / error
+CLEAN / ok, CLEAN / ok, CLEAN / ok, CLEAN / ok, POD / ok, CLEAN/error
+WATER / ok, WATER / ok, POD/error
+POD / ok, WATER / ok, CLEAN / ok, POD / ok, POD / ok, CLEAN / ok, CLEAN/error
+CLEAN / ok, POD / ok, WATER / ok, CLEAN/error
+POD / ok, WATER / ok, BUTTON / coffee, POD / error
+POD / ok, POD / ok, POD / ok, CLEAN / ok, WATER / ok, WATER/error
+POD / ok, BUTTON / error
+POD / ok, WATER / ok, POD / ok, WATER/error
+POD / ok, CLEAN / ok, POD/error
+POD / ok, WATER / ok, BUTTON / coffee, CLEAN / ok, WATER / ok, POD / ok, POD / ok, POD/error
+POD / ok, CLEAN / ok, CLEAN / ok, WATER / ok, WATER / ok, CLEAN/error
+POD / ok, WATER / ok, BUTTON/error
+WATER / ok, CLEAN / ok, WATER / ok, WATER / ok, WATER / ok, BUTTON / error
+WATER / ok, CLEAN / ok, WATER / ok, WATER/error
+CLEAN / ok, POD / ok, WATER / ok, POD/error
+CLEAN / ok, CLEAN / ok, POD / ok, POD / ok, POD/error
+POD / ok, CLEAN/error
+CLEAN / ok, POD / ok, POD / ok, CLEAN / ok, WATER/error
+WATER / ok, POD/error
+CLEAN / ok, WATER / ok, WATER / ok, WATER/error
+WATER / ok, WATER / ok, WATER/error
+WATER / ok, POD / ok, BUTTON/error
+WATER / ok, POD / ok, CLEAN / ok, CLEAN/error
+POD / ok, WATER / ok, CLEAN / ok, POD / ok, BUTTON / error
+POD / ok, POD / ok, POD / ok, BUTTON / error
+POD / ok, CLEAN / ok, CLEAN / ok, WATER/error
+WATER / ok, CLEAN / ok, WATER / ok, POD / ok, BUTTON / coffee, CLEAN/error
+WATER/error
+WATER / ok, WATER / ok, POD / ok, CLEAN/error
+CLEAN / ok, POD / ok, WATER / ok, WATER/error
+POD / ok, POD / ok, CLEAN/error
+WATER / ok, POD / ok, BUTTON / coffee, WATER / error
+CLEAN / ok, POD / ok, CLEAN/error
+CLEAN / ok, CLEAN / ok, WATER / ok, CLEAN/error
+WATER / ok, CLEAN / ok, POD/error
+CLEAN / ok, CLEAN / ok, POD / ok, POD/error
+POD / ok, CLEAN / ok, WATER / ok, POD / ok, WATER/error
+POD / ok, WATER/error
+POD / ok, WATER / ok, WATER / ok, BUTTON/error
+WATER / ok, WATER / ok, CLEAN / ok, CLEAN/error
+CLEAN / ok, POD / ok, CLEAN / ok, POD / ok, CLEAN / ok, BUTTON / error
+CLEAN / ok, POD / ok, POD / ok, POD / ok, BUTTON / error
+POD / ok, POD / ok, WATER / ok, BUTTON/error
+POD / ok, WATER / ok, CLEAN/error

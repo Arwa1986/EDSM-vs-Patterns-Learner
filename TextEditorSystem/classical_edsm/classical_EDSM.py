@@ -2,7 +2,7 @@ from Apps.RandomWalksGenerator import generate_Training_positive_walks_sink_stat
     find_what_input_lead_to_sink_state, generate_prefixed_closed_negative_walks_sink_state_is_rejected
 from Form_Converters.GraphObj_DotFile_converter import dot_to_Graph, graph_to_dot
 from Form_Converters.dot_to_png import dot_to_png
-from Utilities.APTA import Tree
+from Utilities.Tree import Tree
 from Utilities.Learner import Learner
 
 ref_graph = dot_to_Graph(f'TextEditor.dot')

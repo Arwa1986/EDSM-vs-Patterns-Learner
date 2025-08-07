@@ -13,6 +13,10 @@ class Graph:
         self.initial_state = ""
         self.input_alphabet =[]
         self.output_alphabet =[]
+        self.input_map = {}
+        self.input_counter = 0
+        self.output_map = {}
+        self.output_counter = 0
         self.alphabet = []
 
     def __eq__(self, other):
@@ -74,17 +78,33 @@ class Graph:
             self.initial_state.isInitial = True
     def get_initial_state(self):
         return self.initial_state
+
     def set_input_alphabet(self, input_alphabet):
         self.input_alphabet = input_alphabet
-
     def get_input_alphabet(self):
         return self.input_alphabet
+    def add_to_input_map(self, input_symbol):
+        if input_symbol not in self.input_map:
+            self.input_map[input_symbol] = f'{self.input_counter}'
+            key = f'{self.input_counter}'
+            self.input_counter += 1
+        else:
+            key = f'{self.input_map[input_symbol]}'
+        return key
 
     def set_output_alphabet(self, output_alphabet):
         self.output_alphabet = output_alphabet
-
     def get_output_alphabet(self):
         return self.output_alphabet
+    def add_to_output_map(self, output_symbol):
+        if output_symbol not in self.output_map:
+            self.output_map[output_symbol] = f'{self.output_counter}'
+            key = f'{self.output_counter}'
+            self.output_counter += 1
+        else:
+            key = f'{self.output_map[output_symbol]}'
+        return key
+
 
     def set_alphabet(self, alphabet):
         self.alphabet = alphabet
@@ -120,7 +140,7 @@ class Graph:
         if state in self.graph:
             for neighbor, transitions in self.graph[state].items():
                 for tran in transitions:
-                    if tran.input == input:
+                    if tran.input_key == input:
                         return tran
         return None
 
@@ -181,17 +201,19 @@ class Graph:
     def has_incoming_transition_label(self, state, transition):
         if state in self.graph:
             for t in self.get_incoming_transitions(state):
-                if t.label == transition.label and t.from_state == transition.from_state:
+                if (t.input_key == transition.input_key
+                        and t.output_key == transition.output_key
+                        and t.from_state == transition.from_state):
                     return True
         return False
 
-    def add_transition(self, from_state:State, to_state:State, transitionLabel):
+    def add_transition(self, from_state:State, to_state:State, inputKey, outputKey):
         if from_state not in self.graph:
             self.add_state(from_state)
         if to_state not in self.graph[from_state]:
             self.graph[from_state][to_state]=[]
 
-        new_edge = Transition(from_state, to_state, transitionLabel)
+        new_edge = Transition(from_state, to_state, inputKey, outputKey)
         self.graph[from_state][to_state].append(new_edge)
         return new_edge
 
@@ -209,8 +231,8 @@ class Graph:
         output = ""
         for to_state, transitions in self.graph[current_state].items():
             for tran in transitions:
-                if tran.input == input:
-                    return tran.output
+                if tran.input_key == input:
+                    return tran.output_key
 
         return output
 
@@ -219,24 +241,24 @@ class Graph:
         target_state = None
         for to_state, transitions in self.graph[current_state].items():
             for tran in transitions:
-                if tran.input == input:
+                if tran.input_key == input:
                     target_state = to_state
 
         return target_state
 
-    def has_outgoing_transition_for_label(self, state, transition_label):
+    def has_outgoing_transition_for_label(self, state, input_label, output_label):
         found = False
         for states, transitions in self.graph[state].items():
             for tran in transitions:
-                if tran.label == transition_label:
+                if tran.input_key == input_label and tran.output_key == output_label:
                     found =True
         return found
 
     # returns the target_state for a given state with a given input
-    def get_target_state_for_label(self, current_state, trnsitionLabel):
+    def get_target_state_for_label(self, current_state, inputLabel, outputLabel):
         for to_state, transitions in self.graph[current_state].items():
             for tran in transitions:
-                if tran.is_label_match(trnsitionLabel): #.label == trnsitionLabel:
+                if tran.input_key == inputLabel and tran.output_key == outputLabel: #.label == trnsitionLabel:
                     return to_state
         return None
 
@@ -420,3 +442,14 @@ class Graph:
                 if not self.has_outgoing_transition_for_label(target_state, o_t.label):
                     missing_transitions.append((s, o_t))
         return missing_transitions
+
+    def print_map(self, map):
+        for key, value in map.items():
+            print(f"{key}: {value}")
+        print('==================================================================')
+
+    def map_to_string(self, map):
+        map_str = ''
+        for key, value in map.items():
+            map_str += f"{key}: {value}\n"
+        return map_str

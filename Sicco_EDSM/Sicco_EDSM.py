@@ -26,7 +26,7 @@ class SiccoLearner:
         return True
 
     def run_Sicco_learner(self):
-        if self.is_all_states_red():
+        if self.is_all_states_red() or len(self.pta.G.graph.keys()) <= (self.sizeof_actual_system/2):#or self.correct_merge_counter + self.incorrect_merge_counter >= 4:
             return
 
         self.found_blue = False
@@ -58,7 +58,7 @@ class SiccoLearner:
 
                 # write_to_file_in_new_line(self.edsm_file_name, ds.to_string())
                 if self.is_valid_merge(ds):
-                    ds.merging_score = self.compute_scour(ds)
+                    ds.merging_score = self.compute_score_accepted_states(ds)
                     mergable_states.append(ds)
                     if ds.merging_score > 0:
                         valid_for_at_least_one_red = True
@@ -356,21 +356,21 @@ class SiccoLearner:
             target_out_edges = self.pta.G.get_outgoing_transitions_for_state(target)
             if self.is_in_target_out_edges(e, target_out_edges):
                 continue
-            temp_lbl = e.label
+            # temp_lbl = e.label
 
             # if the edge is a self loop in the source state move it to the target state
             if e.is_self_loop():
-                self.pta.G.add_transition(target, target, temp_lbl)
+                self.pta.G.add_transition(target, target, e.input_key, e.output_key)
 
             else:
-                self.pta.G.add_transition(target, e.to_state, temp_lbl)
+                self.pta.G.add_transition(target, e.to_state, e.input_key, e.output_key)
 
             self.pta.G.delete_Transition(e)
 
     def is_in_target_out_edges(self, edge_tuple, edges_list):
         for e in edges_list:
             # if both edges have the same label
-            if e.label == edge_tuple.label:
+            if e.input_key == edge_tuple.input_key and e.output_key == edge_tuple.output_key:
                 return True
         return False
 
@@ -379,9 +379,9 @@ class SiccoLearner:
         source_incoming_transitions = self.pta.G.get_incoming_transitions(source)
 
         for e in source_incoming_transitions:
-            temp_lbl = e.label
+            # temp_lbl = e.label
             if not self.pta.G.has_incoming_transition_label(target, e):
-                self.pta.G.add_transition(e.from_state, target, temp_lbl)
+                self.pta.G.add_transition(e.from_state, target, e.input_key, e.output_key)
             self.pta.G.delete_Transition(e)
 
     # def is_input_compatible(self, states_list):
@@ -402,11 +402,11 @@ class SiccoLearner:
         input_dict = {}
         target_state_dict = {}
         for transition in outgoing_transitions_list:
-            if transition.input not in input_dict:
-                input_dict[transition.input] = set()
-                target_state_dict[transition.input] = []
+            if transition.input_key not in input_dict:
+                input_dict[transition.input_key] = set()
+                target_state_dict[transition.input_key] = []
             if transition.to_state.type == 'accepted':
-                input_dict[transition.input].add(transition.output)
+                input_dict[transition.input_key].add(transition.output_key)
 
         for input, output in input_dict.items():
             if len(output) > 1: # the same input will have more than one output
@@ -445,11 +445,11 @@ class SiccoLearner:
         target_outgoing_transitions = self.pta.G.get_outgoing_transitions_for_state(target)
         target_transitions_list = []
         for t in target_outgoing_transitions:
-            target_transitions_list.append(f'{t.input}/{t.output}')
+            target_transitions_list.append(f'{t.input_key}')
         # check if the representative has outgoing transitions with the same label
         source_outgoing_transitions = self.pta.G.get_outgoing_transitions_for_list_of_states(target, states_list)
         for s_t in source_outgoing_transitions:
-            if f'{s_t.input}/{s_t.output}' not in target_transitions_list:
+            if f'{s_t.input_key}' not in target_transitions_list:
                 return True
         return False
 

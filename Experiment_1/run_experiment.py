@@ -11,7 +11,7 @@ from Form_Converters.GraphObj_DotFile_converter import dot_to_Graph, graph_to_do
 from Form_Converters.dot_to_png import dot_to_png
 from Patterns.pattern_from_traces.Explore_PTA import explor_whatis_whatisnot_next, save_Exploration_map_to_file, \
     refine_exploration_map, hard_vs_soft_patterns
-from Utilities.APTA import Tree
+from Utilities.Tree import Tree
 from Utilities.Learner import Learner
 from Utilities.evaluation import Evaluation
 from Utilities.write_clear_file import write_to_file_in_new_line, clear_file
@@ -97,9 +97,9 @@ def generate_save_tracces(file_name, ref_graph):
 
     map_from_any_state_to_sink_state = find_what_input_lead_to_sink_state(ref_graph)
     # generate random walks
-    _pos_walks = generate_Training_positive_walks_sink_state_is_rejected(20, 6, ref_graph, map_from_any_state_to_sink_state)
+    _pos_walks = generate_Training_positive_walks_sink_state_is_rejected(10, 6, ref_graph, map_from_any_state_to_sink_state)
     print(f'positive walks: finished')
-    _neg_walks = generate_prefixed_closed_negative_walks_sink_state_is_rejected(20, 6, ref_graph, map_from_any_state_to_sink_state)
+    _neg_walks = generate_prefixed_closed_negative_walks_sink_state_is_rejected(10, 6, ref_graph, map_from_any_state_to_sink_state)
     print(f'negative walks: finished')
     # split the positive traces into training and evaluation traces
     Evaluation_pos_walks, Training_pos_walks = split_into_evaluation_and_training_lists(_pos_walks, 30)
@@ -139,8 +139,13 @@ if __name__ == '__main__':
             print(f'==========START:{file_name}=========')
 
             ref_graph = dot_to_Graph(f'{directory}/{file_name}.dot')
+            graph_to_dot(ref_graph, f"refined_ref_automata/{file_name}_withKeys.dot")
+            dot_to_png(f"refined_ref_automata/{file_name}_withKeys.dot", f"Ref_automata_with_sink_state/{file_name}_withKeys.png")
             print(f'dot to graph: finished')
+            write_to_file_in_new_line(f'refined_ref_automata/{file_name}_input_map.txt', ref_graph.map_to_string(ref_graph.input_map))
+            write_to_file_in_new_line( f'refined_ref_automata/{file_name}_output_map.txt', ref_graph.map_to_string(ref_graph.output_map))
             print(f'alphabet size: {len(ref_graph.get_alphabet())}')
+
             # 2- generate random walks
             Training_pos_walks, Training_neg_walks, Evaluation_pos_walks, Evaluation_neg_walks = generate_save_tracces(file_name, ref_graph)
             print('generate random walks: finished')
@@ -153,14 +158,13 @@ if __name__ == '__main__':
             dot_to_png(f"Learned_automata/{file_name}_APTA2.dot", f"Learned_automata/{file_name}_APTA2.png")
             print('build APTA: finished')
 
-            # _apta1 = deepcopy(_apta)
-            _apta2 = deepcopy(_apta)
-            #
-            # classical_edsm = run_classical_EDSM(_apta1, file_name)
+            _apta1 = deepcopy(_apta)
+            # _apta2 = deepcopy(_apta)
+
+            classical_edsm = run_classical_EDSM(_apta1, file_name)
             # evaluate_save_learned_automata(classical_edsm, file_name+'_classical', Evaluation_pos_walks, Evaluation_neg_walks)
-            # print('run classical EDSM: finished')
+            print('run classical EDSM: finished')
 
-
-            biased_edsm = run_pattern_EDSM(_apta2, ref_graph, file_name)
+            # biased_edsm = run_pattern_EDSM(_apta2, ref_graph, file_name)
             # evaluate_save_learned_automata(biased_edsm, file_name+'_biased', Evaluation_pos_walks, Evaluation_neg_walks)
-            print('run biased EDSM: finished')
+            # print('run biased EDSM: finished')

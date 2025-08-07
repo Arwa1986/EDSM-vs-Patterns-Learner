@@ -1,7 +1,7 @@
 import copy
 import random
-from Patterns.extract_patterns_from_reference_DFA import get_all_input_sequences_with_one_output
-from Patterns.pattern_checker import violate_any_pattern, violate_any_pattern2
+# from Patterns.extract_patterns_from_reference_DFA import get_all_input_sequences_with_one_output
+# from Patterns.pattern_checker import violate_any_pattern, violate_any_pattern2
 from Patterns.pattern_from_traces.check_after_merge import bias_merging_score, is_violate_hard_pattern
 from Utilities.DISJOINTSETS import DisjointSet
 from Utilities.write_clear_file import write_to_file_in_new_line
@@ -101,9 +101,9 @@ class Learner:
         self.update_red_states()
         self.run_EDSM_learner()
 
-    def extract_patterns_from_partial_DFA(self):
-        patterns = get_all_input_sequences_with_one_output(self.pta.G, 2)
-        return patterns
+    # def extract_patterns_from_partial_DFA(self):
+    #     patterns = get_all_input_sequences_with_one_output(self.pta.G, 2)
+    #     return patterns
 
     def run_EDSM_with_pattern_learner(self, hard_pattern, soft_pattern=None):
         current_number_of_states = len(self.pta.G.graph.keys())
@@ -302,20 +302,21 @@ class Learner:
         merging_scour = states_count_before_merge - states_count_after_merge
         return merging_scour
 
-    def compute_score_with_patterns(self, ds, pattern_list):
-        merging_score = 0
-        states_count_before_merge = 0
-        states_count_after_merge = 0
-        all_sets = ds.get_sets()
-        for representative, elements in all_sets.items():
-            states_count_before_merge += len(elements)
-            states_count_after_merge +=1
+    # def compute_score_with_patterns(self, ds, pattern_list):
+    #     merging_score = 0
+    #     states_count_before_merge = 0
+    #     states_count_after_merge = 0
+    #     all_sets = ds.get_sets()
+    #     for representative, elements in all_sets.items():
+    #         states_count_before_merge += len(elements)
+    #         states_count_after_merge +=1
+    #
+    #     merging_score = states_count_before_merge - states_count_after_merge -1
+    #     if violate_any_pattern2(pattern_list, self.pta.G, self.red_states):
+    #         print('VALID merge was BLOCKED')
+    #         merging_score = -2
+    #     return merging_score
 
-        merging_score = states_count_before_merge - states_count_after_merge -1
-        if violate_any_pattern2(pattern_list, self.pta.G, self.red_states):
-            print('VALID merge was BLOCKED')
-            merging_score = -2
-        return merging_score
     def merge_sets(self, ds):
         sets = ds.get_sets()
         for set in sets.items():
@@ -365,21 +366,19 @@ class Learner:
             target_out_edges = self.pta.G.get_outgoing_transitions_for_state(target)
             if self.is_in_target_out_edges(e, target_out_edges):
                 continue
-            temp_lbl = e.label
 
             # if the edge is a self loop in the source state move it to the target state
             if e.is_self_loop():
-                self.pta.G.add_transition(target, target, temp_lbl)
-
+                self.pta.G.add_transition(target, target, e.input_key, e.output_key)
             else:
-                self.pta.G.add_transition(target, e.to_state, temp_lbl)
+                self.pta.G.add_transition(target, e.to_state, e.input_key, e.output_key)
 
             self.pta.G.delete_Transition(e)
 
     def is_in_target_out_edges(self, edge_tuple, edges_list):
         for e in edges_list:
             # if both edges have the same label
-            if e.label == edge_tuple.label:
+            if e.input_key == edge_tuple.input_key and e.output_key == edge_tuple.output_key:
                 return True
         return False
 
@@ -388,18 +387,17 @@ class Learner:
         source_incoming_transitions = self.pta.G.get_incoming_transitions(source)
 
         for e in source_incoming_transitions:
-            temp_lbl = e.label
             if not self.pta.G.has_incoming_transition_label(target, e):
-                self.pta.G.add_transition(e.from_state, target, temp_lbl)
+                self.pta.G.add_transition(e.from_state, target, e.input_key, e.output_key)
             self.pta.G.delete_Transition(e)
 
     def is_input_compatible(self, states_list):
         outgoing_transitions_list = self.pta.G.get_outgoing_transitions_for_list_of_states(None, states_list)
         input_dict = {}
         for transition in outgoing_transitions_list:
-            if transition.input not in input_dict:
-                input_dict[transition.input] = set()
-            input_dict[transition.input].add(transition.output)
+            if transition.input_key not in input_dict:
+                input_dict[transition.input_key] = set()
+            input_dict[transition.input_key].add(transition.output)
 
         for input, output in input_dict.items():
             if len(output) > 1: # the same input will have more than one output
@@ -411,11 +409,11 @@ class Learner:
         input_dict = {}
         target_state_dict = {}
         for transition in outgoing_transitions_list:
-            if transition.input not in input_dict:
-                input_dict[transition.input] = set()
-                target_state_dict[transition.input] = []
+            if transition.input_key not in input_dict:
+                input_dict[transition.input_key] = set()
+                target_state_dict[transition.input_key] = []
             if transition.to_state.type == 'accepted':
-                input_dict[transition.input].add(transition.output)
+                input_dict[transition.input_key].add(transition.output_key)
 
         for input, output in input_dict.items():
             if len(output) > 1: # the same input will have more than one output
@@ -462,11 +460,10 @@ class Learner:
     def pick_high_biased_score_pair(self, list_of_mergable_states):# list of disjoint_sets object
         # Sort the list of lists based on the merging_scour (3rd item)
         list_of_mergable_states.sort(key=lambda x: x.biased_score, reverse=True)
-
         # pick up the pair with the highest scour
         ds_with_highest_scour = list_of_mergable_states.pop(0)
-
         return ds_with_highest_scour
+
     def compute_classes2(self,ds ,work_to_do):
         add_something_new = False
         go_agin = False

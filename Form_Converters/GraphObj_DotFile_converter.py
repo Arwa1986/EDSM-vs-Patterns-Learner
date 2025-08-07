@@ -48,17 +48,19 @@ def dot_to_Graph(dot_file_path):
 
     # Create Transition objects for each edge and extract input/output
     for edge in graph.get_edges():
-        from_state = get_state_by_label(graph_dictionary, edge.get_source())
-        to_state = get_state_by_label(graph_dictionary, edge.get_destination())
+        from_state = get_state_by_label(graph_dictionary, edge.get_source().strip('"'))
+        to_state = get_state_by_label(graph_dictionary, edge.get_destination().strip('"'))
         label = edge.get_label().strip('"')
-        alphabet.add(label)
+
 
         #split the label into input and output symbols when "/" is present (e.g., "a / b" => "a", "b")(e.g., "a/b" => "a", "b")
         input_symbol, output_symbol = re.split(r'\s*/\s*', label, maxsplit=1)
         input_alphabet.add(input_symbol)
+        input_key = graph_obj.add_to_input_map(input_symbol)
         output_alphabet.add(output_symbol)
-        transition = Transition(from_state, to_state, label)
-
+        output_key = graph_obj.add_to_output_map(output_symbol)
+        transition = Transition(from_state, to_state, input_key, output_key)
+        alphabet.add(f'{transition.input_key}/{transition.output_key}')
         if from_state not in graph_dictionary:
             graph_dictionary[from_state] = {}
         if to_state not in graph_dictionary[from_state]:

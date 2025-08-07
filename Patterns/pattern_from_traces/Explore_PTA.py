@@ -29,7 +29,7 @@ def explor_whatis_whatisnot_next(pta, alphabet):
 
     # transition_map_temp: for alphabet character (transition label), list all transitions with that label
     for t in pta.G.get_all_transitions():
-        transition_map_temp[t.label].append(t)
+        transition_map_temp[f'{t.input}/{t.output}'].append(t)
 
     for a in transition_map_temp.keys():
         for t in transition_map_temp[a]:

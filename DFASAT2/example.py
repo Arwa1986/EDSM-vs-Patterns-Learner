@@ -71,7 +71,7 @@ if __name__ == "__main__":
     graph.set_initial_state(s0)
 
     # Add states and transitions to the graph
-    system_name ='system1'
+    system_name ='system3'
     model_graph = run_dfasat(graph,exploration_map,system_name)
 
     graph_to_dot(model_graph, f'{system_name}.dot')

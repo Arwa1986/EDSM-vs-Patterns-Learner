@@ -1,8 +1,7 @@
 import unittest
-from Graph import Graph
 from State import State
 from Transition import Transition
-from Utilities.Sicco_EDSM import SiccoLearner
+from Sicco_EDSM.Sicco_EDSM import SiccoLearner
 from Utilities.Tree import Tree
 
 
